@@ -88,4 +88,29 @@ class FacilitySearchTest extends TestCase
             ->post('/admin/facilities', ['name' => '', 'type' => 'spaceship', 'city' => 'Islamabad', 'lat' => 999, 'lng' => 73])
             ->assertSessionHasErrors(['name', 'type', 'lat']);
     }
+
+    public function test_welcome_need_shows_nearest_places_for_that_illness(): void
+    {
+        Facility::factory()->create(['name' => 'Far Heart Centre', 'specialities' => 'cardiology', 'lat' => 33.80, 'lng' => 73.20]);
+        Facility::factory()->create(['name' => 'Near Heart Clinic', 'specialities' => 'cardiology', 'lat' => 33.695, 'lng' => 73.066]);
+        Facility::factory()->create(['name' => 'Near Eye Hospital', 'specialities' => 'ophthalmology', 'lat' => 33.694, 'lng' => 73.065]);
+
+        $this->get('/?lat=33.6938&lng=73.0652&need=dil+ka+masla')
+            ->assertOk()
+            ->assertSeeInOrder(['Near Heart Clinic', 'Far Heart Centre'])
+            ->assertDontSee('Near Eye Hospital')
+            ->assertSee('Heart (Cardiology)');
+    }
+
+    public function test_unknown_illness_falls_back_to_nearest_hospitals(): void
+    {
+        Facility::factory()->create(['name' => 'General Hospital', 'type' => 'hospital', 'specialities' => '']);
+        Facility::factory()->create(['name' => 'Corner Clinic', 'type' => 'clinic', 'specialities' => '']);
+
+        $this->get('/?need=sugar')
+            ->assertOk()
+            ->assertSee('General Hospital')
+            ->assertDontSee('Corner Clinic')
+            ->assertSee("couldn't match", false);
+    }
 }

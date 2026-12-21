@@ -14,6 +14,7 @@ class FacilityController extends Controller
         $filters = $request->validate([
             'city' => ['nullable', 'in:'.implode(',', Facility::CITIES)],
             'q' => ['nullable', 'string', 'max:80'],
+            'need' => ['nullable', 'string', 'max:80'],
             'speciality' => ['nullable', 'in:'.implode(',', array_keys(Specialities::MAP))],
             'type' => ['nullable', 'in:hospital,clinic'],
             'emergency' => ['nullable', 'boolean'],
@@ -23,10 +24,22 @@ class FacilityController extends Controller
 
         $near = isset($filters['lat'], $filters['lng']) ? [(float) $filters['lat'], (float) $filters['lng']] : null;
 
+        // "need" comes from the welcome question "which illness do you need a
+        // hospital for?": it narrows to the matching departments when we
+        // recognise the words, and otherwise shows the nearest hospitals.
+        $need = trim($filters['need'] ?? '');
+        $needDepartments = $need === '' ? [] : Specialities::fromQuery($need);
+
         $query = Facility::query()
             ->inCity($filters['city'] ?? null)
             ->search($filters['q'] ?? null)
             ->withSpeciality($filters['speciality'] ?? null)
+            ->when($needDepartments, fn ($q) => $q->where(function ($w) use ($needDepartments) {
+                foreach ($needDepartments as $d) {
+                    $w->orWhere('specialities', 'like', "%{$d}%");
+                }
+            }))
+            ->when($need !== '' && ! $needDepartments && empty($filters['type']), fn ($q) => $q->where('type', 'hospital'))
             ->when($filters['type'] ?? null, fn ($q, $t) => $q->where('type', $t))
             ->when($filters['emergency'] ?? false, fn ($q) => $q->where('emergency', true));
 
@@ -39,6 +52,9 @@ class FacilityController extends Controller
             'filters' => $filters,
             'near' => $near,
             'detected' => Specialities::fromQuery($filters['q'] ?? ''),
+            'need' => $need,
+            'needDepartments' => $needDepartments,
+            'searchWords' => Specialities::searchWords(),
             'cities' => Facility::CITIES,
             'specialities' => Specialities::options(),
             'total' => Facility::count(),

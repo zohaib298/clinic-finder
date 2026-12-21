@@ -6,6 +6,7 @@ Find hospitals and clinics in Islamabad, Rawalpindi, Lahore, Karachi and Peshawa
 
 ## What it does
 
+- **Asks first, then shows the nearest.** On opening, the site asks for the visitor's location, then *"What do you need a hospital for?"* (aap ko kis marz ke liye hospital chahiye?). Type it — "dil", "pathri", "fracture", "aankh ka masla" — or pick a department, and the hospitals for it are listed nearest first. If location is blocked, it asks for the city instead; if the illness isn't recognised, it shows the nearest hospitals.
 - **Search the way people talk.** "dil", "aankh ka doctor", "bachon ka hospital", "daant" are mapped to departments (cardiology, eye, children, dental …) alongside plain name and area search.
 - **Nearest to me.** The browser's location sorts results by distance and shows kilometres.
 - **Map.** Results on an OpenStreetMap map (Leaflet); emergency departments in red.
