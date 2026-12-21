@@ -1,0 +1,39 @@
+@type|@id|@lat|@lon|name|amenity|healthcare|healthcare:speciality|emergency|phone|contact:phone|addr:street|addr:full|opening_hours|website
+node|2668920461|33.5962565|73.1299175|Fatima Family Clinic|clinic|||||||||
+node|3335659593|33.5905814|73.1335045|Dar Medical Complex|clinic||||||Railway Road S|||
+node|3439434300|33.6144491|73.0089714|Msz Khan Clinic|clinic|||||||||
+node|4261349011|33.7174231|73.0649213|Dr Salma Kafeel Clinic|clinic|clinic|||||Street 54|||
+node|4273581690|33.5985245|73.0606375|Humdard Dawakhana|clinic||||||Murree Road|||
+node|4406908789|33.7308751|73.0800905|Aziz Medical Center|clinic|clinic|||+92512873191||Street 16||Mo-Fr 09:30-16:30|http://amcpk.com
+node|4409229790|33.6364530|73.0771008|Heart Care Centre|clinic||||||Iran Road|||
+node|4475167191|33.6174945|73.0733784|Laprosy Hospital|clinic||||||||Mo-Fr|
+node|4594571080|33.5935408|73.0513990|Premium Diagnostic Centre|clinic|clinic|||||مال روڈ|||
+node|4603323292|33.6144206|72.9962316|Bismillah diagonostic centre|clinic|||||||||
+node|4786631410|33.6280326|73.0966195|Emaan Clinic|clinic||||||Khanna Road|||
+node|4863150921|33.5996076|73.1273287|Al Ghufran Hijama Centre|clinic||||03155115035||Street 18||Mo-Su 09:00-18:00|https://www.alhijamah.com/
+node|4889744126|33.6895030|73.0400877|Dr. Taliya's Clinic|clinic|clinic|||0512260010||Gali 109|||
+node|4899250509|33.6549354|73.0818800|Ali Homeopathic Clinic|clinic||||||Murree Road|||
+node|4942273023|33.6325420|73.0594565|Doctor Tariq Ghani clinic|clinic|||||||||
+node|4954642831|33.7224927|73.0821087|Hadi Jor Clinic|clinic|clinic|||||AKM Fazul Haq Road|||
+node|4956663343|33.7188404|73.0941091|Haider Clinic|clinic|clinic|||||Ataturk Avenue (Embassy Road);Ataturk Avenue|||
+node|4996056821|33.6015683|72.9791653|Dr.  Zia ul Haq MBBS Karam abad|clinic||||||||Mo-Su 09:00-13:00|
+node|5183619921|33.5969941|73.0412225|Maj Gen Salman Ali Clinic|clinic||||0515136908||Abid Majeed Road|||
+node|5183626221|33.7117407|73.0620440|Agha Khan Laboratory Blue Area|clinic||||||AKM Fazul Haq Road||24/7|
+node|5568817324|33.6350380|73.0715097|Speech Therapy STCICLD|clinic||||+923329344003||Gulzar e Fatima Park|||
+node|5617899521|33.6102975|73.0855158|Family Medical Wing|clinic||||||PAF Base Nur Khan|||
+node|5979229385|33.6386926|73.0632605|Prof Dr. Aslam Chaudhry ENT Specilist|clinic||||0514426886||Saidpur Road|||
+node|6186304588|33.5631047|73.1419481|Salfi House|clinic|||||||||
+node|6237656989|33.6555520|72.9633589|Dr. Shahid’s Clinic|clinic|||||||||
+node|7722844785|33.6057650|73.0187797|Major General (Retired) Dr. Mohammad Naeem Khan Neuro-Physician|clinic||||+923335145392||Peshawer Road|||
+node|8383739517|33.6290183|73.0675033|Haji Muhammad Bashir مطب ہڈی جوڑ|clinic||||0514415145||Asghar Mall Road||Mo-Su 08:00-20:00|
+node|9534110317|33.6230109|72.9645556|Mushtaq Baig Shaheed Medical Clinic|clinic|||||||||
+node|12014280627|33.5076059|73.0447003|Ghazi Clinic|clinic|clinic||||||||
+node|13433015401|33.5621430|73.1183405|Clinic|clinic||||03421234041||Pearl Arcade||Su-Fr 14:00-20:00|https://skindotclinics.com
+node|14442333341|33.6671417|73.0763085|Ginnastic Health Center|clinic|clinic|physiotherapy;nutrition_dietetics||+92 337 3333405||I-8 Markaz|||https://ginnastic.pk/
+way|283736195|33.6231606|72.9640999|Mushtaq Baig Shaheed Medical Clinic|clinic|||||||||
+way|307856160|33.5319477|73.1417458|DHA Clinic|clinic|clinic||||||||
+way|439835000|33.6430879|73.0416130|CDA Dispensary|clinic||||||Street 16|||
+way|627832454|33.5905573|73.0635304|Bangash Clinic|clinic|clinic|||||Sir Syed Road|||
+way|1472604712|33.7690761|73.0717557|Gokina Medical Center|clinic|clinic|general|yes|||Pir Sohawa Road|||
+way|1585416065|33.6488213|73.1557552|medical center|clinic|clinic||||||||
+relation|15678907|33.7471800|73.1356371|کیو اے یو میڈیکل مرکز|clinic|clinic||||||||

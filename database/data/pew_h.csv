@@ -1,0 +1,61 @@
+@type|@id|@lat|@lon|name|amenity|healthcare|healthcare:speciality|emergency|phone|contact:phone|addr:street|addr:full|opening_hours|website
+node|854341089|34.0034083|71.5427023|CMH Peshawar - Combined Military Hospital|hospital|||yes||||||
+node|1224286127|33.9918034|71.4465687|Kidney Disease Centre|hospital|hospital||||||||
+node|1224404657|33.9939681|71.4359040|Northwest General Hospital & Research Center|hospital|hospital||yes||||||
+node|1226378412|33.9960712|71.4896082|ICRC Wound Trauma Hospital|hospital|hospital||yes||||||
+node|1226378422|33.9911788|71.4917862|Kulsoom Maternity Home|hospital|hospital||no||||||
+node|1226378424|33.9908497|71.4913356|Shakat Khanum Clinic|hospital|hospital||||||||
+node|1226398110|33.9959490|71.4870541|Khyber Teaching Hospital - Accident and Emergency|hospital|hospital||yes||||||
+node|2345384102|34.0234601|71.5577474|Wapda Hospital|hospital|hospital||yes||||||
+node|4167865889|33.9119107|71.5573328|Smile Again Hospital Badaber Peshawar|hospital||||0092912370482||Indus Highway N55||Mo-Sa|smile again hospital/facebook.com
+node|4570305408|34.0037555|71.5571769|mission hospital peshawar|hospital||||||Dabgari Gate Road|||
+node|4581606691|34.0038113|71.5553226|syed anwar medical centre|hospital||||||Dabgari Gate Road|||
+node|4651145292|33.9776073|71.5840920|Civil Dispensary Gari Atta Muhammad|hospital|||||||||
+node|5265251421|33.9954599|71.4379705|The women's Hospital|hospital|hospital|||0915823797||||24/7|
+node|5275615025|34.0020470|71.5585967|Aman hospital|hospital|||||||||
+node|5302612921|34.0073522|71.5234501|Mercy Teaching Hospital|hospital|||||||||
+node|5708148422|34.0392832|71.4655498|R.H.C. Regi|hospital|||||||||
+node|5894173086|33.9916441|71.4468171|"HMC, Peshawar, Kidney Operation Theater."|hospital|hospital||||||||
+node|6260489785|33.9935230|71.5232521|Base MI Room|hospital|hospital|||0919503911||Rafigui Road||24/7|
+node|6370499888|34.0086696|71.5826667|Al Haj.Siraj Mh & sons Khatna Clinic|hospital|||||||||
+node|6385698386|34.0331084|71.5995780|MMC|hospital|||||||||
+node|6926824286|33.9902768|71.5368514|Rafsan Neuro Rehabilitation Centre|hospital|hospital||||||||
+node|6953240885|33.9925182|71.4809989|Sardar Begum Dental Hospital|hospital|hospital|dentist||||main road|||
+node|7051227285|33.9883980|71.4915957|Sahibzada Medical Centre|hospital|hospital||||||||
+node|12176279605|33.9751027|71.4292689|Irfan Hospital Peshawar Center|hospital|hospital||no||||||
+node|12176304844|33.9931319|71.4359667|Rehman Medial Institute|hospital|hospital||||||||
+node|12176304845|33.9885356|71.4366772|Peshawar Institute of Cardiology|hospital|hospital|cardiology|||||||
+node|12176430221|33.9930551|71.4387240|Peshawar General Hosptial|hospital|hospital||yes|||Phase 5 Hayatabad|||
+node|12176432847|33.9896195|71.4359588|Sugar Hospital|hospital|hospital||yes|||Hayatabad|||
+node|12176477141|33.9897230|71.4355428|Mahboob Medical Institute|hospital|hospital||||||||
+node|12176549406|33.9893999|71.4339548|Mohammad Medical Complex|hospital|hospital||||||||
+node|12448048670|34.0099945|71.6106720|"Khyber Eye Foundation Hospital, Gulbahar"|hospital|||||||||
+node|14344968401|33.9462359|71.4303561|FC Teaching Hospital|hospital|||||||||
+node|14344968601|34.0144181|71.5866715|"Al Khidmat Hospital, الخدمت ہسپتال"|hospital|||||||||
+way|106359697|33.9919614|71.4978402|Johar Khatoon|hospital|hospital||||||||
+way|106504859|34.0024505|71.5386758|CMH Family Wing|hospital|||||||||
+way|163578723|33.9984730|71.4853370|IRNUM|hospital|hospital|oncology|no||||||
+way|225787276|34.0008370|71.5320344|Fauji Foundation Hospital|hospital|||yes||||||
+way|273255343|33.9960545|71.4849206|KTH Nephrology Block|hospital|hospital||||||||
+way|273259880|34.0027481|71.4996832|Kuwait Teaching Hospital|hospital|hospital||||||||
+way|319975204|34.0075706|71.4624261|Naseer Teaching Hospital|hospital|||yes||||||
+way|837754800|34.0028586|71.5570929|Mission Hospital|hospital|hospital||||||||
+way|838453554|34.0029920|71.5430424|Combined Military Hospital (CMH)|hospital|hospital||||||||
+way|907260872|33.9945768|71.5386440|Cantonment Board Hospita|hospital|hospital||||||||
+way|1233824974|34.0015285|71.5039452|Ahmed Medical Institute|hospital|hospital||||||||
+way|1233840745|34.0119349|71.5671117|Lady Reading Hospital|hospital|hospital||||||||
+way|1234550242|33.9959163|71.5359683|Sahibzada Homeopathic Clinic|hospital|hospital||||||||
+way|1234679372|33.9917220|71.4470897|Institute of Kidney Diseases|hospital|hospital|dialysis|||||||
+way|1234706916|34.0005879|71.4942497|HG225|hospital|hospital||||||||
+way|1235589467|34.0142272|71.5830183|Hospital Ground|hospital|hospital|general|||||||
+way|1235591216|34.0128340|71.5789423|34|hospital|hospital||||||||
+way|1235591217|34.0130154|71.5785615|35|hospital|hospital||||||||
+way|1235593641|34.0158298|71.5784316|55|hospital|hospital||||||||
+way|1235593647|34.0155348|71.5797904|61|hospital|hospital||||||||
+way|1235594919|34.0153597|71.5746773|82|hospital|hospital||||||||
+way|1235599227|34.0124896|71.5778412|103|hospital|hospital||||||||
+way|1237187905|33.9923773|71.4498445|Hayatabad Medical Complex|hospital|hospital||||||||
+way|1450176056|33.9966307|71.4862224|sherpao hospital|hospital|hospital||||||||
+way|1595508489|34.0029351|71.5000881|Dr Ishtiaq Ahmad Cosmetic and Plastic Surgery Clinic|hospital|hospital|plastic_surgery;dermatology;skincare_clinic||||"Abdarra Road, Univeristy Road"||Mon-Fri 09:00-20:00|https://drishtiaq.com.pk
+relation|4468928|34.0101530|71.5685429|Lady Reading Hospital|hospital|hospital||||||||
+relation|13838308|33.9966033|71.4855810|MTI-KTH|hospital|hospital||||||||

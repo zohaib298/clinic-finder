@@ -1,0 +1,228 @@
+@type|@id|@lat|@lon|name|amenity|healthcare|healthcare:speciality|emergency|phone|contact:phone|addr:street|addr:full|opening_hours|website
+node|271105745|31.4767342|74.3714984|DHA Medical Center Phase III|hospital|hospital||yes|||St 29 Sec W Ph 3|||
+node|526681507|31.5024790|74.3116217|PU Health Center|hospital|||||||||
+node|563684371|31.5086817|74.3404910|متحده مسیحي روغتون.|hospital|hospital||yes||||||
+node|674141730|31.4967802|74.2631810|Social Security Hospital|hospital||||||Multan Road|||
+node|1357553198|31.4698510|74.2992722|Saadan Hospital|hospital|||yes|||Khayaban-e-Firdousi|||
+node|1357561220|31.4678948|74.3055729|Dr Muhammad Arsalan Butt - Iqra Medical Complex Johar Town|hospital|hospital|urology|yes|||Maulana Shaukat Ali Road||24/7|https://share.google/yYEdGcFIygiQxEg9y
+node|1366525560|31.5406655|74.3725825|Combined Military Hospital|hospital|||||||||
+node|2405855921|31.5324402|74.4376410|Zarrar Shaheed Trust hospital|hospital|||||||||
+node|2431251332|31.5624324|74.4330102|Zahid Health Home|hospital|||||||||
+node|2448144940|31.5408282|74.3138838|حمزه روغتون|hospital|||yes|+924237501597||Shama Road|||
+node|3199397501|31.4445291|74.2127518|Akhtar Saeed Trust Teaching Hospital|hospital|||||||||
+node|3228646369|31.5001040|74.3949245|Fauji Foundation Hospital|hospital||||||Bedian Road|||
+node|3237660889|31.4756654|74.3375093|Ittefaq Hospital|hospital|hospital|||||Ferozepur Road|||
+node|3356330684|31.5064399|74.3150274|Naseer Hospital|hospital|||||||||
+node|3940035722|31.5926873|74.4997202|"Basical Health Unit, Dograi Kalan, Lahore"|hospital|||no||||||
+node|3940059891|31.5660149|74.5208351|"Basic Health Unit (BHU), Chappa, Lahore"|hospital|||||||||
+node|3940075845|31.5258600|74.5436797|Basic Health Unit Manhala|hospital|hospital||||||||
+node|4122590191|31.5552453|74.3219040|سرجیکل یونٹ 1 HO کمرہ|hospital|||||||||
+node|4151573895|31.5124792|74.3284708|Hameed Latif |hospital|||||||||
+node|4238889189|31.5394654|74.3197705|Naz Hospital|hospital|hospital||||||||
+node|4295683022|31.5237787|74.3176300|Nobel Hospital|hospital||||||Rehmanpura|||
+node|4381296603|31.5238238|74.3228094|Wapda Hospital|hospital||||||Ferozepur Road|||
+node|4387273191|31.4653896|74.2357728|Farooq Hospital|hospital||||||Mohlanwal Road|||
+node|4399541791|31.5003756|74.3192307|Rasheed Hospital|hospital|||yes|||Main Boulevard Garden Town||24/7|
+node|4402012889|31.5618552|74.2964999|Haq Hospital|hospital||||||Sanda Rd|||
+node|4402013789|31.5616506|74.2993709|Haq Hospital|hospital|||||||||
+node|4406321890|31.5618699|74.3021605|غني روغتون|hospital||||||Sanda Rd|||
+node|4406333889|31.5126534|74.2997368|Farouque Hospital|hospital|||||||||
+node|4407652589|31.5534464|74.3057503|Suraya Azeem Hospital|hospital||||||Mazan Churbghi Rd|||
+node|4421288390|31.6243412|74.2802945|Ali Hospital|hospital||||04237931154||Jia Musa Road||24/7|
+node|4506559191|31.4568298|74.3206252|Layton Rahmatullah Benevolent Trust Eye Hospital (LRBT)|hospital|hospital|||||||"Mo-Th, Sa 07:00-14:00; Fr 07:00-12:00"|
+node|4552343394|31.5726833|74.3811572|ali hospital shalimar road|hospital||||||Shalimar Link Rd||24/7|
+node|4588859389|31.5670516|74.3810717|Al Ehsan Eye Hospital|hospital||||04236830303||Shalimar Link Rd||24/7|
+node|4666716091|31.5360880|74.2906133|Hussain Memorial Hospital|hospital||||(042) 37505082||Multan Road||24/7|
+node|4691717697|31.5745532|74.4259670|Fazal children & Gynaecologist clinic|hospital||||||||Mo-Su 18:00-01:00|
+node|4728023191|31.4695222|74.2983019|لطیف روغتون، جوهر ټاون|hospital||||||Khayaban-e-Firdousi|||
+node|4763503521|31.4557000|74.4621886|PKLI HOSPITAL|hospital|||||||||
+node|4773446736|31.4617216|74.3099314|ڈاکٹر خواجہ احد ہسپتال|hospital||||923225660863||Al Madina Road Township||Mo-Fr 10:00-19:40|
+node|4910219491|31.6303345|74.2874878|Bajwa Hospital|hospital||||||Grand Trunk Road|||
+node|4910219502|31.6246632|74.2886379|Secretariat Punjab Social Security Hospital|hospital||||||Grand Trunk Road|||
+node|4910585745|31.6259547|74.2962832|Govt. Maternity Hospital|hospital|hospital|||||Grand Trunk Road|||
+node|4910585768|31.6176665|74.2546268|بلال کیئر ہسپتال|hospital||||||Lahore Sheikhupura Road|||
+node|4910585783|31.6122040|74.2617907|Saira Meraj Hospital|hospital||||||Jaranwala - Lahore Road|||
+node|4912291845|31.5963249|74.3003191|Alle Fatima Hospital|hospital||||||Grand Trunk Road|||
+node|4912291870|31.5875447|74.3058519|Zakariya Hospital|hospital||||||Data Darbar Road|||
+node|4912575644|31.5978128|74.3105061|Dr.A.Q Khan Hospital|hospital||||||Ahmed Ali Road|||
+node|4916641149|31.4837301|74.2993781|ٹائمز ہسپتال|hospital||||||Usmani Road|||
+node|4916641155|31.4822429|74.2979608|بخاری لیبز الرجی سنٹر|hospital||||||Maulana Shaukat Ali Road|||
+node|4916785709|31.4748175|74.3016359|احسان ممتا ز ہسپتال|hospital||||||Maulana Shaukat Ali Road|||
+node|4916785718|31.4728234|74.3028675|Clapp Hospital|hospital||||||Maulana Shaukat Ali Road|||
+node|4920146640|31.4911959|74.3373602|Al-Rehman Hospital|hospital||||||Service Road|||
+node|4945573322|31.5516784|74.3625670|بلوچ اسپتال|hospital||||||Allama Iqbal Road|||
+node|4963317421|31.5610030|74.3126194|Family Hospital|hospital||||||Farid Court Road|||
+node|4974663321|31.5181442|74.2859262|بجوا روغتون|hospital|||||||||
+node|5016859021|31.4762453|74.2441260|ایل آر بی ٹی آئی ہسپتال|hospital||||||Multan Road|||
+node|5016859022|31.4720389|74.2610578|Mughal eye hospital|hospital||||||Expo Centre Road|||
+node|5163148223|31.4585742|74.2764677|Zhong Ba Hospital|hospital||||||Main Boulevard|||
+node|5213730433|31.4361716|74.3557200|Zia Hospital|hospital||||03018447906||Ferozepur Road||24/7|https://www.ziahospital.com/
+node|5251896791|31.4841282|74.4080140|"Defence Skin, Laser & Cosmetology Clinic"|hospital|hospital|||||Ghazi Road|||
+node|5253925861|31.5172060|74.2933029|Al Shafi Hospital|hospital|hospital||yes|||Main Boulevard Allama Iqbal Town|||
+node|5253925862|31.5350331|74.3430323|Ammar Medical Complex|hospital|hospital|||||Jail Road|||
+node|5253925863|31.5019270|74.3627695|Cavalry Hospital Lahore|hospital|hospital|||||Ali Zeb Road|||
+node|5253925865|31.5356200|74.3279812|Fatima Memorial Hospital|hospital|hospital|||||Shadman Market Boulevard|||
+node|5254181752|31.5117148|74.3058327|Salma Sarfraz Hospital|hospital|hospital|||||Wahdat Road|||
+node|5254181756|31.4825003|74.3422146|Ghulab Devi Chest Hospital|hospital|hospital|||||Ferozepur Road|||
+node|5254181759|31.5376013|74.3373639|مید سېټي روغتون|hospital|hospital|||||Jail Road|||
+node|5254181760|31.5370847|74.3380559|Omar Hospital|hospital|hospital|||||Jail Road|||
+node|5254181761|31.5365909|74.3389089|O M C Hospital|hospital|hospital|||||Jail Road|||
+node|5254181762|31.5344082|74.3448097|Punjab Medical Center|hospital|hospital|||||Jail Road|||
+node|5254181763|31.5334498|74.3436510|Akram Complex Hospital|hospital|hospital|||||Zafar Ali Road|||
+node|5254181765|31.5153125|74.3456471|Hijaz Hospital Lahore|hospital|hospital|||||Sir Syed Road|||
+node|5255279603|31.5118667|74.3275649|Hameed Latif Hospital|hospital|hospital|||||Ferozepur Road|||
+node|5255279604|31.5131929|74.3276328|Medicare Hospital|hospital|hospital||yes|||Ferozepur Road|||
+node|5255279607|31.5380944|74.3512745|Surgimed Hospital Lahore|hospital|hospital||yes|||Zafar Ali Road|||
+node|5255279609|31.5421941|74.3314304|Lahore Medical Complex|hospital|hospital||yes|||Jail Road|||
+node|5255279610|31.5424821|74.3329753|Diabetic's Institute of Pakistan|hospital|hospital|||||Jail Road|||
+node|5255279611|31.5422444|74.3336647|Race View Maternity Hospital|hospital|hospital|||||Jail Road|||
+node|5255279613|31.5041237|74.3295275|زینب میموریل ہسپتال|hospital|hospital|||||Main Boulevard Garden Town|||
+node|5255279614|31.5771606|74.3808563|زاہدہ ویلفیئر ہسپتال|hospital|hospital|||||Shalimar Link Road|||
+node|5255279615|31.5777685|74.3813928|Arif Children Hospital|hospital|hospital|||||Shalimar Link Road|||
+node|5255279616|31.5769504|74.3813123|Shehnaz Hospital|hospital|hospital|||||Shalimar Link Road|||
+node|5255424738|31.4886992|74.3802433|Rasheed Hospital|hospital|hospital|||||Khyaban e Jinnah|||
+node|5255424739|31.5900053|74.5020634|Ghurki Hospital|hospital|hospital|||||Link Rd to GT Road|||
+node|5255424740|31.5391648|74.3711747|CMH Lahore|hospital|hospital||yes|||Shami Road|||
+node|5255424742|31.4974458|74.2634500|Cardiology Department|hospital|hospital|cardiology||||Multan Road|||
+node|5255424743|31.4741883|74.3064220|Khairun Nisa Hospital|hospital|hospital|||||Faisal Town|||
+node|5255424745|31.4936178|74.3754726|Prime Care Hospital|hospital|hospital|||||Khyaban e Jinnah|||
+node|5255461641|31.5371209|74.2905023|Lahore Psychiatric Hospital|hospital|hospital|||||Multan Road|||
+node|5255461642|31.5585998|74.3174214|Kazi Hospital|hospital|hospital||yes|||Temple Rd|||
+node|5255461643|31.5582981|74.3172230|Ramzan Ali Syed Memorial Hospital|hospital|hospital|||||Temple Rd|||
+node|5255461644|31.5566737|74.3164425|Bismillah Hospital|hospital|hospital|||||Temple Rd|||
+node|5255461648|31.5807937|74.2997071|TB Hospital|hospital|hospital|||||Bilal Ganj|||
+node|5255461649|31.5484926|74.3159814|Chinese Heart & General Hospital (CHGH)|hospital|hospital|||||Jail Road|||
+node|5255461650|31.4812146|74.3122320|Saira Memorial Hospital|hospital|hospital|||||Model Town|||
+node|5255461651|31.4809113|74.3107957|National Medical Centre|hospital|hospital||yes|||Model Town|||
+node|5255465170|31.4337652|74.4676830|Avicenna Hospital|hospital|hospital|||||Rohi Nala Road|||
+node|5255562361|31.5467613|74.3821858|Cantonment General Hospital|hospital|hospital|||||Dehli Road|||
+node|5255562362|31.4693274|74.2993999|Niazi Hospital|hospital|hospital|||||Khayaban-e-Firdousi|||
+node|5255562363|31.5855462|74.3378224|Hameed Latif Hospital Misri Shah Branch|hospital|hospital|||||Akbar Rd|||
+node|5255562364|31.5854742|74.3361973|Tariq Hospital|hospital|hospital|||||Akbar Rd|||
+node|5255562365|31.5869836|74.3370342|قومی ہسپتال اور میڈیکل سینٹر|hospital|hospital|||||Aziz Road|||
+node|5255578919|31.4666168|74.2942164|جمیله فریدی روغتون|hospital|hospital|||||Khyaban e Fardosi|||
+node|5255578920|31.5228586|74.2759464|Khushnood Hospital|hospital|hospital||yes|||Multan Road|||
+node|5255643554|31.4441762|74.2778190|Liaqat Hospital|hospital|hospital|||||PIA Main Blvd|||
+node|5255673574|31.5183213|74.3404069|Amanat Eye Hospital|hospital|hospital|||||Ghalib Road|||
+node|5255673575|31.5179704|74.2925226|Al Razi Healthcare|hospital|hospital|||||Main Boulevard Allama Iqbal Town|||
+node|5255673576|31.5021767|74.3448274|Bari Clinic & Hospital|hospital|hospital||yes|||Ali Zaib Road|||
+node|5255673577|31.5014054|74.3425527|IOM Health Assessment Centre|hospital|hospital|||||علی زیب روڈ|||
+node|5255673578|31.5853214|74.3874590|Hina Hospital|hospital|hospital||yes|||Grand Trunk Road|||
+node|5255745909|31.5880659|74.4027969|Madina Eye Hospital|hospital|hospital|||||Grand Trunk Road|||
+node|5255745910|31.5410158|74.3024188|Samanabad Hospital|hospital|hospital||yes|||Samanabad Main Blvd||24/7|
+node|5259593880|31.5845909|74.3269866|Mian Muhammad Nawaz Sharif Hospital|hospital|hospital||yes|||Yakki Gate Bazaar|||
+node|5259654960|31.5821198|74.3767228|Mussarat Razzaq Hospital|hospital|hospital|||||Grand Trunk Road|||
+node|5259654961|31.4082029|74.2602678|Hameeda Memorial Hospital|hospital|hospital|||||Sunrise Road|||
+node|5259654963|31.5168576|74.2937325|Singapore Medical Centre|hospital|hospital||yes|||Main Boulevard Allama Iqbal Town|||
+node|5259654969|31.4800200|74.4229598|Geo Hospital|hospital|hospital||yes|||Bedian Road|||
+node|5259747059|31.5087782|74.3458034|Fazal Cardiac Hospital|hospital|hospital|||||Noor Jahan Road|||
+node|5259747061|31.5351972|74.3348009|د پنجاب ذهني روغتیا انسټیټیوټ|hospital|hospital|||||Lnk Cannal rd|||
+node|5259747062|31.5229354|74.3443990|Hospital Hudson Silva Lions Eye Hospital|hospital|hospital||yes|||Hali Road|||
+node|5259747063|31.4949556|74.3928245|Ayesha Hospital|hospital|hospital||yes|||Nishat Colony Road|||
+node|5259747064|31.5717422|74.3811123|Ali Hospital|hospital|hospital|||||Shalimar Link Road|||
+node|5259747065|31.4764633|74.2441672|پرل انٹرنیشنل ہسپتال|hospital|hospital|||||Multan Road|||
+node|5259747066|31.4498082|74.3076034|Chaudhry Rehmat Ali Memorial Hospital|hospital|hospital|||||Chaudhry Rehmat Ali Road|||
+node|5259747067|31.5710909|74.2981105|Muhammadi Hospital|hospital|hospital|||||Abdali Road|||
+node|5259747068|31.5028083|74.2682073|Gondal Hospital|hospital|hospital|||||Multan Road|||
+node|5259747070|31.5038003|74.2653791|Al Noor Hospital|hospital|hospital|||||Awan Town Main Road|||
+node|5259837117|31.5537125|74.2981412|Ishaq Haroon Hospital|hospital|hospital||||||||
+node|5259837118|31.4467396|74.2693053|Roshaan Hospital|hospital|hospital|||||Khyaban-e-Jinnah|||
+node|5259837119|31.5542357|74.3573130|Defence National Hospital|hospital|hospital|||||Allama Iqbal Road|||
+node|5259837120|31.6155923|74.2724153|کلسوم سرجیکل ہسپتال|hospital|hospital|||||Jaranwala - Lahore Road|||
+node|5259838821|31.6149870|74.2695614|PrimeCare Medical Complex|hospital|hospital|||||Jaranwala - Lahore Road|||
+node|5259838822|31.5619056|74.3028718|Rahim Hospital|hospital|hospital|||||Sanda Rd|||
+node|5259838823|31.5619307|74.3006778|Haq Orthopedic Hospital|hospital|hospital|||||Sanda Rd|||
+node|5259838825|31.5337593|74.3284349|شادمان جنرل ہسپتال|hospital|hospital|||||Shadman Market Boulevard|||
+node|5259838826|31.5353527|74.3286172|Amina Medical Complex|hospital|hospital|||||Shadman Market Boulevard|||
+node|5259958801|31.5607429|74.3894088|Ghaziabad Government Hospital Lahore|hospital|hospital|||||UBD Canal Bank Road|||
+node|5259958802|31.4426592|74.2957946|Wazir Hospital|hospital|hospital|||||College Road|||
+node|5259958804|31.5570942|74.3236314|Rasheed Hospital|hospital|hospital|||||Mall Road|||
+node|5259958805|31.4556252|74.3659617|Makhdoom Memorial Hospital|hospital|hospital|||||Kamahan Road|||
+node|5259958806|31.4941177|74.3118532|Lahore Speciality Hospital|hospital|hospital|||||Usmani Road|||
+node|5259958807|31.5624332|74.3444831|Mother Care Center|hospital|hospital|||||Durand Road|||
+node|5259958810|31.4943625|74.2792822|ممتاز بختاور ہسپتال|hospital|hospital|||||Wahdat Road|||
+node|5259958811|31.5181040|74.3854299|PAF Hospital|hospital|hospital||yes|||Munir Road|||
+node|5260103781|31.5513583|74.3609663|Ariba Gynae Clinic|hospital|hospital|||||Allama Iqbal Road|||
+node|5260103785|31.5521674|74.3624388|Rashida Hospital|hospital|hospital|||||Allama Iqbal Road|||
+node|5260103786|31.5525948|74.3618648|حمزہ میڈیکل کمپلیکس|hospital|hospital|||||Allama Iqbal Road|||
+node|5260103787|31.4620272|74.2448532|Al Shifa Hospital|hospital|hospital|||||Raiwind Road|||
+node|5260103789|31.4248962|74.3378297|Mufaza Tul Hayat Hospital|hospital|hospital|||||Link Defence Road|||
+node|5260103790|31.4245439|74.3572983|Noor Hospital|hospital|hospital|||||Ferozepur Road|||
+node|5260103791|31.5289089|74.3225540|Pakistan Society for Rehabilitation of The Disabled|hospital|hospital|||||Ferozepur Road|||
+node|5260103793|31.5592440|74.3125849|Badar Medical Complex|hospital|hospital||yes|||Begum Road|||
+node|5260103794|31.5868674|74.3468450|City Hospital|hospital|hospital|||||Iqbal Road|||
+node|5260103795|31.5667290|74.2909238|Faran Hospital|hospital|hospital|||||Abdali Road|||
+node|5260182540|31.5898990|74.3287333|Rabia Welfare Hospital|hospital|hospital|||||Mehboob Road|||
+node|5267413985|31.5484343|74.3571591|Mian Meer Welfair Hospital|hospital|hospital|||||UBD Canal Bank Road|||
+node|5273631734|31.5698719|74.3384901|کېرنس رېلوې روغتون|hospital|hospital||yes|||Allama Iqbal Road|||
+node|5276934827|31.5350141|74.3399776|Mian Medical Complex|hospital|hospital|||||Jail Road|||
+node|5276934828|31.5364886|74.3390281|Rana Laser Ent Centre|hospital|hospital|||||Jail Road|||
+node|5334281221|31.4748636|74.3030329|Al-Nasar|hospital|||||||||
+node|5510293626|31.3758245|74.1707818|Animal Hospital|hospital||||||Liaqat Ali Khan Avenue|||
+node|5510293822|31.3801195|74.1695864|Life Hospital|hospital|||||||||
+node|5684856922|31.5615672|74.2997606|National Eye Centre|hospital|hospital|ophthalmology||+924237171681||Sanda Road|||
+node|7165556234|31.4715382|74.2694031|Dental Experts Johar Town Lahore|hospital|hospital|dentist||923009495903||Fatimiyyah Road|||https://dentalexperts.pk
+node|7244238288|31.5788726|74.3140407|Malik Jalal Din Hospital|hospital||||||Lohari Gate Bazaar|||
+node|7618345201|31.4995263|74.3666831|Al Mairah Dental and Cosmetics Clinic|hospital|hospital|||||"Mini Market , Cavalry Ground, Opp to khlaid Masjid"|||
+node|8205628886|31.4737330|74.2956775|Shazia Zahid Medical Centre|hospital|hospital|gynaecology;surgery;general|yes|03208458445||Saadat Street Near Jutt Chowk near BOR Society Johar Town Lahore|||https://shazia-zahid-medical-centre.business.site/
+node|8252241917|31.5485408|74.3047584|Dr Sadaqat Balouch|hospital|||||||||
+node|8252242017|31.5485441|74.3047362|Dr Sadaqat Balouch (Withdrawal Specialist)|hospital|||||||||
+node|8597534130|31.4027301|74.2325973|University of Lahore Teaching Hospital|hospital|hospital|physiotherapy;general;ophthalmology;paediatrics;orthopaedics;dermatology;psychiatry;urology;covid19;cardiology;neurology|yes|||defence road|||
+node|8927949517|31.4519654|74.2678336|Sakina hospital johar town|hospital|||||||||
+node|9325952208|31.6579532|74.2825636|ٹی ایچ کیو ہسپتال|hospital|hospital||||||||
+node|9383530553|31.4710831|74.2986453|Zeerak Matab (Herbal & Hijama)|hospital|hospital|||||"Block-E, Johar Town"|||
+node|10734314530|31.4835473|74.2991692|The Dental Suite by Dr. Mujtaba Anwar|hospital|hospital|dentist;general;orthodontics;periodontics_(gum_disease);endodontics_(root_canal_treatment);implant_dentist;cosmetic_dentist;aesthetic_dentist;dental_oral_maxillo_facial_surgery;dental;dental_clinic|yes|||"Faisal Town, Opposite Allama Iqbal Medical College & Jinnah Hospital"|||
+node|10816641505|31.5382616|74.3058757|Asghar Hospital|hospital|hospital|||||Ghazali Road|||
+node|12622278646|31.4421421|74.4297974|ذیرک مطب ہربل اور حجامہ۔|hospital|hospital|naturopathy;herbalism;homeopathy;chiropractic;unani;ayurveda;traditional_chinese_medicine||||"Sector-C, Askari-11"|||
+node|13091899518|31.4546131|74.2665970|GeroX®|hospital|hospital|geriatrics||||Nazaria-e-Pakistan Avenue|||
+node|13417617884|31.5446272|74.4197759|HMC Hospital|hospital|hospital|||||Zarar Shaheed Road|||
+node|13417622920|31.5318849|74.4538145|MedEast Hospital|hospital|hospital|||||Imperial Main Road|||
+node|14000936501|31.4370250|74.2809287|Evercare Hospital|hospital|hospital||||||||
+node|14003822851|31.5319925|74.3245994|Pak Hospital|hospital|hospital|gynaecology;surgery;paediatrics;cardiology;gastroenterology;pulmonology;urology;dentist;diagnostic_radiology;otolaryngology;general;orthopaedics|yes|04237429517||||24/7|https://pakhospital.com.pk/
+node|14007471801|31.5317452|74.3234228|پاک ہسپتال|hospital||||+923111444608||Shah Jamal Road||24/7|https://pakhospital.com.pk
+node|14277235568|31.5470035|74.2731678|Riaz Mansoor Trust Hospital|hospital|hospital||||||||
+node|14277412024|31.5500409|74.2764246|Doctor's Medical Center|hospital|hospital||||||||
+node|14379182507|31.5635730|74.3402737|Pakistan Homeopathic Hospital|hospital|hospital||||||||
+way|151735321|31.4554353|74.3501024|Lahore General Hospital|hospital|hospital|||||Ferozepur Road|||
+way|151736920|31.5711365|74.3153924|مایو روغتون|hospital|hospital||yes|||Hospital Road|||
+way|152214521|31.4794521|74.2800878|Doctors Hospital|hospital|||yes|92-42-35302701-14||UBD Canal Bank Road|||https://doctorshospital.com.pk/contact/
+way|152215400|31.5752446|74.3798169|شالامار ہسپتال|hospital|hospital||yes|||Shalimar Link Road|||
+way|152319376|31.5393945|74.3340449|سروسز ہسپتال|hospital|hospital||yes|||Jail Road|||
+way|164230651|31.4483135|74.2718439|Shaukat Khanum Memorial Cancer Hospital & Research Center|hospital|||designated|||Khayaban-e-Firdousi|||
+way|230676451|31.5091116|74.3089963|Shaikh Zayed Medical Complex|hospital|hospital||||||||
+way|231838075|31.5541940|74.3219281|سر گنگا رام ہسپتال|hospital|hospital|||||Queen's Road|||
+way|291409471|31.5866783|74.3081557|Punjab Dental Hospital|hospital|||yes||||||
+way|319648873|31.5737936|74.3154919|Lady Aitchison Hospital|hospital|hospital|||||"Mayo Hospital Rd, Anarkali Bazaar Lahore"|||
+way|363559899|31.5238248|74.3228093|WAPDA Hospital|hospital|||||||||
+way|363567235|31.5052927|74.3304229|Masood Hospital|hospital|hospital||yes|||Ferozepur Road|||
+way|363567266|31.5083259|74.3410879|یونائیٹڈ کرسچن ہسپتال|hospital|hospital||||||||
+way|383245067|31.4821456|74.3439002|Gulab Devi Memorial Hospital|hospital|hospital||||||||
+way|444999921|31.3876947|74.1878186|Bahria International Hospital|hospital|hospital||yes|||Bahria Town Main Boulevard|||
+way|606849269|31.5780358|74.3018245|داتا دربار ہسپتال|hospital|hospital||||||||
+way|607141169|31.5807071|74.2997576|Infectious Diseases Hospital|hospital|hospital||||||||
+way|607798443|31.5846139|74.3136377|سید مٹھا ہسپتال|hospital|hospital||||||||
+way|617274671|31.5548344|74.3152148|Mozang Teaching Hospital|hospital|hospital||||||||
+way|761672831|31.5944143|74.3544385|Bhatti Hospital|hospital|hospital||||||||
+way|761860753|31.5738554|74.3296375|Government Nawaz Sharif Hospital|hospital|hospital||||||||
+way|761929357|31.5464003|74.3836538|Safia Hanif Trust Hospital|hospital|hospital||||||||
+way|761929361|31.5465030|74.3824991|کینٹونمنٹ بورڈ جنرل ہسپتال|hospital|hospital||||||||
+way|761930868|31.5416246|74.3720744|Combined Military Hospital|hospital|hospital||||||||
+way|762987125|31.5763466|74.2876514|Mian Munshi Hospital Lahore|hospital|hospital||||||||
+way|996202526|31.4844525|74.2970181|Jinnah Hospital Lahore|hospital|hospital|||||Maulana Shaukat Ali Road|||
+way|1009490638|31.5581400|74.3086301|بشیر میموریل ٹرسٹ ہسپتال آنکھ|hospital|hospital||||||||
+way|1012009320|31.5055860|74.2692115|Al-Mansoor Pharmacy|hospital|hospital||||||||
+way|1017334278|31.4710662|74.2985592|Zeerak Matab (Herbal & Hijama|hospital|hospital||||||||
+way|1234281295|31.5917055|74.4588461|THQ Manawan|hospital|hospital|||||گرینڈ ٹرنک روڈ|||
+way|1245233164|31.5898056|74.5027135|Ghurki Hospital|hospital|hospital||||||||
+way|1263555396|31.4016572|74.1604377|Citi Hospital Lahore|hospital|hospital||yes||||||
+way|1474749039|31.5259301|74.5439583|Besic Health Unit Manhala|hospital|hospital||||||||
+way|1532929630|31.4832208|74.3218954|Model Town Hospital|hospital|hospital||||||||
+way|1564503959|31.5019271|74.3627794|Cavalry Hospital|hospital|hospital|||042-36652116-18|||"44-45 Cavalry Ground Ext, Lahore-Cantt."||https://cavalryhospital.com
+way|1565779987|31.5546368|74.3103967|Filter Clinic Lytton Road|hospital|hospital|||||Lytton Road|55-Lytton Road Lahore||
+way|1565780026|31.5580947|74.3088280|Muhammad Bashir Memorial Eye (Trust) Hospital|hospital|hospital||||||||
+way|1576382923|31.4891026|74.3802971|Aadil Hospital|hospital|hospital|||(92) (42) 3666 1216||Main Boulevard D.H.A|"Aadil Hospital, Main Boulevard D.H.A, Lahore Cantonment, Lahore, 54000, Pakistan"||
+way|1576382929|31.4898314|74.3785883|Akram Eye Hospital|hospital|hospital||||||||
+way|1576382945|31.4936130|74.3754651|Prime Care Hospital & Medical Center|hospital|hospital||||||||
+way|1576382949|31.4887450|74.3802582|Rasheed Hospital|hospital|hospital||||||||
+way|1590406862|31.5358936|74.2906711|Hussain Memorial Hospital|hospital|hospital||||||||
+relation|12285216|31.5492382|74.3599110|CDGL Govt Hospital Mian Meer|hospital|hospital|||+924236633415|||||

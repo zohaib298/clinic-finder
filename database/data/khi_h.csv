@@ -1,0 +1,871 @@
+@type|@id|@lat|@lon|name|amenity|healthcare|healthcare:speciality|emergency|phone|contact:phone|addr:street|addr:full|opening_hours|website
+node|479737407|24.8563966|67.0544131|Alvi Dental Hospital|hospital|hospital|||||SMCHS|||
+node|1410491679|24.9223154|67.0885875|RAB Medical Centre|hospital||||||Allama Shabbir Ahmed Usmani Road|||
+node|1410491682|24.9215799|67.0882897|Samdani Hospital|hospital|hospital||||||||
+node|1428217425|24.8810104|66.9452126|Family Wing|hospital|||||||||
+node|1428217500|24.8819837|66.9471331|PAF Hospital|hospital|||||||||
+node|1428217511|24.8801187|66.9486035|M I Room|hospital|||||||||
+node|1428265981|24.8881829|66.9529916|Medical Institute|hospital|||||||||
+node|2671312033|24.9265842|67.0646827|Agha Khan Hospital for Women|hospital|||||||||
+node|2671409823|24.9239276|67.0447127|Ziauddin Hospital North Nazimabad|hospital||||||Allama Rasheed Turabi Road|||
+node|3945273627|24.9381578|67.1487787|Dr Essa Clinical Laboratory|hospital|hospital||||||||
+node|3947043735|24.9388891|67.1493164|Al Rehman Hospital|hospital|hospital||||||||
+node|4319407286|24.9243463|67.0469145|Zia uddin Hospital (OPD)|hospital|||||||||
+node|4344000389|24.9494808|67.2143210|CMH Malir|hospital|||yes|||Fouji Road|||
+node|4367461191|24.9252601|67.0914869|Taj Medical Center|hospital||||||Gulshan Chowk Fly Over|||
+node|4430621589|24.8253838|67.0771614|Shaukat Khanum Memorial Cancer Hospital-Phase 7|hospital|hospital|radiology|yes|||اسٹریٹ 1|||
+node|4496336860|24.9225212|67.0922155|Akhtar Eye Hospital|hospital|||||||||
+node|4610363491|24.8594455|67.0116782|"Civil hospital, Karachi"|hospital||||||Hospital Road|||
+node|4611200091|24.8976232|67.0783887|NIBD Hospital|hospital||||||Sir Shah Muhammad Suleman Road|||
+node|4724110185|24.8167004|67.0314159|Parklane Hospital|hospital|||||||||
+node|4734023561|24.8868015|67.0533003|Usmania Hospital|hospital|||yes|||Shahrah-e-Millat|||
+node|4734023597|24.9314545|67.0383043|Safi Hospital|hospital||||||Sher Shah Suri road|||
+node|4734370142|24.8833270|67.0822341|Zubaida Medical Hospital|hospital|||yes|||Ghazi Salahuddin Rd|||
+node|4734370156|24.8809599|67.0635735|Medicare Cardiac & General Hospital|hospital||||||Shaheed e Millat Road|||
+node|4737625706|24.8863792|67.1547019|Ali Medical Complex|hospital||||||Shahrah e Faisal|||
+node|4737664783|24.8851411|67.1750989|FOMG Hospital|hospital||||||Shahrah e Faisal|||
+node|4737680866|24.8836544|67.1792429|Doctors Plaza|hospital||||||National Highway|||
+node|4737685500|24.8831173|67.1805947|Aga Khan University Hospital Medical Centre Malir|hospital||||||National Highway|||
+node|4737685501|24.8830274|67.1809059|Dr Atiq Orthopedic & Medical Centre|hospital||||||National Highway|||
+node|4737689208|24.8826404|67.1820404|Al Mumtaz Hospital|hospital||||||National Highway|||
+node|4737689209|24.8825099|67.1821684|Nehal Hospital|hospital||||||National Highway|||
+node|4737716791|24.8806454|67.1856912|Dr Khan Laboratory & Diagnostic Centre|hospital||||||National Highway|||
+node|4737716792|24.8805309|67.1858192|Hassan General Hospital|hospital||||||National Highway|||
+node|4737814936|24.8591711|67.2079895|Aurangzeb Hospital|hospital||||||National Highway|||
+node|4737820029|24.8544435|67.2108299|Hamid Hospital|hospital||||||National Highway|||
+node|4738010732|24.9204202|67.0310582|Midway Hospital|hospital||||||Nawab Siddique Ali Khan Road|||
+node|4738010733|24.9211529|67.0296122|Abbasi Shaheed Trauma Centre|hospital||||||Nazimabad 3|||
+node|4738085528|24.9249885|67.0332063|Hanif Hospital Diagnostic Centre|hospital||||||North Nazimabad Block B|||
+node|4738085531|24.9251860|67.0342450|Asghar Hospital|hospital||||||North Nazimabad Block B|||
+node|4738135542|24.9291492|67.0361313|لائف لائن ہسپتال|hospital|hospital||||||||
+node|4739321179|24.8378316|67.2932872|Madina Medical Center|hospital||||||North West Industrial Zone|||
+node|4739587133|24.9416803|67.0492284|MediComplex Hospital|hospital||||||Shahrah e Jahangir|||
+node|4739600300|24.9457973|67.0496945|Remedial Center - Hospital & Nursing Home|hospital||||||Shahrah e Sher Shah Suri|||
+node|4739617892|24.9464177|67.0531585|Alvi's Skin and Laser Complex (Dr Khurshid H Alvi)|hospital||||||2nd Street N|||
+node|4739775279|24.9318047|67.0517254|Munawar Hospital|hospital||||||Allama Rasheed Turabi Road|||
+node|4739833640|24.9339756|67.0801691|Hopes Medical Store At Cardio|hospital||||||Hashmi Street|||
+node|4739833641|24.9339100|67.0802118|Kkf  Medical Store|hospital||||||Hashmi Street|||
+node|4739903920|24.9384972|67.0337553|Agha Khan Diagnostic Center|hospital||||||Shahrah Noor Jahan|||
+node|4740020139|24.9727584|67.0630717|North Karachi Hhospital|hospital||||||Shahrah Sher Shah Suri|||
+node|4740020151|24.9657302|67.0585065|Shed Homes Complex & Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|4740020152|24.9658840|67.0568476|Aiwan e Tijarat O Sanat Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|4740117260|24.9495187|67.0529808|Mumtaz Hospital|hospital||||||North Nazimabad Block K|||
+node|4741397133|24.9631608|67.0611149|Government Children Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|4741525043|24.9381866|67.0662705|Rafah e Aam Medical Centre|hospital|hospital||yes|||Allama Rasheed Turabi Road|||
+node|4741616553|25.0224775|67.1287760|Aga Hospital|hospital|||||||||
+node|4741865099|25.0163167|67.1301263|Asfar Memorial Hospital|hospital||||||Quaid Avenue|Gulshan e Maymar Sector W||
+node|4741865106|25.0145041|67.1275930|Maymar Medical Center|hospital||||||11th Street|||
+node|4757902881|24.9260060|67.0152528|Sindh Social Scurity Hospital|hospital|||||||||
+node|4757978642|24.9272234|67.0155671|Kulsum Bai Valika Hospital|hospital|||||||||
+node|4758017032|24.9006702|67.1059825|Kashif Iqbal Thalassemia Care Center|hospital|hospital|thalassemia|no|+922134981190||Dalmia Cement Factory Road|||
+node|4761891272|24.8162234|67.0222861|Clifton Kidney & General Hospital|hospital||||||Clifton|||
+node|4762117190|24.8904754|67.0676323|Liaquat National Hospital & Medical College|hospital|hospital||yes|+9221111456456||اسٹیڈیم روڈ|||https://lnh.edu.pk
+node|4762613097|24.9142658|67.0571429|Usman Memorial Hospital|hospital||||||Shahrah Humayun|||
+node|4764497924|24.9010447|67.1857547|Umeed-e-Seher Old Age Home|hospital||||||Hashim Raza Road|||
+node|4764575641|24.9024811|67.1888620|"DHO Malir, Model Town Health Office"|hospital||||||Saudabad Road|||
+node|4764575642|24.9027827|67.1887172|Model Colony Town Hospital|hospital||||||Saudabad Road|||
+node|4764575650|24.9018631|67.1915952|Shiraz Medical Center|hospital||||||Saudabad Road|||
+node|4767455641|24.9024554|67.1976322|Pakistan Health Care Trust Hospital|hospital||||||Begum Khursheed Road|||
+node|4767455654|24.9013601|67.2010517|Sindh Heart Hospital|hospital||||||Begum Khursheed Road|||
+node|4767455692|24.9030267|67.2112591|Government Saudabad Hospital|hospital||||||Liaqat Road|||
+node|4767455693|24.9034440|67.2113618|Khokrapar No.2 Govt Hospital|hospital||||||Liaqat Road|||
+node|4767455701|24.8980210|67.2144589|Alleviate Addiction Suffering Trust|hospital|||||||||
+node|4767647536|24.8848673|67.2247678|Al-Ibrahim Eye Hospital|hospital||||||Memon Goth Road|||
+node|4767920570|24.8811766|67.1452999|Cardiac Emergency Centre|hospital||||||Shah Faisal|||
+node|4769325040|24.8697192|67.0346649|Hashmanis Hospital|hospital||||||Jacob Line|||
+node|4769518748|24.8379987|67.1188283|East Side Hospital - Korangi|hospital||||||Korangi Road|||
+node|4769800425|24.8191120|67.1071389|Bilqees Memorial Hospital|hospital||||||Korangi Road|||
+node|4769800426|24.8197054|67.1078114|Bilquees Hospital|hospital||||||Korangi Road|||
+node|4769800460|24.8189304|67.1162105|New Urgent Care Hospital|hospital|hospital|||||Landhi Road|||
+node|4769800475|24.8146775|67.1201602|Sheikh Muhammad Saeed Memorial Hospital|hospital|hospital||||||||
+node|4769937767|24.8222261|67.1332626|Shahid Medical Center Korangi 1|hospital||||||Landhi Road|||
+node|4769977947|24.8811720|67.0692613|Hussaini Hospital|hospital||||||Alamgir Road|||
+node|4772708950|24.9095495|67.1205288|Rida Medical Centre|hospital|hospital|||||Professor Ghafoor Ahmed Road|||
+node|4773096210|24.9260149|67.1073175|The Modern Hospital|hospital|hospital|emergency;internal;general;paediatrics;gynaecology;orthopaedics;neurosurgery;surgery;cardiology;nephrology;neurology;oncology;dermatology;endocrinology;ophthalmology;otolaryngology;psychiatry;urology;radiology;gastroenterology;pulmonology;pathology|yes|+92 21 111 864 864|+92 21 111 864 864|University Road|Gulshan e Iqbal Block 7|24/7|https://themodernhospital.com/
+node|4773096342|24.9363420|67.1392996|Zain Hospital|hospital||||||University Road|||
+node|4773122772|24.9336331|67.1396225|Batool General Hospital|hospital|hospital|||||Abul Asar Hafeez Jalandhari Road|||
+node|4773268349|24.8804797|67.0619932|Fatima Dental Hospital|hospital||||||Khalid Bin Waleed Road - PECHS|||
+node|4773326177|24.8835751|67.0653477|Vision Trust|hospital||||||Bmchs Road No 15|||
+node|4773373082|24.8840214|67.0726868|Health Vision Hospital|hospital||||||Siraj ud Dula Rd|||
+node|4773397451|24.8740947|67.0740445|Hill Park General Hospital|hospital||||||Shaheed-e-Millat Service Rd|||
+node|4773397455|24.8728007|67.0734853|Bait-ul-sukoon Cancer hospital|hospital||||||Lal Muhammad Chaudary Rd|||
+node|4773397457|24.8721906|67.0739383|Samad Clinic Shaheed-e-Millat Rd karachi|hospital||||||Lal Muhammad Chaudary Rd|||
+node|4774619852|24.8370967|67.0698798|Boulevard Hospital|hospital|hospital|||||DHA Phase 1|||
+node|4774671213|24.8806760|67.0639450|Al-Khaleej Towers|hospital||||||Shaheed e Millat Road|||
+node|4775013572|24.8774916|67.0645001|Role Model Hijama Centre|hospital||||||Dehli Saudagar Road No  4|||
+node|4775014532|24.8851380|67.0535524|Fawad Eye Hospital|hospital||||||Achar Gali|||
+node|4781359939|24.8980493|67.0693077|Babar Hospital|hospital||||||University Road|||
+node|4783144512|24.8363586|67.2633692|Razia Medical Centre|hospital||||||Mehran Highway|||
+node|4783144514|24.8362259|67.2609315|Saleh Shifa Hospital|hospital||||||Mehran Highway|||
+node|4785947196|24.8211201|67.0314052|Clifton Hospital|hospital||||||Clifton|||
+node|4785947197|24.8517423|67.0471346|جناح ہسپتال|hospital|hospital|||||رفیق شہید روڈ|||
+node|4786004047|24.7794958|67.0654916|Prime Health Care|hospital||||||Saba Ave|||
+node|4786004080|24.7913974|67.0653262|One Step Diagnostics OSD|hospital||||||Bukhari Commercial Lane 12|||
+node|4786100669|24.7841492|67.0548872|Arif Defence Medical Centre|hospital||||||Khayaban e Bokhari|||
+node|4786285990|24.8043811|67.0632918|DHA Medical Centre|hospital||||||Khayaban e Rahat|||
+node|4786500628|24.7965930|67.0509582|Bluedot Healthcare|hospital||||||26th Street|||
+node|4786500667|24.8238148|67.0831800|Mahnoor Medical Center|hospital||||||Creek Avenue|||
+node|4786500668|24.8232626|67.0819891|Khan Cardiac Clinic|hospital||||||Khayaban e Aziz Bhatti Shaheed|||
+node|4786500681|24.8293630|67.0791157|Sir Syed Hospital|hospital||||||Khayaban-e-Jami|||
+node|4786563402|24.8257353|67.0807692|Sir Syed Hospital|hospital||||||1st Street|||
+node|4786568421|24.8205913|67.0718861|Medwin Hospital|hospital||||||15th Lane|||
+node|4790094024|24.8862836|67.0763147|Jamal Noor Hospital|hospital|hospital|||||Siral ud Dula Rd|||
+node|4790118548|24.8746136|67.0843045|Ahmed General Hospital|hospital||||||Tipu Sultan Road|||
+node|4790118561|24.8735399|67.0830161|"Recovery House, Caravan Of Life Trust"|hospital||||||Tipu Sultan Road|||
+node|4790153225|24.8788904|67.0932648|PIA Medical Center|hospital|||yes|||Karsaz Service Road|||
+node|4790169084|24.8140240|67.0490572|Neuropsychology Center Pakistan|hospital||||||Stadium Lane 3|||
+node|4790222404|24.8273712|67.0550088|Dar-ul-Hijama|hospital||||||5th Commercial Street|||
+node|4790228471|24.8296012|67.0489835|Qamarul Islam Hospital|hospital||||||Khayaban-e-Roomi|||
+node|4791846660|24.8318010|67.0729549|Al Zaeem Medical Center|hospital|hospital|||||24th Commercial Street|||
+node|4791846692|24.8293087|67.0655315|Agha Khan University Hospital|hospital||||||Khayaban-e-Jami|||
+node|4791866145|24.8504456|67.0881702|Mariam Hospital|hospital||||||Shaheed-e-Millat Express Way|||
+node|4791991077|24.8566573|67.0110587|Hamdard Matab|hospital||||||M.A. Jinnah Road|||
+node|4792035056|24.8646330|67.0245215|"Tanveer's Ultrasound Clinic, Sadar"|hospital||||||M.A. Jinnah Road|||
+node|4792035067|24.8662340|67.0249781|Pakistan Medical Association|hospital||||||Agha Khan Road|||
+node|4792035078|24.8683148|67.0306957|Taj Medical Complex|hospital||||||M.A. Jinnah Road|||
+node|4793639799|24.8743206|67.0357634|Zainab Panjwani Memorial Hospital|hospital||||||Mohammad Ali Habib Road|||
+node|4793640281|24.8774074|67.0706386|Bantva Anis Hospital|hospital||||||Ashfaq Inam Elahi Road|||
+node|4793731858|24.9229074|67.1018528|Dr Azhra Hospital|hospital||||||Olympian Islah Uddin Road|||
+node|4798720020|24.8295071|67.0407327|Hashmanis Hospital|hospital||||||Clifton|||
+node|4798720931|24.8304800|67.0413377|Clifton City Hospital|hospital||||||Khaleeq uz Zaman Road|||
+node|4801771626|24.8076358|67.0387844|Niazi Hospital- Tauheed Commercial|hospital||||||26th Street|||
+node|4801771632|24.8091445|67.0356472|Oqaf Hospital|hospital|hospital|||||E Street|||
+node|4801879009|24.8083308|67.0294276|KKT Orthopedic Spine Center Karachi|hospital||||||Clifton|||
+node|4809862083|24.8739467|67.0486155|Rabia Moon Institute of Neurology Trust|hospital||||||Aisha Aziz Road|||
+node|4809964495|24.9247481|67.0923325|T.O Clinic|hospital||||||Gulshan Chowrangi Fly Over|||
+node|4809964833|24.9319681|67.0997879|Haji Rang Elahi Eye & General Hospital|hospital|hospital|general;ophthalmology;internal;otolaryngology||||Gulshan e Iqbal Block 4|||
+node|4809964839|24.9322405|67.1023442|Ayesha Medical Centre|hospital|hospital|||||Allama Shabbir Ahmed Usmani Road|Gulshan e Iqbal Block 7||
+node|4810006256|24.9340494|67.1043330|Al-Raazia Clinic & Maternity Home|hospital||||||Allama Shabbir Ahmed Usmani Road|||
+node|4810006262|24.9184752|67.0831369|New Horizon Care Center (NHCC)|hospital||||||Allama Shabbir Ahmed Usmani Road|||
+node|4810006275|24.9235627|67.0908039|Omair Sana Foundation|hospital||||||Gulshan Chowrangi Fly Over|||
+node|4810084312|24.9189586|67.0956892|Agha Khan Laboratory|hospital||||||Rashid Minhas Road|||
+node|5051184069|24.8425635|67.0426060|Hassan Railway Hospital|hospital|hospital||||||||
+node|5063491281|24.9122526|67.1394544|Pakistan Relief Foundation Hospital|hospital|||||||Gulistan e Johar Block 12||
+node|5066143325|24.9149546|67.0264479|Ziauddin Memorial Hospital|hospital||||||Nazimabad 3|||
+node|5066999281|24.9647517|67.1131182|Shaukat Khanum Hospital|hospital||||||Suparco Road|||
+node|5067052807|24.9487288|67.1338570|Khan Medical Complex|hospital|||||||Sachal Goth||
+node|5069109835|25.0160165|67.1274324|Faiz-e-Aam Medical Centre|hospital||||||Muhammad Ali Road|||
+node|5069109836|25.0162402|67.1276443|Faiz E Aam General Hospital And Maternity|hospital||||||Muhammad Ali Road|||
+node|5071297221|25.0012000|67.0639810|Aqeela Latif Memorial Hospital|hospital||||||Service Lane|||
+node|5078966617|24.9092320|67.0254049|Zeb Medical Center|hospital||||||Nazimabad 1|||
+node|5078977952|24.9041352|67.0304887|MS Hospital|hospital||||||Nawab Siddique Ali Khan Road|||
+node|5079173649|24.9078640|67.0351047|Baqai Oncology|hospital||||||Nazimabad 1|||
+node|5079173650|24.9078658|67.0357901|Al Murtaza Hospital|hospital|hospital|||||Nazimabad 1|||
+node|5079337544|25.0398343|67.1018930|Family Clinics|hospital||||||Lyari Basti Road|||
+node|5079542898|24.9141567|67.0308307|AO Medical Centre|hospital|hospital|||||Nawab Siddique Ali Khan Road|||
+node|5079542899|24.9139086|67.0308414|Liaquat National Hospital|hospital||||||Nawab Siddique Ali Khan Road|||
+node|5079542900|24.9125293|67.0307770|Doctors Plaza|hospital||||||Nawab Siddique Ali Khan Road|||
+node|5079542915|24.9133685|67.0221913|Malik Hospital|hospital||||||Nazimabad 3|||
+node|5081844141|24.9182835|67.0345052|Chiniot Mother and Child Hospital|hospital||||||M Nasir Street|||
+node|5084119281|24.9621490|67.0628213|Sahar Clinic|hospital|||||||||
+node|5084263561|24.9847271|67.0653554|Al-Khidmat Medical Centre|hospital||||||Sher Shah Suri road|||
+node|5084385865|24.9186875|67.0614123|Fatima Bai Tai Memorial Hospital|hospital|hospital|general;gynaecology;otolaryngology||||Hussainabad Street|||
+node|5084385867|24.9181567|67.0621164|Memon Medical Complex|hospital||||||Hussainabad Street|||
+node|5086170865|24.9565940|67.0682913|Uzma Medical Center|hospital|||||||||
+node|5088577353|24.9469378|67.0260307|Askari hospital|hospital|||||||||
+node|5088577359|24.9465669|67.0216023|Saud Hospital|hospital|||||||||
+node|5088577369|24.9392869|67.0168650|Zubaida Medical Complex|hospital||||||Shahrah e Qaddafi|||
+node|5088685994|24.9430161|67.0084993|Banaras National Hospital|hospital||||||Shahrah e Qaddafi|||
+node|5088733607|24.9479138|67.0059951|Social Security Hospital|hospital|||||||||
+node|5089149959|24.9397464|67.0020979|Hilal e Ahmer Pakistan|hospital|hospital|||||Orangi Road|||
+node|5089149962|24.9388822|67.0052449|لائف کیئر میڈیکل سنٹر|hospital|hospital||||||||
+node|5089149965|24.9381440|67.0050690|Al Khidmat Hospital Orangi 5|hospital|||||||||
+node|5091556132|24.8667544|66.9367266|Bilal Welfare Hospital|hospital||||||Hawks Bay Road|||
+node|5092989972|24.9051948|66.9941817|Salman Surgical Hospital|hospital||||||Fakhruddin Valika Road|||
+node|5097989030|24.9496220|67.0009153|Sindh Government Hospital|hospital|||||||||
+node|5101083936|24.8915554|67.0821405|Mental Hospital|hospital|hospital|||||A Street|||
+node|5105344543|24.8345952|67.2613438|Nagori Hospital|hospital|||||||||
+node|5105590644|24.8680139|67.0302428|Hamdard University Hospital|hospital||||||M.A. Jinnah Road|||
+node|5105614320|24.8675474|67.0304612|Doctor's Plaza|hospital||||||M.A. Jinnah Road|||
+node|5109119036|24.8605826|67.0107937|Benazir Trauma Center|hospital||||||Hospital Road|||
+node|5109119037|24.8595957|67.0119190|Eye OPD Civil Hospital|hospital||||||Bezonji Street|||
+node|5109489798|24.9389291|67.0761081|Tabba Heart Hospital|hospital||||||Street 1|||
+node|5109530473|24.9363212|67.0824972|Mamji Hospital|hospital||||||Shahrah e Pakistan|||
+node|5112691243|24.9283662|67.0636422|Balqis Cancer Hospital|hospital||||||Shahrah-e-Jahangir|||
+node|5115427051|24.9111156|67.1052954|Amjad Hospital|hospital||||||Rashid Minhas Road|||
+node|5115540200|24.9191344|67.0955112|Shan Hospital|hospital||||||Rashid Minhas Road|||
+node|5117205313|24.9160963|67.0308507|Baqai University Hospital|hospital||||||Nawab Siddique Ali Khan Road|||
+node|5119465032|24.9205407|66.9360109|سینا ہسپتال|hospital|hospital||||||||
+node|5119821451|24.8727691|67.0179339|Bagh E Halar General Hospital|hospital||||||Nishtar Road|||
+node|5119821477|24.8698072|67.0155221|Gazdarabad hospital|hospital||||||"Eduljee Dinshaw Dispensary, Hashim Khan Haq Nagri,"|||
+node|5123962267|24.8672837|66.9997144|Liyari Clinic|hospital||||||Mewa Shah Road|||
+node|5124275220|24.9292215|67.0320423|Sindh Rangers Hospital|hospital||||||Nazim Street|||
+node|5126962161|24.8670082|67.0236386|Ankle Seria Hospital|hospital||||||Agha Khan III Road (Garden Road)|||
+node|5127759864|24.8444965|67.1928629|Urban Health Center Babar Market Landhi|hospital||||||Landhi Road|||
+node|5127759865|24.8446717|67.1930400|Landhi Cardiac Emergency Center|hospital||||||Landhi Road|||
+node|5127785877|24.8338742|67.2257119|SESSI Hospital - Mehran Highway|hospital||||||Mehran Highway|||
+node|5127796859|24.9220222|67.1019989|Ibn-e-Sina Hospital|hospital||||||University Road|||
+node|5127823733|24.9386491|67.0777018|Mamji Hospital|hospital|||yes|||Water Pump Fly Over|||
+node|5127858328|24.9415696|67.0813270|MI Hospital|hospital||||||Shahrah-e-Pakistan|||
+node|5127899072|24.9347373|67.0728196|Ahmed Medical Centre|hospital|hospital|||||Shahrah-e-Pakistan|||
+node|5127934396|24.9203395|67.0518068|Sambros Hospital|hospital||||||Shahrah Humayun|||
+node|5127942425|24.9656974|67.1723123|City Hospital|hospital||||||Super Link Road|||
+node|5127967766|24.9051826|67.0316631|Al-Khidmat Hospital and Maternity Home|hospital||||||Nazimabad 2|||
+node|5127967767|24.9050194|67.0316683|Al-Khidmat Hospital|hospital||||||Nazimabad 2|||
+node|5128018441|24.8666206|67.0239181|ISM Hospital|hospital||||||Agha Khan III Road (Garden Road)|||
+node|5128042359|24.8283119|67.1610010|Korangi Landhi Medical Center|hospital||||||Landhi Road|||
+node|5128052896|24.8738691|67.0745757|Plastic Surgery General Hospital PSG Hospital|hospital||||||Shaheed-e-Millat Service Rd|||
+node|5128052897|24.9170290|67.0309410|Karachi Psychiatric Hospital|hospital||||||Nawab Siddique Ali Khan Road|||
+node|5128085123|24.8218512|67.1466780|LRBT Eye Hospital - Korangi|hospital|||||||||
+node|5128085154|24.8236749|67.1433316|Chinot General Hospital - Korangi|hospital||||||Landhi Road|||
+node|5128109100|24.8807895|67.0639942|Royal Institute Of Medicine & Surgery|hospital|||||||||
+node|5128335472|24.9088159|67.0840837|Ashfaq Memorial Hospital|hospital|hospital|otolaryngology||||University Road|||
+node|5128368405|24.8529168|67.0099872|Burhani Hospital|hospital||||||Bembridge Road|||
+node|5128368408|24.9142362|67.1274877|دارالصحت ہسپتال|hospital|hospital||yes|||جوہر چورنگی روڈ|||
+node|5128396158|24.8780193|67.0340980|Fatimiyah Hospital|hospital||||||"272/2-3 Britto Rd, Garden East"|||
+node|5128441355|24.8340497|67.0332282|Hilal-e-Ahmer Hospital (Red Crescent)|hospital|hospital|||||Clifton|||
+node|5128441357|24.8338284|67.0328847|"Jps (CT Scan, MRI & MRA) Diagnostic Centre"|hospital|hospital|||||Clifton|||
+node|5128445357|24.8638412|67.0292793|St. John Ambulance Association of Pakistan|hospital||||||Price Road|||
+node|5128445381|24.8613787|67.0100599|Indus Hospital|hospital||||||Markwick Road|||
+node|5128455359|24.8143040|67.0225082|South City Hospital|hospital||||||Clifton|||
+node|5128507228|24.8399154|67.0492835|3|hospital||||||Circular Avenue|||
+node|5128507229|24.8382500|67.0493660|Emergency Center|hospital||||||McNeil Road|||
+node|5128555084|24.8609661|67.0122228|Deewan Farooque Medical Complex (SIUT)|hospital||||||Sri Ram Street|||
+node|5128555085|24.8602731|67.0111174|"SMBB Trauma Centre, Dr Ruth KM Pfau Civil Hospital"|hospital||||||Hospital Road|||
+node|5128563370|24.9293701|67.1284403|ZAKAI DENTAL HOSPITAL|hospital||||||"Block No.3, Gulshan-e-Iqbal, Karachi"|||
+node|5128618762|24.8852695|67.0830814|Adamjee Eye Hospital|hospital||||||Ameer Khusro Road|||
+node|5128625128|24.9122033|67.0230354|Masroor Hospital|hospital||||||Nazimabad 3|||
+node|5128635956|24.9262484|67.0650623|Fidai Emergency Medical Centre|hospital||||||Shahrah-e-Jahangir|||
+node|5128867094|24.9208026|67.0269186|Behtar Zindagi Center Nazimabad|hospital||||||Nazimabad 5|||
+node|5130080829|24.9135362|66.9720627|Ahmed Ibrahim Welfare Eye Hospital|hospital||||||"muslim mujahid colony union council no., Street 6,"|||
+node|5130198869|24.9331881|67.0992942|Dr. Aqeel Bin Abdul Qadir Welfare Eye Hospital|hospital||||||Allama Shabbir Ahmed Usmani Road|||
+node|5130198885|24.9470309|67.0777171|Noor Hospital|hospital|||no|||FB Area Block 19|||
+node|5130272517|25.0410279|67.1011398|Al Huda Trust hospital|hospital||||||Lyari Basti Road|||
+node|5130353811|24.9034986|67.2052655|Al-Khidmat Hospital|hospital||||||Liaqat Road|||
+node|5130353812|24.8801425|67.1419193|"Al-Khidmat Hospital, Shahfaisal"|hospital||||||Shah Faisal|||
+node|5130353814|24.8259023|67.1518492|Al-Khidmat Hospital|hospital||||||Landhi Road|||
+node|5130353816|24.8128127|67.0089655|Al Khidmat Hospital|hospital||||||Clifton|||
+node|5130354321|24.8399299|67.1862067|Al Masiha Hospital|hospital||||||Landhi Road|||
+node|5130354327|24.8408038|67.1898209|Awadh Hospital|hospital||||||Landhi Road|||
+node|5130354341|24.8764061|67.1627406|Al Nas Hospital|hospital|||no|||Street Number 6|||
+node|5130374118|24.8375709|67.0675494|AL NOOR EYE HOSPITAL|hospital|hospital|||||DHA Phase 1|||
+node|5130498611|24.9162371|67.0207785|APWA Shirin EYE Hospital|hospital||||||behind alamgir masjid bara maidan|||
+node|5130498612|24.9169219|67.0205885|NOOR BANO EYE HSOPITAL|hospital|||||||||
+node|5130517087|24.9224659|67.0209299|Siddiqui Medical Center|hospital||||||Paposh Nagar|||
+node|5130682836|24.8822621|67.0630326|Asian Hair Transplant & Skin Care Center Karachi|hospital||||||Jamaluddin Afghani Road|||
+node|5130682839|24.8820016|67.1831665|Atia General Hospital|hospital||||||National Highway|||
+node|5130682840|24.9800994|67.0651780|Aurangzeb Memorial Maternity & General Hospital|hospital||||||Shahrah e Usmani|||
+node|5130682849|24.9408883|67.0718931|Aziza Hussaini Hospital|hospital||||||Shah Jahan Avenue|||
+node|5130682854|24.9446105|67.0987520|Dr Nargis Hospital|hospital||||||Abul Hasan Ispahani Road|||
+node|5130682855|24.9331703|67.1024779|Western Dental Hospital|hospital|hospital|dentist|no|||Allama Shabbir Ahmed Usmani Road|||
+node|5130682861|24.9193812|67.1224570|Cheezal Dental & Medical Hospital|hospital|hospital|||||Johar Chowrangi Road|||
+node|5130682867|24.8239846|67.1419456|Baldia Hospital|hospital||||||Landhi Road|||
+node|5130890299|24.8321169|67.0354420|Concept Fertility Centre|hospital|hospital|||||Clifton|||
+node|5130890302|24.9628212|67.0607460|Shadman Town Children Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|5130890305|24.8321916|67.0409978|Jamiyat Hospital|hospital|hospital|||||Khaleeq uz Zaman Road|||
+node|5130890307|24.8163998|67.0033913|Ziauddin Hospital (Keamari)|hospital||||||Clifton|||
+node|5130890311|24.9295855|67.0972408|Khair-un Nisa Hospital|hospital||||||Olympian Islah Uddin Road|||
+node|5130890721|24.7926735|67.0667739|Dr. Essa Laboratory and Diagnostics Centre|hospital||||||Khayaban e Muslim|||
+node|5130921747|24.8431529|67.0749182|Family Health Centre|hospital|hospital||||||||
+node|5130921749|24.9134138|67.0218134|Farzana Clinic|hospital||||||Nazimabad 3|||
+node|5130921750|24.8832963|67.1830329|Fatima Eye Hospital|hospital||||||Khalid Bin Waleed Road - PECHS|||
+node|5130954908|24.9416489|67.0814717|The Federal Clinic Maternity Home|hospital||||||Service Road|||
+node|5130954909|24.9258805|67.0645924|Fidai Hospital|hospital||||||Shahrah-e-Jahangir|||
+node|5130954910|24.9579644|67.0525905|FM Hospital|hospital||||||Shah Jahan Avenue|||
+node|5130954911|24.9122952|67.0933097|FON General Hospital & Karachi Urology Centre|hospital||||||Haji Bashir Ahmed Ghazi Abadi Road|||
+node|5130954915|24.9706631|67.0802834|Godhra Muslim Medical Centre & Charitable Hospital|hospital||||||Godhra Road|||
+node|5130954918|24.9731569|67.0794037|North Lane Hospital|hospital||||||Godhra Road|||
+node|5130954919|24.9374984|67.0981582|Gulshan General Hospital|hospital||||||Abul Hassan Isphani Road|||
+node|5130954920|24.9388803|67.1010623|Rajput General Hospital|hospital||||||Abul Hassan Isphani Road|||
+node|5130955221|24.9386378|67.1012718|جے ایس بینک|hospital||||||Abul Hassan Isphani Road|||
+node|5130968256|24.9188959|67.0966997|Nadeem Medical Centre|hospital||||||Rashid Minhas Road|||
+node|5130968259|24.9272461|67.2040317|Hajra Medical Centre|hospital||||||Mallir Cantt Road|||
+node|5131024100|24.9264816|67.0957832|Ismat Eye Hospital|hospital||||||Allama Shabbir Ahmed Usmani Road|||
+node|5131024105|24.8513061|67.0481317|جوہری توانائی طبی مرکز|hospital|hospital|||||رفیق شہید روڈ|||
+node|5132578831|24.9080049|67.0827474|Jawaid Eye Hospital|hospital||||||University Road|||
+node|5132712719|24.8735292|67.0823991|Kchs Medical centre|hospital||||||Tipu Sultan Road|||
+node|5132720024|24.9723063|67.0704884|Khalil Welfare Eye Hospital|hospital||||||Godhra Road|||
+node|5132720028|24.9727010|67.0706301|Sindh Govt Hospital|hospital||||||Godhra Road|||
+node|5132720034|24.9353972|67.0607192|Shah Sultana Memorial Welfare Center|hospital||||||Ziauddin Road|||
+node|5132720040|24.9311154|66.9988112|Khyber Hospital|hospital||||||Badar Chowk Road|||
+node|5132720041|24.9477785|67.0298043|Paracha Hospital|hospital||||||North Nazimabad - Orangi Link Road|||
+node|5132720042|24.9655630|66.9580153|Khyber Institute of Health Sciences and Technology|hospital|||||||||
+node|5132720043|24.8501523|67.0439335|Kidney Care Centre|hospital|hospital|||||Rafique Shaheed Road|||
+node|5132720046|24.8600349|67.0474404|"Al-Baraka Hospital, Karachi"|hospital|hospital|||||Mubarak Shaheed Road|||
+node|5132720049|24.8584561|67.0083618|Lady Dufferin Hospital|hospital||||||Princes street|||
+node|5132720068|24.9290994|67.0627510|Lakhanis Eye Hospital|hospital||||||Shahrah-e-Jahangir|||
+node|5132890212|24.8175550|67.1137286|اسلامک مشن ہسپتال|hospital|hospital||||||||
+node|5132890214|24.8189230|67.1157194|Fomg Hospital|hospital|hospital|||||Landhi Road|||
+node|5132942490|24.8285033|67.1196290|Madani Shifa Hospital|hospital||||||Landhi|||
+node|5133026860|24.8598760|67.0110611|Childlife Foundation - CHK Pediatric ER|hospital||||||Hospital Road|||
+node|5133026866|24.8474360|67.0870760|Ashiq Memorial Hospital|hospital||||||Allama Iqbal Road|||
+node|5133026875|24.9433319|67.0627946|HI LiFe Hospital|hospital||||||Allama Rasheed Turabi Road|||
+node|5133026899|24.9417756|67.0714513|Mohammadi Hospital Gulberg|hospital||||||Shah Jahan Avenue|||
+node|5133026905|24.8834435|67.1452598|Naila Maternity Hospital|hospital||||||Shah Faisal|||
+node|5133026906|24.8536162|67.0393163|National Institute of Cardiovascular Diseases|hospital||||||Rafique Shaheed Road|||
+node|5133026912|24.8662315|67.0283849|NMI Hospital|hospital||||||Mansfield Street|||
+node|5133026917|24.9349861|67.0972332|Patel Hospital|hospital||||||Allama Shabbir Ahmed Usmani Road|||
+node|5133026919|24.9334116|67.0164182|Abdul Rehman General Hospital|hospital||||||Manghopir Road|||
+node|5133028128|24.9550557|67.0509813|شاہ رخ ہسپتال|hospital|hospital|paediatrics;general;gynaecology||||شاہراہِ شیر شاہ سوری|||
+node|5133028130|24.8795510|67.1714490|Shamsi Hospital|hospital|hospital|general;emergency;surgery|yes|+922134601161||"Shamsi Coopertive Housing Society, Wireless Gate,"|||
+node|5133028132|24.8346954|67.0332510|Shaukat Khanum Memorial Trust|hospital|hospital|||||Clifton|||
+node|5133028134|24.8289715|67.1636622|Sindh Government Hospital Korangi|hospital||||||Korangi Shahfaisal Road|||
+node|5133028135|24.8820489|67.1830645|Sindh Institute of Reproductive Medicine (SIRM)|hospital||||||Fatima Road|||
+node|5133028136|24.8804544|67.1859505|The Children Hospital|hospital||||||Fatima Road|||
+node|5133037189|24.9879388|67.2133669|Baqai Hospital - Gadap|hospital||||||Gadap Road|||
+node|5133048481|24.8506690|67.2065890|Khatak Hospital|hospital||||||Main Korangi Road|||
+node|5133102870|24.9785405|67.0645751|Medicall General Hospital|hospital||||||Shahrah e Usmani|||
+node|5133102877|24.9390800|67.0735862|Yasin Eye Hospital|hospital||||||Shah Jahan Avenue|||
+node|5133102879|24.9389042|67.0737461|Raheem Hospital|hospital||||||Shah Jahan Avenue|||
+node|5133102883|24.9276041|67.0739092|Zubaida Diagnostics Dr Tahir|hospital||||||Yaseenabad Road|||
+node|5133363020|24.8409252|67.1946541|Karachi Homoeopathic Medical College & Hospital|hospital||||||Landhi|||
+node|5133370625|24.8409832|67.1873521|Al Razi Hospital|hospital||||||Landhi Road|||
+node|5133405491|24.8215643|67.0349165|"Doctors Plaza, The Plaza"|hospital||||||Khayban e Iqbal|||
+node|5133425777|24.8374047|67.1802169|MALC Landhi Leprosy Centre|hospital|hospital|dermatology;pulmonology;ophthalmology||||Sector 36 D|||
+node|5133527581|24.8362895|67.1796549|Al Massiha Hospital|hospital||||||Landhi Road|||
+node|5133527584|24.8345128|67.1773668|Baldia Hospital|hospital||||||Landhi Road|||
+node|5134471420|25.0792744|67.0125818|Hamdard University OPD|hospital|hospital|||||Karachi Northern Bypass|||
+node|5134471725|25.0900220|67.0140083|Shifa ul Mulk Memorial Hospital|hospital||||||Hub Dam Road|||
+node|5134770390|24.9253971|67.0505828|Helping Friends Organization|hospital||||||Allama Rasheed Turabi Road|||
+node|5135016125|24.8415976|67.0630896|Mustafa Hospital|hospital||||||13th Street East|||
+node|5135061566|24.8314874|67.1717934|Behtar Zindagi Center Korangi|hospital||||||Landhi|||
+node|5135075376|24.8831517|67.0368538|Fatima Bai Hospital|hospital||||||Pedro DSouza Road|||
+node|5135474730|24.8396702|67.1995791|Razia Sultana Hospital|hospital||||||Landhi|||
+node|5137608482|24.9443639|67.0637040|Tooba Medical Centre|hospital|hospital|||||Allama Rasheed Turabi Road|||
+node|5137608497|24.9492609|67.0519594|Farooq e Azam Medical Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|5137626762|24.8258704|67.1531451|Aga Khan University HospitalMedical|hospital||||||Landhi Road|||
+node|5140896530|24.9542939|67.0559443|Sheikh Eye & Diabetic Hospital|hospital||||||Shah Jahan Avenue|||
+node|5140896531|24.9541163|67.0564418|الخدمت میڈیکل سنٹر|hospital|hospital|||||شاہراہِ شاہ جہاں|||
+node|5140896535|24.9565718|67.0580150|Zahida Mumta Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|5140969321|24.9397317|67.0325944|Shabbir Medical Center|hospital||||||Shahrah Noor Jahan|||
+node|5140969328|24.9345990|67.0334834|Shah Medical Center|hospital||||||Shahrah Humayun|||
+node|5142642730|24.9210953|67.0699879|Fatima Dental Hospital|hospital||||||Shahrah-e-Jahangir|||
+node|5142741147|24.9225743|67.1185909|Karachi Clinic & Maternity Home|hospital||||||Johar Chowrangi Road|||
+node|5142802051|24.8487251|66.9909690|KDLB OPD|hospital||||||Nawab Mahabat Khanji Road|||
+node|5142917278|24.8572192|67.0249109|Pakistan Medical & Dental Council|hospital||||||Clarke Street|||
+node|5143276359|24.8371282|67.0763005|South Side General Hospital|hospital||||||TCF School Road|||
+node|5143300425|24.8710039|67.0454838|Dr Usman Ghani|hospital||||||Shahrah e Qaideen|||
+node|5143340852|24.8520049|67.2049484|Shah General Hospital|hospital||||||Main Korangi Road|||
+node|5144939655|24.8096108|67.1307569|SIUT Mahrunnisa Medical Center|hospital||||||Korangi Road|||
+node|5145241858|24.9231895|67.0658578|Tabba Kidney Institute|hospital||||||Shahrah-e-Jahangir|||
+node|5145241869|24.9028666|67.0741364|Rehman Hospital|hospital||||||University Road|||
+node|5145371998|24.8523928|67.0439313|Psychiatry ward 20|hospital|hospital|||||Rafique Shaheed Road|||
+node|5145372003|24.8486910|67.0466218|POLIO Control Room|hospital|hospital|||||Karachi Contonment|||
+node|5145372004|24.8485568|67.0471394|EOC Buliding|hospital|hospital|||||Karachi Contonment|||
+node|5146847952|24.9292905|67.0659551|Pakistan Institute of Medical Advancement|hospital||||||Shahrah-e-Pakistan|||
+node|5147825920|24.8981276|67.0648465|Karim Bux Nursing Hostal|hospital||||||Essa Nagri|||
+node|5149587324|24.8748109|67.0931975|PIA Medical|hospital||||||Karsaz Service Road|||
+node|5153106194|24.8315473|67.0729071|Sahil Medical Centre|hospital|hospital|||||13th Commercial Street|||
+node|5156598714|24.8427569|67.1897143|Landhi Medical Complex|hospital||||||Landhi Road|||
+node|5156794553|24.8780462|67.1462846|Cardio Surgery Centre|hospital||||||Shah Faisal|||
+node|5156794555|24.8784559|67.1544762|Al-Mustafa Medical Centre Maternity Home|hospital|||yes|||Azeempura Road|||
+node|5156794593|24.9090099|67.2226116|Government Hospital|hospital||||||Memon Goth Road|||
+node|5156794596|24.8850609|67.2251216|Al Tibri General Hospital|hospital||||||Memon Goth Road|||
+node|5157387576|24.9391256|67.0144195|fatmah hospital|hospital|hospital|||||Shahrah e Qaddafi|||
+node|5158643476|24.9759653|67.0830967|Muslim Khatri Charitable Hospital|hospital||||||Muslim Khatri Service Rd|||
+node|5158915950|24.9438575|67.0090573|Imtiaz Memorial Hospital|hospital|hospital|||||Banaras Bazar Chowk|||
+node|5160729715|24.8586687|67.0114581|OT Complex CHK|hospital|hospital|||||Hospital Road|||
+node|5160729718|24.8596334|67.0089537|Burns Center|hospital|hospital|||||Princes street|||
+node|5162601766|24.8584363|66.9923584|Okhai Memon Complex|hospital|hospital|||||Mir Muhammad Balouch Road|||
+node|5162670371|24.8746287|67.0032463|Hussain Kumhar Hospital|hospital|hospital|||||Mewa Shah Road|||
+node|5162828834|24.8649838|66.9912418|Aga Khan Hospital for Women and Children|hospital|hospital|||||Atmaram Pritamdas Road|||
+node|5162828837|24.8582164|66.9959910|Masoomeen Hospital|hospital|hospital|||||Atmaram Pritamdas Road|||
+node|5171197617|24.9083359|67.0831438|Al-Mustafa Medical Centre|hospital||||||University Road|||
+node|5172982168|24.8841430|67.1515355|Shoukat Omer Memorial Hospital|hospital|hospital|||||Shah Faisal|||
+node|5174094341|24.9378212|67.0491073|Anjuman e Ehbab Dar ul Shifa Hospital|hospital||||||North Nazimabad Block H|||
+node|5175883625|24.9468380|67.0520389|Hamdard University Dental Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|5175883626|24.9458859|67.0509714|Haleem Hospital|hospital||||||Shahrah Sher Shah Suri|||
+node|5188687719|24.8847168|67.1260804|Abdullah Haroon Hospital|hospital|hospital|||||Shahrah e Faisal|||
+node|5190148925|24.9546541|66.9818178|کے ایم سی ہسپتال|hospital|hospital|||||پاکستان بازار روڈ|||
+node|5199415800|24.9493222|67.0523179|Farooq e Azam Computer Institute|hospital||||||Shahrah Sher Shah Suri|||
+node|5226273855|24.9291710|67.0349076|Health Care Hospital|hospital||||||North Nazimabad Block A|||
+node|5226556628|24.8885814|67.1441628|CAA Medical Board|hospital|hospital|||||Star Gate|||
+node|5226556643|24.8846413|67.1679225|Star General Hospital|hospital|hospital|||||Shah Faisal Avenew Road|||
+node|5228298784|24.8327269|67.2275920|Nimrah Hospital|hospital|hospital|||||D7 Road|||
+node|5228298785|24.8327529|67.2272899|AL Syed Hospital & Meternity Home|hospital|hospital|||||D7 Road|||
+node|5232539122|24.8541229|66.9962819|The Aga Khan Hospital for Women and Children Kharadar|hospital|hospital|||||Atmaram Pritamdas Road|||
+node|5239180001|24.9206526|67.0310378|City Dental Hospital Baqai|hospital||||||Nawab Siddique Ali Khan Road|||
+node|5259800626|24.8426330|67.1331502|Chiniot General Hospital|hospital|hospital|||||Vita Chowrangi|||
+node|5269189188|24.9020507|67.1890059|Qurat Ul Ann Hospital|hospital|hospital|||||Saudabad Road|||
+node|5273680059|24.8609493|67.3440644|Pakistan Steel Hundred Bed Hospital|hospital|hospital||||||||
+node|5281786565|24.8815691|67.0336417|Fatimid Foundation Karachi|hospital|hospital|||||"Britto Rd, Garden East"|||
+node|5286054986|24.9161595|67.0606278|Kosar Medical Center|hospital|hospital|||||Hussainabad Street|||
+node|5287119639|24.8763229|67.1807897|Al-Shifa Hospital & Maternity Home|hospital|hospital|||||Jamia Milla Road|||
+node|5297001603|24.9146819|67.1256590|Alsehat Rehabilitation Services|hospital|hospital||yes|||Johar Chowrangi Road|||
+node|5297001605|24.9140389|67.1208348|PIA Hospital Complex|hospital|hospital|||||Johar Chowrangi Road|||
+node|5297150742|24.9138326|67.1414002|M J Memorial AL Medical Center|hospital|hospital|||||Pehlwan Goth Road|||
+node|5297464001|24.9291591|67.0657974|Mother Care Hospital|hospital|hospital|||||Shahrah-e-Pakistan|||
+node|5297630132|24.8275272|67.0362853|Behtar Zindagi Center - Minerva|hospital|hospital|||||Clifton|||
+node|5300544464|24.9095577|67.0722682|Rida Medical Center|hospital|hospital|||||"Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh, Pakistan"|||
+node|5306005133|24.8406380|67.0032521|Sick Bay NORE-I|hospital|hospital|||||Port ship Road|||
+node|5308420702|24.8341529|67.0740574|Naseem Medical Centre|hospital|hospital|||||Korangi Service Road|||
+node|5311735172|24.9454022|66.9367357|Zara Clinic & Maternity Home|hospital|hospital|||||Naval Colony|||
+node|5317775547|24.9287326|67.1335480|"The Smart School, Iqbal Campus"|hospital|hospital|||||Shaeen School Road|||
+node|5318467715|24.9452552|67.0750523|سرکاری ویکسینیشن مرکز|hospital|hospital||||||||
+node|5329124584|25.0335222|67.0607859|Abdullah Abad Hospital|hospital|hospital|||||Surjani Town Sector 6|||
+node|5329128337|24.9678457|67.0672630|Saleem Hospital & Maternity Home|hospital|hospital|||||Shahrah e Usman|||
+node|5329382230|25.0239302|67.0651327|Al-Mujeeb Hospital|hospital|hospital|||||Lyari Basti Road|||
+node|5333236745|24.9142692|67.1509477|Isolation Hospital Airport Karachi|hospital|hospital|||||Pehlwan Goth Road|||
+node|5336256066|24.9481174|67.1043892|Biochemic & Homeopathic Clinic|hospital|hospital|||||Moulana Yousuf Ludhianwi Shaheed Road|||
+node|5336782561|24.9003721|66.9693586|Ameena Yousu Hospital|hospital|hospital|||||Hub Chowki Road|||
+node|5345379621|24.8927537|67.0516904|Falahi Medical Center|hospital||||||Jail Road|||
+node|5346835905|24.8930674|67.0544963|Sultan Hospital|hospital|hospital|||||Jail Road|||
+node|5346894294|24.8904935|67.0518321|Indus Hospital Dialysis Centre|hospital|hospital|||||مارٹن روڈ|||
+node|5346919270|24.8960513|67.0531216|Jam-e-Kauser Public Welfare Hospital|hospital|hospital|||||Lyari Express Way|||
+node|5383541713|24.8782728|67.0976774|CWC|hospital|hospital||||||||
+node|5581614723|24.8151438|67.1306834|Creek General Hospital|hospital||||||||24/7|
+node|5881288351|24.8478462|67.0667768|Tariq Hospital|hospital|hospital||||||||
+node|5931438566|24.8477270|67.0673951|Karachi Laboratory & Ultrasound centre|hospital|hospital||||||||
+node|5936246867|24.8470981|67.0685101|Jinnah Medical Centre|hospital|hospital||||||||
+node|5957901130|24.8475552|67.0689554|Mevi Clinic & Vacination Centre|hospital|hospital||||||||
+node|5961565766|24.8449161|67.0682508|Al Shifa Clinic|hospital|hospital||||||||
+node|6012650834|24.8464702|67.0679629|Noor Homeo Clinic|hospital|hospital||||||||
+node|6014685064|24.8474590|67.0700608|Hasaan Homeo Clinic and Store Dr M.Amin Homeo Physician/Dr M.Afzal Khan Family Physician  Also Diagnos Laboratory Collection Point|hospital|hospital||||||||
+node|6043702245|24.8432926|67.0709241|Majid Clinic|hospital|hospital||||||||
+node|6059395133|24.8432395|67.0708218|Fatima Jinnah Dental Hospital|hospital|hospital||||||||
+node|6076475407|24.8452281|67.0720907|Alhajama Clinic|hospital|hospital||||||||
+node|6085408295|24.8481839|67.0746906|Rehman Clinig|hospital|hospital||||||||
+node|6094592072|24.8466540|67.0716927|sabz sitara|hospital|hospital||||||||
+node|6094684396|24.8468556|67.0720733|Al-Shafa Clinic|hospital|hospital||||||||
+node|6094726699|24.8468279|67.0722532|Noor Clinic|hospital|hospital||||||||
+node|6109350185|24.8833794|67.0351671|"AGA Khan Hospital for Women and Children, Garden East Karachi,"|hospital|hospital|general;paediatrics;community;gynaecology||(021) 33100005||Gold Street||24/7|
+node|6305478232|24.9179858|67.1108071|Fatma Hospital|hospital|hospital||||||||
+node|6339320886|25.0155865|67.3110444|Bahria hospital|hospital|hospital||||||||
+node|7013175986|24.9178300|67.1095230|Sind Government Dispensary|hospital||||||Jumma Khan Goth|||
+node|7079980076|24.8157674|67.0216563|"Laser City Hair Transplant, Aesthetic & Cosmetic Surgery Centre"|hospital|hospital|Hair_Transplant;surgery;Skin_Clinic;Laser_Hair_Removal;Skin_Whitening_Treatment||+92 300 9836639|||||https://www.lasercity.pk/
+node|7222487398|24.8476789|67.0679077|Sidho Homeo Pathic|hospital|hospital||||||||
+node|7227130279|24.8459568|67.0672041|Kouser Clinic|hospital|hospital||||||||
+node|7227130280|24.8488910|67.0750806|Al-Shifa Welfate Medical Centre|hospital|hospital||||||||
+node|7229396472|24.8502880|67.0781804|Urban KMC Dispensary|hospital|hospital||||||||
+node|7229396477|24.8449178|67.0726681|Marwat Clinig|hospital|hospital||||||||
+node|7229396482|24.8448563|67.0728175|Al- Mustafa Care Hospital|hospital|hospital||||||||
+node|7229485427|24.8437439|67.0731544|Bakht Bhari Hospital|hospital|hospital||||||||
+node|7229485428|24.8496526|67.0763630|Pakistan Medical Centre|hospital|hospital||||||||
+node|7229485429|24.8494259|67.0760863|Top City Child Clinic|hospital|hospital||||||||
+node|7229485430|24.8479025|67.0745195|Muzzamil CLinic|hospital|hospital||||||||
+node|7229485431|24.8476090|67.0742977|Asad Clinic|hospital|hospital||||||||
+node|7229485432|24.8439910|67.0716124|Dr. Ahmad Dental Clinic|hospital|hospital||||||||
+node|7229485433|24.8431350|67.0710135|Azam Town General Hospital|hospital|hospital||||||||
+node|7229485438|24.8448354|67.0729399|Tabani Hospital|hospital|hospital||||||||
+node|7241483963|24.8441449|67.0747091|Rehmania Dawakhana|hospital|hospital||||||||
+node|7241491367|24.8493488|67.0759878|Al-Rehman Clinic|hospital|hospital||||||||
+node|7241491368|24.8440639|67.0716783|Muzamil Clinic|hospital|hospital||||||||
+node|7241491369|24.8485000|67.0777758|Bismillah Bhukhari Hospital|hospital|hospital||||||||
+node|7241491370|24.8479402|67.0774754|Sonny-j Kumar Clinic|hospital|hospital||||||||
+node|7241491371|24.8468407|67.0757205|Madina Homeo Pethic|hospital|hospital||||||||
+node|7241491372|24.8459632|67.0723443|Khadija Homeo Pethic|hospital|hospital||||||||
+node|7241491373|24.8438943|67.0743007|Al-Khair Clinic|hospital|hospital||||||||
+node|7241491374|24.8428038|67.0726004|B.P.W Clinic|hospital|hospital||||||||
+node|7241498809|24.8437907|67.0727021|Muskan Welfar Trust|hospital|hospital||||||||
+node|7241935191|24.8474300|67.0678701|Dr. Noording Clinic|hospital|hospital||||||||
+node|7304824586|24.9217214|66.9998493|Metro Lions Hospital|hospital|||||||||
+node|8918920785|24.8456822|67.0697975|UHP field site|hospital|hospital|health_Promotion_and_Prevention|||||||
+node|8951792330|24.8618260|67.0338560|Zainab Panjwani Memorial Hospital|hospital|hospital||||||||
+node|8951792331|24.8368620|67.0508540|PNS Shifa Hospital|hospital|hospital||||||||
+node|8951792333|24.8663150|67.0502280|Pakistan Rangers Hospital|hospital|hospital||||||||
+node|9062205384|24.9020511|67.1907393|Zia clinic|hospital|hospital|general|||||||
+node|10687913374|24.8722653|66.9852875|MALC Bihar Lyari Leprosy Centre|hospital|hospital|community||||Bilal Shah Noorani Road|||
+node|10687936597|24.9669463|67.0581082|MALC New Karachi Leprosy Centre|hospital|hospital|dermatology;ophthalmology;pulmonology||||Plot No. ST|||
+node|10688458269|25.0171415|67.1508038|MALC Rah-e-Najat Leprosy Centre|hospital|hospital|dermatology;pulmonology;ophthalmology||||M.A. Jinnah Road|||
+node|10688723587|24.8867138|67.1882126|MALC Malir Leprosy Centre|hospital|hospital|dermatology;pulmonology;ophthalmology||||Block 3|||
+node|10688735633|25.0283922|67.1750014|MALC Gadap Leprosy Centre|hospital|hospital|dermatology;pulmonology;ophthalmology||||KTaiser Town|||
+node|10688735634|24.9366741|66.9974516|MALC Orangi Leprosy Centre|hospital|hospital|dermatology;pulmonology;ophthalmology||||Sector 4/E Orangi No.10|||
+node|10688735635|24.9149166|66.9661722|MALC Baldia Leprosy Centre|hospital|hospital|pulmonology;ophthalmology;dermatology||||Iqbal Road|||
+node|10688735636|24.8753903|67.0369412|MALC Maskan-e-Rahat Leprosy Centre|hospital|hospital|dermatology;pulmonology;ophthalmology||||M.A. Jinnah Road|||
+node|10688735637|24.9010026|67.0435946|MALC Liaquatabad Leprosy Centre|hospital|hospital|pulmonology;dermatology;ophthalmology||||Block-1|||
+node|10688770062|24.8592735|67.0240008|MALC Marie Adlelaide Leprosy Centre Headquarters HQ|hospital|hospital|dermatology;pulmonology;ophthalmology||||Shahrah-e-Liaquat (Frere Road)|||
+node|11521059969|24.8322943|67.0392617|My Pet Hospital Clifton Branch|hospital||||03020757779||Khaleeq-uz-Zaman Road (Gizri Road)||24/7|
+node|12123720021|24.9192769|67.0646045|Tabba Heart Emergency Ward|hospital|hospital|||||"Block 02، ST-01, Federal B Area"|||
+node|12126218766|24.9373667|67.0758239|Karachi Central Hospital|hospital|hospital|||||", Shahrah-E-Aurangzeb, Federal B Area Block 17 Gulberg Town, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12127749871|24.9164546|67.0658088|Tryl Max|hospital|hospital|||||"W388+J96, Azizabad Main Rd, Federal B Area Azizabad Block 8 Gulberg Town,"|||
+node|12129112657|24.9495589|67.0529327|Mumtaz Hospital|hospital|hospital|||||"Block K North Nazimabad, north nazimabad, Karachi, 74600, Pakistan"|||
+node|12132096118|24.9186802|67.0633874|Tabba Heart Institute|hospital|hospital|||||"ST-01, Block 2 Azizabad Main Rd,"|||
+node|12132110626|24.9149804|67.0815376|Sehatmand Zindagi center Gulshan Main|hospital|hospital|||||"C50،, Sahba Akhtar Rd, Block 13D-1 Block 13 D 1 Gulshan-e-Iqbal, Karachi,"|||
+node|12132455862|24.8831215|67.1576285|AL-Falah Urgent Care Clinic|hospital|hospital|||||"V5M5+828, Asifabad Green Town Asifabad Green Town Shah Faisal Colony, Karachi,"|||
+node|12133470431|24.9215244|67.0882142|Samdani Hospital|hospital|hospital|||||"A 560 block Street No 5, Block 5 Gulshan-e-Iqbal, Karachi,"|||
+node|12133520629|24.8809600|67.1601493|Shaheed Manoor Alam Arain|hospital|hospital|||||"V5J6+936, Unnamed Road, Green Town Shah Faisal Colony,"|||
+node|12133575781|24.9219891|67.0751773|Hijama Care Farzana Dawakhana|hospital|hospital|||||", Federal B Area Yaseenabad,"|||
+node|12133647534|24.9523952|67.0635853|Meritime General Hospital And Meternity Home|hospital|hospital|||||"36, Sector 15-A/1 Sector 15 A 1 Buffer Zone"|||
+node|12133910396|24.9259007|67.0792144|District Health Office Central Karachi|hospital|hospital|||||"W3GH+8QJ UHC Goharabad، near Govt. Hospital Sindh, Block 15 Gulberg Town,"|||
+node|12133918368|24.9233234|67.0892898|Hajira memorial hospital|hospital|hospital|||||"B 166, Block 2 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12134193190|24.9295344|67.0824447|Mehmood Memorial Hospital|hospital|hospital|||||"Gulshan-e-Mustafa, Federal B Area"|||
+node|12134281347|24.9565203|67.0670850|Ali's Medical Center|hospital|hospital|||||"R-31, Sector 15-A Sector 15 A 2 Buffer Zone,"|||
+node|12134282153|24.8452075|67.0546776|Azaan Herbal Treatment Centre|hospital|hospital|||||"Shop#42,Block, Defence Gardens, 40 near Kala Pull Rd, opp. National Medical Centre, Karachi Cantonment,"|||
+node|12134309802|24.9249895|67.0928406|Al Wasay Medical Center|hospital|hospital|||||"Block 6 Gulshan-e-Iqbal, Karachi,"|||
+node|12137334414|24.8814018|67.1447915|THO OFFICE SHAH FAYSAL TOWN|hospital|hospital|||||"V4JV+HW8, Unnamed Road, Block 1 Shah Faisal Colony 1 Shah Faisal Colony,"|||
+node|12137338889|24.8811943|67.1448000|Sindh Government Hospital Shah Faisal Town|hospital|hospital|||||"V4JV+FWV, Unnamed Road, Block 1 Shah Faisal Colony 1 Shah Faisal Colon"|||
+node|12137346924|24.8813289|67.1447227|SGD THO OFFICE ahah Faysal town|hospital|hospital|||||"V4JV+GVQ, Unnamed Road, Block 1 Shah Faisal Colony 1 Shah Faisal Colony,"|||
+node|12137511367|24.8818725|67.1418495|WAQAT JAHAN MEDICAL WELFARE TRUST|hospital|hospital|||||"Block 1 Shah Faisal Colony 1 Shah Faisal Colony, Karachi,"|||
+node|12137573946|24.9096586|67.0721798|Rida Medical Centre|hospital|hospital|||||"Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12138492782|24.9098869|67.0706361|Shakaib Dental & Orthodontic Clinic|hospital|hospital|||||"Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal Karachi Karachi City Sindh, Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12139134131|24.9100176|67.0720789|Memon Diabatic and Digonastic Center Gulshan-E-Iqbal|hospital|hospital|||||"Zubaida Classics, Block 13D-2 Block 13 D 2 Gulshan-e-Iqbal, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12139278463|24.9175831|67.0772025|A-1 Shamim Compund|hospital|hospital|||||"W39G+2VV, Federal B Area Yaseenabad"|||
+node|12139499939|24.9059632|67.0695488|Karachi Emergency & Medical Centre|hospital|hospital|||||"13D-3, 13D-3, Block 13D-3 Block 13 D 3 Gulshan-e-Iqbal, Karachi,"|||
+node|12139620326|24.8431322|67.1664460|Alhameed Welvear Medical Store|hospital|hospital|||||"50 Street Number 123, Barmi Colony Sherabad Colony Sector 36 A Landhi Town"|||
+node|12139963090|24.9015889|67.1899834|Lady Rafat Medical Centre - LRMC|hospital|hospital|||||"33 Model Colony Rd, behind Pakistan Post Office, Model Colony Block 9 Model Colony,"|||
+node|12140157270|24.8408649|67.1651424|Finger steel ring cutting master|hospital|hospital|||||"R5R8+83R, K-Area Sherabad Colony Sector 36 A Landhi Town,"|||
+node|12140205403|24.9118890|67.0657343|AS CABLE NETWORK|hospital|hospital|||||"1994, 2 Azizabad Main Rd, Bhangoria Town Azizabad Block 8 Gulberg Town"|||
+node|12140423128|24.8231210|67.1073982|Fazale Illahi Hospital|hospital|hospital|||||"R4F4+6XP, Allah Wala Town Sector H Korangi,"|||
+node|12141510721|24.9039692|67.0750355|Uzma Medical Centre (Previously known as Uzma Maternity Home UMH)|hospital|hospital|||||Uzma Mdical Centre (Previously known as Uzma Maternity Home UMH)|||http://www.uzmamedicalcentre.com/
+node|12141569468|24.9036488|67.0751401|Zahra Dental Clinic|hospital|hospital|||||"D-2, Al Ahram Plaza, Opp. Expo Center, behind Bolan Sajji, Block 13 A Gulshan-e-Iqbal, Karachi,"|||
+node|12141579574|24.9034009|67.0748880|Al Noor Medical & General Store|hospital|hospital|||||"Al-Ahram Plaza, Block 13 -A Main University Rd, Block 13 A Gulshan-e-Iqbal, Karachi,"|||
+node|12141723961|24.8744311|67.0153648|Central Hospital Usmanabad سینٹرل ہسپتال|hospital|hospital|||||"Azeem Plaza, near Garden West Area, Garden West Garden West Area"|||
+node|12141788729|24.8731297|67.0135567|Baloch medical centre|hospital|hospital|||||"Baloch medical centre, Garden West Ghazi Nagar"|||
+node|12141836078|24.8391983|67.1746692|Meternity Homes Hospital|hospital|hospital|||||"R5QF+MVC, Area 36-B Sector 36 B Landhi Town,"|||
+node|12141864913|24.9159434|67.0574097|Okhai Memon Hospital|hospital|hospital||||||||
+node|12141919384|24.8352529|67.1748252|Govt Dispensary|hospital|hospital|||||"R5PF+3W9, Sector 36 D Landhi Town"|||
+node|12142129726|24.8310868|67.1689965|JIQ hospital|hospital|hospital|||||"6 Korangi, Sector 36 C Landhi Town,"|||
+node|12142346001|24.9176332|67.0557706|OTC HOSPITAL|hospital|hospital|||||"W394+375, meena bazar,, Hussainabad Block 3 Gulberg Town"|||
+node|12142719854|24.9071963|67.0774734|WAPDA KPI DISPENSARY KARACHI|hospital|hospital|||||"Gulshan 13-B Block 13 B Gulshan-e-Iqbal, Karachi,"|||
+node|12143477393|24.8753147|67.0158788|Zubair Hospital|hospital|hospital|||||"Hart Davies Rd, Garden West Garden West Area,"|||
+node|12143745369|24.8766121|67.0185280|Noor Medical Centre & Pharmacy|hospital|hospital|||||", Garden West Garden West Area,"|||
+node|12144239976|24.8227012|67.1342293|Shahid Medical Center Korangi 1 Karachi|hospital|hospital|||||"R-170 Korangi-1, near Total Petrol Pump, Gulzar Colony Sector 32 B Korangi-1, Karachi,"|||
+node|12144259375|24.8225877|67.1343624|Marium Zahoor Eye Care Clinic|hospital|hospital|||||"R4FM+3MX, Gulzar Colony Sector 32 B Korangi,"|||
+node|12144285424|24.8227741|67.1342882|Shahid Medical Center Korangi 1 Dr M.A.Gohar Ortho|hospital|hospital|||||"Landhi Rd, Gulzar Colony Sector 32 B Korangi,"|||
+node|12144315074|24.8220290|67.1321899|Child Care Hospital|hospital|hospital|||||"R4CJ+RVM, Landhi Rd, Gulzar Colony Sector 32 B Korangi,"|||
+node|12144317661|24.9454446|67.0638038|SoulMind Hospital|hospital|hospital|||||"Plot No.B, 230, Block N North NazimabPlot No.B, 230, Block N North Nazimabad Town"|||
+node|12144317662|24.9455524|67.0639095|Areeba Medical Center|hospital|hospital|||||"B 231, Block N North Nazimabad Town"|||
+node|12144371952|24.8214257|67.1297067|Aziz Hospital|hospital|hospital|||||"Landhi Rd, Nasir Colony Sector 32 E Korangi,"|||
+node|12144779857|24.8540883|67.0745336|Hospital|hospital|hospital|||||"V33F+JRJ, Mehmoodabad"|||
+node|12145775395|24.9196729|67.0602975|"EPI Vaccination Centre, UC 34, Karimabad"|hospital|hospital|||||"FB Area Block 3 Karimabad Block 3 Gulberg Town,"|||
+node|12145865533|24.9037974|67.0691445|Naheed Medical Centre|hospital|hospital|||||"3, Erum Plaza, 13D Sir Shah Muhammad Suleman Rd, Block 13 A Gulshan-e-Iqbal, Karachi,"|||
+node|12145942387|24.9198191|67.0581371|KUTYANA EYE HOSPITAL|hospital|hospital|||||Federal B Area Karimabad Block 3 Gulberg Town|||
+node|12146244093|24.8296268|67.1275916|Khokhar hospital|hospital|hospital|||||"R4HH+R2Q, Unnamed Road, Zia Colony Korangi Sector 32 A Korangi,"|||
+node|12146384828|24.9020660|67.0708037|Dr. Sheeba Medical Centre And Materniry Home|hospital|hospital|||||", Essa Nagri Gulshan-e-Iqbal, Karachi,"|||
+node|12146445184|24.9032487|67.0688288|Mothercare Hospital Karachi|hospital|hospital|||||", Essa Nagri Eissa Nagri, Karachi,"|||
+node|12146588728|24.7952483|67.0451750|Allana house|hospital|hospital|||||"53/2 32nd Street, Khayaban-e-Bahria, Defence V Defence Housing Authority,"|||
+node|12146594189|24.7938615|67.0480892|CANYON DENTAL & HAIR TRASPLANT STUDIOS|hospital|hospital|||||"59 C LEVEL, 2 Saba Ave, D.H.A Phase 6 Shahbaz Commercial Area Phase 6 Defence Housing Authority,"|||
+node|12151033912|24.9425751|67.0600842|Smart drug and poison information center|hospital|hospital|||||"W3V6+229, Block M North Nazimabad Town"|||
+node|12151265186|24.8978444|67.0437059|Al Noor Tibbe Nabwi Welfare Foundation|hospital|hospital|||||"C-1 Area Rd, C 1 Area Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12151453414|24.8995501|67.0430994|Dr. Caption|hospital|hospital|||||"C Area Liaquatabad Town, Karachi,"|||
+node|12151593415|24.8191368|67.1311053|Bhittai Medical Center|hospital|hospital|||||"R4CJ+36C, Unnamed Road, Chakra Goth Sector 40 A Korangi,"|||
+node|12151613578|24.8519153|67.0855437|Madina Medical Store|hospital|hospital|||||"V32P+Q76, Manzoor Colony Sector C Manzoor Colony,"|||
+node|12151919804|24.8704056|67.0391482|Hashmanis Dental Care & Aesthetics (popularly known as Hashmani Eye Hospital)|hospital|hospital|||||"Plot No. JM-75, Jacob Lines, Muhammad Ali Jinnah Rd, Saddar"|||
+node|12151990678|24.8711341|67.0146460|New morning durg rehab center|hospital|hospital|||||"Plot no.31-9 al reman arcade olive Street, Nishtar Rd, Usmanabad Ramswami,"|||
+node|12153391829|24.8986432|67.0418735|AKAR Hospital (Jamiyat Hospital)|hospital|hospital|||||"C Area Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12153498094|24.8698177|67.0158295|Eduljee Dinshaw Dispensary|hospital|hospital|||||"Millat Nagar Hashim Khan Haq Nagri,"|||
+node|12153633329|24.8742722|67.0194064|"Sehatmand Zindagi Center, Garden"|hospital|hospital|||||"Shop no 10 and 11 plot no 64/1 crown Place Garden West,"|||
+node|12153730317|24.8845431|67.1524273|Sindh Social Dispencery Shah Faisal|hospital|hospital|||||"140 A, Peoples Colony Shah Faisal Shah Faisal Colony"|||
+node|12153781323|24.8227878|67.0823377|Shahana/Rais Memorial Clinic|hospital|hospital|||||"R3FJ+3WW, street 22, C Area Qayyumabad, Karachi"|||
+node|12153794269|24.8221414|67.0814633|Adeeba Maternity & Medical Center|hospital|hospital|||||"HouseNo # 12, Street 8, C Area Qayyumabad,"|||
+node|12154002032|24.9244502|67.0717512|Arif Shah Hospital|hospital|hospital|||||"Federal B Area Dastagir Block 9 Gulberg Town,"|||
+node|12154015739|24.8676755|67.0153637|Rajkot Memon Hospital|hospital|hospital|||||", Ramswamy Ramswami,"|||
+node|12154021840|24.8676755|67.0153637|Rajkot Memon Hospital|hospital|hospital|||||", Ramswamy Ramswami,"|||
+node|12154981129|24.9270183|67.0749127|Emergency NIBD|hospital|hospital|||||"W3GF+WR5, Unnamed Road, Federal B Area Block 15 Gulberg Town,"|||
+node|12155023028|24.8238338|67.0816897|حمزہ جراح کلینک|hospital|hospital|||||"Plot 159, B Area C Area Qayyumabad,"|||
+node|12155148704|24.8580159|67.0163095|Sobhraj Maternity Hospital|hospital|hospital|||||"Robson Rd, Aram Bagh,"|||
+node|12155149272|24.8578102|67.0162861|Sobhraj Hospital KKF Service|hospital|hospital|||||"Robson Rd, Aram Bagh,"|||
+node|12155371757|24.9055023|67.0471851|Aslam Eye Hospital|hospital|hospital|||||", Block 3 Liaquatabad Town, Karachi,"|||
+node|12155482147|24.9064694|67.0479028|HAMDARD Matab|hospital|hospital|||||"Block 3 Liaquatabad Town, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12155941561|24.8445027|67.0553812|Tabba Kidney Diagnostic & Consultation Centre|hospital|hospital|||||"107-C, Adjacent to Tooba Masjid, Phase II, DHA Commercial Area B,"|||
+node|12155978396|24.9090098|67.0485471|Abdus Samad Memorial Hospital|hospital|hospital|||||"General Post Office,Liaquatabad Underpass, Block 4 Liaquatabad Town, Karachi,"|||https://aas.org.pk/
+node|12157499155|24.9079861|67.0418193|Fozia Aman Hospital|hospital|hospital|||||"Block 3 Block 4 Liaquatabad Town, Karachi"|||
+node|12157557607|24.9067760|67.0411397|Zubaida hospital Dr Ambreen|hospital|hospital|||||"Iqbal returant gali, Block 3 Liaquatabad Town, Karachi"|||
+node|12157595760|24.9074743|67.0401260|Ziya Cilenic|hospital|hospital|||||"Unnamed Road, Block 4 Liaquatabad Town, Karachi,"|||
+node|12157783331|24.8398526|67.0766577|Shumaila Medical Center|hospital|hospital|||||"R3QG+WMM, Sector B Kashmir Colony,"|||
+node|12158340810|24.9072163|67.0441594|Shah Medical Center|hospital|hospital|||||"Block 4 Liaquatabad Town, Karachi,"|||
+node|12159973927|24.9276554|67.0740713|Zubaida Diagnostics Dr Tahir|hospital|hospital|||||"W3HF+3H4، dastagir، near to Javed nihari, Federal B Area Naseerabad Block 14 Gulberg Town,"|||
+node|12160084910|24.9107857|67.0338087|Hammad Foundation Medical Complex|hospital|hospital|||||", Nazimabad No. 4 Block 4 Nazimabad, Karachi"|||
+node|12160493026|24.9164730|67.0331319|Healthy Pakistan Medical Centre|hospital|hospital|||||"4F 10/4, Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12161619045|24.8606812|67.0185504|Brooke Hospital For Animals - Pakistan|hospital|hospital|||||"inside Richmond Crawford Veterinary Hospital, Rambagh Quarter Rambagh Quarters,"|||
+node|12161623139|24.9089846|67.0342030|"Dr,. Ghazala maternity Hospital"|hospital|hospital|||||"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12161630744|24.8608322|67.0185610|Richmond Crawford Veterinary Hospital|hospital|hospital|||||", MA Jinnah Rd, Saddar Town, Karachi, Sindh, Rambagh Quarters,"|||
+node|12161779047|24.8321149|67.0407798|B.H.Y Hospital (Dr. Ahmed S.Y Dermatologist)|hospital|hospital|||||"R2JR+V85, BHY hospital, Khaliq-us-zaman Road،, behind Afghan. Carpet،, Block 8 Delhi Colony,"|||
+node|12161785545|24.9077436|67.0348621|Baqai Medical University · Rheumatology Unit|hospital|hospital|||||"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||https://www.bideonline.com/
+node|12161786967|24.9077772|67.0357418|Baqai Foot Care Clinic|hospital|hospital|||02136623492||"W25P+38J, Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||https://www.bideonline.com/
+node|12161793660|24.9078447|67.0361546|Baqai Institute of Cardiovascular Disease|hospital|hospital|||||"Baqai Institute of Cardio Vascular Diseases, Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12161817397|24.8321465|67.0409233|Begum Haji Yousuf Hospital|hospital|hospital|||||"Delhi Colony, Block 8, off Khaliq-uz-Zaman Road, Clifton,"|||
+node|12162006796|24.9312674|67.0708877|Agha Khan Family Health Center And Dispensary|hospital|hospital|||||"Rahimabad, Opp. Azizabad Telephone Exchange, Naseerabad, Naseerabad Block 14 Gulberg Town,"|||
+node|12162718557|24.9063715|67.0319768|Sindh government mother and child|hospital|hospital|||03212841815||"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12162733831|24.9066822|67.0317789|Dow University Hospital - Nazimabad|hospital|hospital|||||"Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12162739716|24.9065099|67.0318447|Govt Maternity Hospital|hospital|hospital|||||"Block 2 Nazimabad, Karachi, Karachi City, Sindh 75600, Pakistan"|||
+node|12162742927|24.9062314|67.0318073|MCH Centre - Polio vaccination center|hospital|hospital|||||"Block 2, Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12162751022|24.9048096|67.0318703|Alkhidmat Virology & Genetic Lab|hospital|hospital|||03111288882||"Nawab Siddique Ali Khan Rd, Nazimabad Number 2 Block 2 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||https://alkhidmat.com/
+node|12162762044|24.9055730|67.0319150|Al-Khidmat Hospital|hospital|hospital|||||"II-A، 2 5/7، near Enquiry Office، opposite Model Park, Nazimabad, Karachi, 74600, Pakistan"|||https://www.alkhidmat.com/
+node|12162921132|24.8974043|67.0355741|Usman medical|hospital|hospital|||||"Toheed Masjid, Haji Mureed goth Khamoosh Colony, Street 1, Nazimabad, Karachi, KARACHI, Sindh 76300, Pakistan"|||
+node|12164748172|24.8796096|67.0250576|SIUT Hajiani Chatul Bai Dialysis Centre|hospital|hospital|||||Soldier Bazaar|||
+node|12164752016|24.9344684|67.0530074|Mariam General Hospital|hospital|hospital|||||"C73 Allama Rasheed Turabi Rd, Block H North Nazimabad Town"|||
+node|12164761007|24.8798970|67.0248682|SIUT dialysis center garden|hospital|hospital|||||"Talpur St, Garden East Soldier Bazaar,"|||
+node|12164816613|24.8715562|67.0251812|Doli Khata Dispensary|hospital|hospital|||||", Saddar Doli Khata"|||
+node|12164850803|24.8721292|67.0279825|Holy Family Hospital|hospital|hospital|||||"Afridi Shahid Rd, near IBA City Campus, Saddar Soldier Bazaar, Karachi, Karachi City, Sindh, PakistanV2CH+W6M, Afridi Shahid Rd, near IBA City Campus, Saddar Soldier Bazaar,"|||
+node|12165562836|24.9287841|67.0635542|Dua Foundation|hospital|hospital|||||"Block 10 Gulberg Town,"|||
+node|12165599034|24.9281341|67.0636108|National Thalassemia Institute|hospital|hospital|||||"Bilquis Naz Hospital, Jahangir Ave, Block 10, Federal B Area"|||
+node|12167867112|24.9323107|67.0697991|"LNH Medical Services, Naseerabad, F.B. Area"|hospital|hospital|||||"Ground Floor، Rose Marry Apartments، 10 Block, Federal B Area Block 10 Gulberg Town"|||
+node|12168066092|24.9352485|67.0734625|Dr Ghafoor Medical Centre|hospital|hospital|||||"Plot No C-22, Pakistan Ave, Block 13, Federal B Area"|||
+node|12168246140|24.8537397|66.9953653|Kharadar General Hospital|hospital|hospital|||||"Agha Khan Road, Nawab Mahabat Khanji Rd, Dharamsala Kharadar,"|||
+node|12168605280|24.8519738|66.9933917|Kutiyana Memon Hospital|hospital|hospital|||||"Nawab Mahabat Khanji Rd, Kharadar Ghulam Hussain Kasim Quarters,"|||
+node|12168613864|24.8519373|66.9936573|Naya Jeevan OPD Network|hospital|hospital|||||"VX2V+QC8, Taboot Ln, Kharadar Ghulam Hussain Kasim Quarters,"|||
+node|12168885878|24.8784222|67.0282295|Diamond Era Nursing Care Home|hospital|hospital|||||", Prince Aly Khan St, Garden East Soldier Bazaar,"|||
+node|12169667947|24.9319261|67.0607974|Tib Medical and Dental Centre- TMDC|hospital|hospital|||||Federal B Area Block 10 Gulberg Town|||
+node|12169958409|24.8188869|67.0487052|NICVD Chest Pain Unit Under Gizri Flyover|hospital|hospital|||||"Unnamed Road, DHA Phase 5 Defence Housing Authority,"|||
+node|12170161647|24.8953525|67.0303013|Peerabad dispensary|hospital|hospital|||||"Gulbahar Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12171305620|24.9409525|67.0697675|Hira Medical Center|hospital|hospital|||||"Block 13 Gulberg Town,"|||
+node|12171403918|24.9396307|67.0676810|Al-Muhammadi Medical Centre & Maternity Home - AMC|hospital|hospital|||||", Federal B Area Block 12 Gulberg Town"|||
+node|12171619502|24.9381297|67.0664304|EECP Treatment Center RMC|hospital|hospital|||||"Block 13 Road, Block 13 Gulberg Town"|||
+node|12172064254|24.8960578|67.0235328|Hawwa eye hospital|hospital|hospital|||||"Zaheer Store, Rd, Gulbahar Eidgah Colony, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12172295134|24.8763576|67.0323715|Khair-un Nisa Eye Hospital|hospital|hospital|||||"Shiv, Mandir St,"|||
+node|12173707286|24.8845426|67.0297531|Habib Bhai Patti Walay|hospital|hospital|||||"162, Garden East"|||
+node|12174208460|24.9391029|67.0578785|SAYYADA MEDICAL CENTER|hospital|hospital|||||"W3Q5+M5H, Batha Tow"|||
+node|12178162357|24.8830748|67.0353304|"Aga Khan Hospital and Diagnostic Centre, Garden"|hospital|hospital|||||"515 Gold Street, Garden East"|||
+node|12178176531|24.8817166|67.0338264|Physiotherapy facilities available|hospital|hospital|||||"393 Pedro D'Souza Rd, Garden East"|||
+node|12179787517|24.9403416|67.0598120|AL HUDA HIJAMA North Nazimabad Branch (Main)|hospital|hospital|||||"W3M6+F9C, Federal B Area Block 11 Gulberg Town"|||
+node|12179905875|24.9115344|67.0507649|Advance emergency center|hospital|hospital|||||"Sharifabad Block 1 Gulberg Town, Karachi, Karachi City, Sindh, Pakistan"|||http://www.sindhhealth.gov.pk/
+node|12179924113|24.9116863|67.0509932|Sindh Government Hospital Liaquatabad|hospital|hospital|||||"Sharifabad Block 1 Gulberg Town, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12180011818|24.9385314|67.0396738|"Aga Khan Health Care, Zohrabad"|hospital|hospital|||||"W2QQ+CV4, Block E North Nazimabad Town"|||
+node|12180015891|24.9439977|67.0634280|Hi-Life Hospital|hospital|hospital|||||"W3V7+H8G, Peoples Colony Batha Town, Karachi, Karachi City, Sindh, Pakisan"|||
+node|12180029329|24.9441057|67.0635293|SAM Hospital|hospital|hospital|||||"block N near, Peoples Colony North Nazimabad Town,"|||
+node|12180419334|24.9435256|67.0640645|Areeba Clinic|hospital|hospital|||||"W3V7+CJ4, Peoples Colony Batha Town,"|||
+node|12182123662|24.9142239|67.0441494|FWC No 1|hospital|hospital|||||"Jama Masjid, Federal B Area FC Area, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12182400189|24.9145435|67.0471346|Ayaan Maternity Home|hospital|hospital|||03332645729||"F/A 42/2, F C Area Liaqatabad Karachi, Karachi, Karachi City, Sindh 74700, Pakistan"|||
+node|12183460631|24.9421270|67.0658368|Alkhidmat Medicare Gulberg|hospital|hospital|||||"Street 7, Block-12 Block 12 Gulberg Town,"|||
+node|12183986348|24.9585960|67.0664082|Buffer Zone Medical Center|hospital|hospital|||||"LS-1 ST-1, 15-A/3 Sector 15 A 3 LS-1 ST-1, 15-A/3 Sector 15 A 3 North, Karachi"|||
+node|12184110847|24.9182864|67.0337931|Zam Zam Hospital|hospital|hospital|||03158328137||"Plot F, 8/11, Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12184130182|24.9183376|67.0327951|Hemophilia Welfare Society Karachi|hospital|hospital|||021111111330||"4-F, 15، 1، near Imtiaz Supper Market, Nazimabad No. 4 Block 4 Nazimabad Karachi, Karachi, Karachi City, Sindh 74600, Pakistan"|||https://www.hwsk.org.pk/
+node|12184168067|24.8815337|67.1389385|Anmol hospital bahawalpur|hospital|hospital|||||"V4JQ+MGH, Block 4 Shah Faisal Colony 4 Shah Faisal Colony,"|||
+node|12184202350|24.8780510|67.0339693|Fatmiyah Dialysis Center . Dr.Mehdi|hospital|hospital|||||", Britto Road, Jamshed Town, Soldier Bazaar Rd, Garden East,"|||
+node|12184233855|24.9179128|67.0320760|A.O. HOSPITAL|hospital|hospital|||03335222510||"4-F, 15/6 Dr Muhammad Ali Shah Rd, Nazimabad No. 4 Block 4 Nazimabad, Karachi, Karachi City, Sindh 74700, Pakistan"|||https://aohospital.com.pk/
+node|12184243745|24.8797487|67.0320107|Medicare Centre|hospital|hospital|||||"Plot G, 5, Metroville Sector 3 SITE,"|||
+node|12185307927|24.9613416|67.0713323|Fatima Burn Centre|hospital|hospital|||||"X36C+GGP, Sector 15-A/4 Sector 15 A 4 Buffer Zone"|||
+node|12185925757|24.9448479|67.0442383|Al Hamza General Hospital pharmacy|hospital|hospital|||||"c-12, Block D North Nazimabad Town"|||
+node|12188129311|24.8477274|67.0869931|Ashiq Memorial Hospital|hospital|hospital|||||"R3XP+3QG, Manzoor Colony Sector F Manzoor Colon"|||
+node|12188254919|24.9442419|67.0373851|Dr Shazia Medical Centre & Maternity Home|hospital|hospital|||||"C180 Noor Jahan Ave, Block D North Nazimabad Town"|||
+node|12188254921|24.9437305|67.0369409|Kulsoom Medical Center|hospital|hospital|||||"C 183, C 183, Block D North Nazimabad Town"|||
+node|12188301402|24.9402129|67.0338511|Essa General Hospital|hospital|hospital|||||"C-177, 2, Block C North Nazimabad Town"|||
+node|12188392007|24.9198426|67.1351641|Hospital Road|hospital|hospital|||||"W49P+W36, Unnamed Road, Block 12 Gulistan-e-Johar,"|||
+node|12189792366|24.8762077|67.0482096|"EPI Center, Pirzada Abdus Saith Dispensary, Muslimabad society, Dhakana Road, Jamshed Quarters, Jamshed Town, District East."|hospital|hospital|||||"77 Haji Muhammad Iqbal Baloch Rd, Jamshed Quarters Muslimabad"|||
+node|12189841452|24.9483686|67.0230841|Hasnain Medical center|hospital|hospital|||||"W2XF+86R, Manghopir Rd, Baloch Goth Block E F H K Baloch Colony,"|||
+node|12190070497|24.8763274|67.0477236|Sindh Goverment Pirzada Abdul Sattar Hospital|hospital|hospital|||||"V2GX+85W, Unnamed Road, Jamshed Quarters Muslimabad,"|||
+node|12190096473|24.9497023|67.0216894|BHU Govt. Dispensary|hospital|hospital|||||"W2XC+VM9, MPR Colony Road, Baloch Goth Baloch Colony,"|||
+node|12190100306|24.9490477|67.0222856|Shan-e-Shifa Clinic|hospital|hospital|||||"W2XC+PQW, Baloch Goth Baloch Colony,"|||
+node|12190155959|24.8786625|67.0449749|Red Crescent Medical Center|hospital|hospital||||||||
+node|12190967951|24.8668129|67.0238908|GMT Centre|hospital|hospital|||||"ISM Hospital Building, Agha Khan 3 Rd, Garden East, Saddar Town,"|||
+node|12191285743|24.8667638|67.0239138|Dr Akhtar Khan Rajas Clinic|hospital|hospital|||||"ISM Hospital Building, Agha Khan 3 Rd, Garden East, Saddar Town, Preedy Quarters,"|||
+node|12191677244|24.8670934|67.0232868|Khalil Nadeem Packages Surgery Services|hospital|hospital|||||Preedy Quarters|||
+node|12191837858|24.8670702|67.0241466|Metro Health Care|hospital|hospital|||||"Gazdarabad,"|||
+node|12194647584|24.9296306|67.0456518|Indus Club|hospital|hospital|||||"2, Block F North Nazimabad Town"|||
+node|12194867593|24.9259233|67.1072283|Psychologist Dr. Daniyal|hospital|hospital|||||"Modern Hospital, Main University Rd, Block 7 Gulshan-e-Iqbal,"|||
+node|12195300737|24.9217425|67.0425484|Hussain Lakhani Hospital - Official|hospital|hospital|||||"Plot no 210, Block-B Block B North Nazimabad Town"|||
+node|12196270623|24.9231541|67.0325993|PTCL Nazimabad Health Center|hospital|hospital|||||"W2FM+72X, Block-B Block B North Nazimabad Town"|||
+node|12196274137|24.9254281|67.0335775|Jazeera medical center|hospital|hospital|||||Block-B Block B North Nazimabad Town|||
+node|12196745579|24.9279014|67.0241786|Anabiya General hospital|hospital|hospital|||||"Plot 117, Allama Iqbal Town Block W Nazimabad,"|||
+node|12197620413|24.8669193|67.0189823|Karachi Police Hospital|hospital|hospital|||||"Police Head Quarters,"|||
+node|12197628260|24.8671638|67.0183428|Sindh Police Hospital Karachi|hospital|hospital|||||", Mesham Lea Road, Gazdarabad Police Head Quarters,"|||
+node|12200019677|24.8688508|67.0152195|Godhra Muslim Medical Centre (trust)|hospital|hospital|||||"Karachi City, Raghoo St, Ramswamy Ramswamy Ramswami,"|||
+node|12200316530|24.8668433|67.0178035|Zulfiqar Diabetes and Thyroid Clinic|hospital|hospital|||||"M.B. Dalal St, Jubilee Chowk Ramswami,"|||
+node|12201079832|24.9279907|67.0550875|KIKD Karachi institute of kidney disease|hospital|hospital|||||"W3H4+745, Federal B Area Block 6 Gulberg Town"|||
+node|12201098189|24.9223006|67.0570587|Zainab Medical Centre|hospital|hospital|||||"C-11, Block-4,، Shahrah-e-Pakistan, Block 4 Gulberg Town,"|||
+node|12202056746|24.9195261|66.9961388|Memon medical center|hospital|hospital|||||"WX9W+RF3, Metroville Sector 4 Sindh Industrial Trading Estate,"|||
+node|12202131277|24.9189099|66.9890430|Anwar Medical|hospital|hospital|||||"WX9Q+GJW, Metroville Rd, Metroville Zia Colony,"|||
+node|12202168809|24.9185770|66.9881863|Zia Medical Zia colony SITE|hospital|hospital|||||"number 2, Metroville Rd, near swat Chowk buneri mohala, Metroville orangi town,"|||
+node|12203457774|24.8630860|67.0166844|The save citizen rehabilitation center|hospital|hospital|||||"Shah jalal chowk mehandi house, Muhammadi coloney maripoor, Shah jalal street,"|||
+node|12205324534|24.9148999|66.9765719|K.K Hospital|hospital|hospital|||||"WX7G+XJ3, Ahmedabad Mohalla"|||
+node|12205333980|24.9164774|66.9747428|Khan Hospital|hospital|hospital|||||"WX8F+JWW, Shah Faisal Mohalla,"|||
+node|12205398836|24.9132279|66.9719247|Ahmed Ibrahim Welfare Eye Hospital|hospital|hospital|||||"WX7C+CR5 muslim mujahid colony union council no, Street 6, Rasheedabad Tajik Colony,"|||
+node|12206291365|24.9133135|67.0226112|Mallick Medical Center|hospital|hospital|||02136615778||"3H12/31, Block 3 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12206303950|24.9138173|67.0221469|(DENTAL DEPARTMENT)HAWWA MEDICAL CENTER|hospital|hospital|||03132213341||"3H Nazimabad Rd Number 3, near Hawwa Medical center 1, Block 3 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12206317132|24.9137622|67.0221522|Hawwa Medical Center حوا میڈیکل سینٹر|hospital|hospital|||03132213341||"near Al-mehran rabri, Nazimabad no 3 Block 3 Nazimabad, Karachi, Karachi City, Sindh 74600, Pakistan"|||
+node|12206492297|24.9343315|67.0536746|DR ZIAUDDIN HOSPITAL NORTH NAZIMABAD|hospital|hospital|||||"d، D-84 Allama Rasheed Turabi Rd, Kausar Niazi Colony"|||
+node|12206636115|24.9321097|67.0531501|Taha Medical Center KHI|hospital|hospital|||||"W3J3+V9R, Block H Kausar Niazi Colony"|||
+node|12207025597|24.9141691|66.9714626|Ayesha ultrasound & medical clinic|hospital|hospital|||||"WX7C+MHG, Tajik Colony,"|||
+node|12207121441|24.9224301|66.9665967|Pirzada Dispensary|hospital|hospital|||||"ماسٹر نذر محمد پیرزادہ روڈ, Master Nazar Muhammad Pirzada Road, Street No. 1, C/3"|||
+node|12207137890|24.9387959|67.0390192|AKUH Child Centre|hospital|hospital|||||"W2QQ+FJQ, Block C North Nazimabad Town"|||
+node|12208495572|24.9112557|67.0186858|M sami health business|hospital|hospital|||03142583273||"Nazimabad 1, Karachi, 35300, Pakistan"|||
+node|12208787515|24.9077418|67.0152878|Binoria Medical Centre|hospital|hospital|||02132582297||"Metroville C-2/A Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12211858710|24.9244255|67.0456674|"Office Biomedical Engineering, Dr. Ziauddin Hospital"|hospital|hospital|||||"Ziauddin Chowrangi, ST-16 Allama Rasheed Turabi Rd, Block-B, Near، Block, B Wahid Colony"|||
+node|12211976800|24.9208238|67.0467997|Alternative Health Care Clinic|hospital|hospital|||||"W2CW+9QX, Unnamed Road, Moosa Colony Musa Colony Gulberg Town,"|||
+node|12213532114|24.8963466|66.9953668|DR M.YIUSUF ARAIN|hospital|hospital|||03014412112||"Pak Dyeing & Processing, Estate Ave, Haroonabad Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12213554656|24.8675646|67.0261027|OMI Hospital|hospital|hospital|||||"89/1 Depot Lines, Muhammad Ali Jinnah Rd,"|||
+node|12213583964|24.9193182|67.0486818|Dr Mehdi S. Chunara Clinic|hospital|hospital|||||"W29X+PF4, Moosa Colony Musa Colony Gulberg Town"|||
+node|12213600924|24.8668564|67.0246978|Bibi Zahida Eye Clinic|hospital|hospital|||||"Near Ankal Sarya Hospital, 4 Kiyani Sheed Plaza II, First Floor، Aga Khan III Road (Garden Road), Saddar"|||
+node|12213603842|24.8667914|67.0243227|Al Taj diagnostic & Consultant Clinics|hospital|hospital|||||"Kiyani Shaheed Rd, Saddar"|||
+node|12213606437|24.8667858|67.0242554|The Liver Centre|hospital|hospital|||||"Cafe Mubarak, Garden Rd, Saddar"|||
+node|12213799553|24.9159649|67.0469126|Ayaan Maternity Home|hospital|hospital|||||F C Area Liaqatabad|||
+node|12213925592|24.9171654|67.0416383|Doctors Saleem ullah clinic|hospital|hospital|||||"W28R+VJ5, F C Area Service Rd, Federal Capital Area, Federal B Area Punjab Colony Nazimabad,"|||
+node|12214297912|24.9712741|66.9922343|Eye Glass Shop|hospital|hospital||||||||
+node|12215864099|24.9704399|66.9938195|Korean Christian Hospital|hospital|hospital||||||||
+node|12215864100|24.9703235|66.9935883|"Good Samaritan ""German Hospital"""|hospital|hospital|||||"Shahrah-e-Qaddafi، near Angora grammer secondary school, Gulshan-e-Bahar Al Khizra Society"|||
+node|12215876546|24.9685433|66.9987703|Shehzad Shafiq Hijama Centre|hospital|hospital|||||"Near From Karachi Ijtima Gaah Gate No.4 Orangi Town, Shahrah-e-Qaddafi, Gadap Town,"|||
+node|12216047127|24.8920461|67.0497743|CAPTAIN JEHANGIR (PEDAIS-GA)|hospital|hospital|||||"V3R2+X4G Maternity home, PIB Colony"|||
+node|12216056638|24.8924083|67.0497743|"EPI Center, PIB Maternity Home, Gulshan Iqbal, District East."|hospital|hospital|||||"V2RX+XX2, PIB Colony"|||
+node|12216097628|24.8906214|67.0516339|"Indus Hospital, Dialysis Center"|hospital|hospital|||||"Martin Rd, Martin Quarters East"|||
+node|12216097629|24.8908322|67.0523033|Alkhidmat PIB Medical center|hospital|hospital|||||"9 PIB Colony Main Rd, near Hot & Juicy Fast food resturant, PIB Colony"|||
+node|12216231786|24.9457679|67.0749659|Town Health Office|hospital|hospital|||||"W3WF+7XP, Block 18 Gulberg Town"|||
+node|12216901154|24.8734055|67.0351051|Al Noor Medical Centre|hospital|hospital|||||"Pardesi Heights, Shah Abdul Latif Rd, Soldier Bazaar Parsi Colony Saddar,"|||
+node|12218730130|24.8706752|67.0318380|Hijama Centre|hospital|hospital|||||"Parsi Colony Parsi Colony Saddar,"|||
+node|12218742073|24.8706185|67.0318374|H.U.S.R|hospital|hospital|||||"Parsi Colony Gazdarabad,"|||
+node|12218862586|24.8938268|67.0542028|Dr .A.Sattar Khatri|hospital|hospital|||||"V3V3+GMH, PIB Colony"|||
+node|12219392283|24.8685349|67.0253111|Pakistan Association For Mental Health|hospital|hospital|||||", Coast Guard St, Saddar"|||
+node|12219397723|24.8683889|67.0247490|Richmond crafwood venteraty hospital|hospital|hospital|||||"Coast Guard St, Saddar"|||
+node|12222001044|24.8715043|67.0337656|Specialist Medical Centre SMC|hospital|hospital|||||"Ground Floor, Al Raheem Luxury Apartments, JM-118, near Hussaini Blood Bank,"|||
+node|12222434411|24.8943259|67.0578584|Family Medical Center|hospital|hospital|||||Pib Colony|||
+node|12222516619|24.9575713|66.9958875|Ammi Jan Hospital امّی جان ہسپتال|hospital|hospital|||||"XX5W+C6C, Shahrah-e-Qaddafi, Sector 14-D Sector 14 D Orangi Town"|||
+node|12224049788|24.8754693|67.0345806|Family Health Hospital (Karachi)|hospital|hospital|||||", Parsi Colony Saddar,"|||
+node|12224089949|24.8767137|67.0340718|Soldier Bazar Maternity Home|hospital|hospital|||||", Parsi Colony Saddar,"|||
+node|12224098728|24.8769556|67.0348069|Oriental Optics & Eye Clinic|hospital|hospital|||||"Aga Khan III Rd, Soldier Bazaar Catholic Colony"|||
+node|12224100123|24.8766584|67.0344581|Fatima Zehra Free Dialysis Center JDC foundation ( Soldier Bazar)|hospital|hospital|||||"Parsi Colony Saddar,"|||
+node|12224147965|24.8927482|67.0589372|Sindh Government Hospital PIB Colony|hospital|hospital|||||"V3V5+4J, Essa Nagri"|||
+node|12228128759|24.8634004|67.0257995|JJ Hospital|hospital|hospital|||||"V27G+98F, Al-Haroon Chamber, Garden Rd,Saddar,"|||
+node|12231268273|24.8812449|66.9869726|عوامی چیری ٹیبل ھاسپٹل|hospital|hospital|||||"Street Number 30, Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12231626694|24.8935985|67.0558587|Tania Clinic|hospital|hospital|||||"596 Pib Colony Rd, PIB Colony,"|||
+node|12231658518|24.8931868|67.0548563|Qayyum baig Memorial Dental Clinic|hospital|hospital|||||"538 PIB Colony Main Rd, PIB Colony,"|||
+node|12232818043|24.8750210|67.0310476|Medical Centre|hospital|hospital|||||"Bahadur Yar Jang Rd, Soldier Bazaar Saddar Town,"|||
+node|12233234722|24.8739056|67.0302293|Zainab Medical & General Store|hospital|hospital|||||", Shahnawaz Bhutto Rd, Parsi Colony Saddar"|||
+node|12235013140|25.0014214|67.0638129|Aqeela Latif Memorial Hospital|hospital|hospital|||||Sector 5 A 4 North Karachi Twp|||
+node|12235862166|24.9222932|67.0823752|Razia Sultana Medical Centre|hospital|hospital|||||"Shomaila apartments, Block 1 block 01 Gulshan-e-Iqbal"|||
+node|12235868447|24.8886663|67.0586695|Urban Health Center Ghousia Colony|hospital|hospital|||||"V3Q5+FC4, Unnamed Road, Ghousia Colony Ghausia Colony,"|||
+node|12237198326|24.9201153|67.0813255|Ability Enhancer Academy (AEA)|hospital|hospital|||||"A 115, Block 1 Gulshan-e-Iqbal"|||
+node|12237338169|24.8962938|66.9974390|Samad clinic|hospital|hospital|||||"3, Golimar KWSB Staff Colony Sindh Industrial Trading Estate, Karachi, Karachi City, Sindh 75700, Pakistan"|||
+node|12238431190|24.8893656|67.0455284|Imam Homeopathic Clinic|hospital|hospital|||||"V2QW+Q63, Jamshed Quarters Martin Quarters East"|||
+node|12238694219|24.8781047|67.1556970|Danish Medical Center|hospital|hospital|||||"V5H4+5FF, Reta Plot Block 3 Reta Plot Shah Faisal Colony,"|||
+node|12238715112|24.8783091|67.1550292|"Dr. Tariq Zia, ENT General Hospital"|hospital|hospital|||||"Plot # 82-A Shah, 3 Block, Faisal Cantonment,"|||
+node|12241372558|24.8726791|67.0311716|Anklesaria Eye Hospital|hospital|hospital|||||", Madina Rd, Parsi Colony Parsi Colony Saddar,"|||
+node|12243712246|24.8725550|67.0344344|City Health Care Centre|hospital|hospital|||||", Bhurgri Rd, Soldier Bazaar Parsi Colony Saddar, Karachi, Karachi City, Sindh, Bhurgri Rd, Parsi Colony Saddar,"|||
+node|12244375614|24.8853678|66.9890263|Shershah Arain Welfare Hospital|hospital|hospital|||||"Street Number 8, A Block Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12244413768|24.8844726|66.9865771|A.R Dental Hospital|hospital|hospital|||03452896136||"Street Number 72, Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12245871754|24.8804390|67.0425043|Modern Clinics|hospital|hospital||yes|||"J.M 390،, Nawab Ismail Khan Rd, Jamshed Quarters Amil Colony"|||
+node|12246406338|24.8874899|66.9845050|Faiz Ul Rehman hospital|hospital|hospital|||||"Shershah Colony, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12250134197|24.8809462|67.0488037|Khair un nisa hospital dr tharani road|hospital|hospital|||||"607 Dr Tharanee Rd, Jamshed Quarters Shikarpur Colony,"|||
+node|12250161456|24.8808218|67.0495250|Rabiya mooun hospital|hospital|hospital|||||"2 Block, Block 2 P.E.C.H.S."|||
+node|12250406708|24.8783680|67.0380112|HOPE Children Hospital|hospital|hospital|||||"021-32245531 021, 41-A Gurumandir Chowrangi, behind Sabeel Wali Masjid, Soldier Bazaar Amil Colony,"|||
+node|12250524051|24.8750247|67.0366329|Karachi X-Rays /CT scan & Ultrasound Center|hospital|hospital|||||"Khorasana Road, Soldier Bazaar Catholic Colony,"|||
+node|12250556776|24.9916775|67.0647098|"Dr Ausaf General Hospital , Consultant Clinic and Maternity Hospital (since 1980 )"|hospital|hospital|||||"Plot R 13, Sector 5c/2 Sector 5 C 2 New Karachi Town,"|||
+node|12250584648|24.9917516|67.0648565|Fayyazi General Hospital|hospital|hospital|||||"Sector 5c/2 Sector 5 C 2 نئی کراچی ٹاؤن،, Sector 5 C 2 New Karachi Town,"|||
+node|12250621854|24.9903686|67.0650040|Kashif Hospital & Maternity Home|hospital|hospital|||||"Shahrah-e-Usman, Sector 5C-2, North Karachi"|||
+node|12250719721|24.9262247|66.9671498|Ahsan Medical Centre|hospital|hospital|||03111248342||"Sector 4-F Sector 4 Baldia, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12250789298|24.8484293|67.0466564|POLIO Control Room|hospital|hospital|||||"R2XW+CJJ, Kala Pull Rd, Karachi Cantonment"|||
+node|12250817895|24.8489916|67.0474423|Jinnah school of Nursing|hospital|hospital|||||"R2XW+QV7, Karachi Cantonmen"|||
+node|12250819419|24.8489088|67.0467985|EPI HAll Government Of Sindh|hospital|hospital|||||"R2XW+CMX Ex I.I Depot, Rafiqui Shaheedi Road, Karachi Cantonment"|||
+node|12250823652|24.8488066|67.0474718|"Eye Ward-11, Jinnah Hospital"|hospital|hospital|||||"R2XW+MWJ, Karachi Cantonmen"|||
+node|12250874874|24.8509386|67.0495934|BMSI hostel JPMC karachi|hospital|hospital|||||"V22X+897 BMSI Hostel JPMC, Karachi Cantonment"|||
+node|12252307055|24.9266974|66.9676697|Iqbal Hospital|hospital|hospital|||||"Sector 4 - E Sector 4 Baldia, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12252359407|24.9274402|66.9687922|Sindh welfare clnix|hospital|hospital|||03108509529||"Sector 4 Baldia, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12252603910|24.9885429|67.0573300|Hassan Raza|hospital|hospital|||||"Plot L, 229, Sector 5c/3 Sector 5 C 3 New Karachi Town,"|||
+node|12252634014|24.9249552|66.9739776|Palwasha Clinic And Maternity Home|hospital|hospital|||||"Faqir Colony Rd, Block A Islam Nagar, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12252642899|24.8587243|67.0103904|Best Kidney OPD opd SIUT|hospital|hospital|||||"Near Civil Hospital Rd, near Cafe lala Zar, New Labour Colony Nanakwara,"|||
+node|12252667172|24.8593498|67.0103180|"Dr. Ruth K. M. Pfau, Civil Hospital Karachi"|hospital|hospital|||||"Mission Rd، near Civil Hospital Masjid, New Labour Colony Nanakwar"|||
+node|12252702789|24.9257035|66.9758099|Maqbool Medical Center|hospital|hospital|||03009203062||"Faqir Colony Rd, Islam Nagar Block A Islam Nagar, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12252898703|24.8757942|67.0357467|Ali Raza Clinic|hospital|hospital|||||"Muhammad Ali Habib Rd, opp. Mehfil e Shah e Khorasan, Soldier Bazaar Catholic Colony,"|||
+node|12254147917|24.9263302|66.9775703|FHC Abidabad (GCACI)|hospital|hospital|||02135405603||"Block B Islam Nagar, Karachi, Karachi City, Sindh 74200, Pakistan"|||
+node|12254412196|24.9307447|66.9846134|United metrnity home|hospital|hospital|||03452966077||"Faqeer colony, 10 Usmania Road، Karachi, 75800, Pakistan"|||
+node|12255446809|24.8735797|67.0356034|Virji Clinic|hospital|hospital|||||"Parsi Colony Saddar,"|||
+node|12256184756|24.8748231|67.0366328|OGDCL Medical Center|hospital|hospital|||||"Muhammad Ali Jinnah Rd, Soldier Bazaar Catholic Colony,"|||
+node|12256198888|24.8742687|67.0363793|Wazir OTC Hospital|hospital|hospital|||||"Plot No JM 2/300, MA Jinnah Rd, Jacob Lines, Saddar Town, Karachi, Sindh, Muhammad Ali Jinnah Rd, Catholic Colony,"|||
+node|12258251455|24.8589210|67.0242460|MALC Headquarters - Marie Adelaide Leprosy Centre|hospital|hospital|||||"AM-21 Marium Manzil, off Shahrah-e-Liaquat, Saddar"|||
+node|12258655224|24.9221942|66.9637778|SICVD Cardiac Emergency Hospital|hospital|hospital|||||"Sector 4 - A Sector 4 Baldia, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12258775638|24.9196414|66.9641791|Dr Farzana Lab|hospital|hospital|||||"Sector A-3 Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12260391446|24.9308184|67.0981724|Al Fatima Hospital|hospital|hospital|||||"D1, Block 4 Gulshan-e-Iqbal"|||
+node|12260948739|24.9509777|67.0027834|Princess Hospital|hospital|hospital||||||||
+node|12262805010|24.8757888|67.0479543|Sindh Goverment Pirzada Abdul Sattar Hospital|hospital|hospital|||||"V2GX+85W, Unnamed Road, Jamshed Quarters Muslimabad,"|||
+node|12266975140|24.8675258|67.0365672|Abdullah Consultants Clinic|hospital|hospital|||||"V28M+GWR, Central Jacob Lines"|||
+node|12269331862|24.9182486|66.9644280|qazi children hospital|hospital|hospital|||03331112852||"Sector 5-J Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12269377150|24.9178517|66.9629669|KhanQah Mulana abdul tawab shamzai|hospital|hospital|||03459373997||"House 190 street no:8 sector 5 Block j, baldia town Sector 5 Saeedabad, Karachi, Karachi City, Sindh 70100, Pakistan"|||
+node|12272816827|24.9392846|67.0945689|Tawakkal Medical Centre|hospital|hospital|||||"W3QV+PR9, Arshad Sabri Rd, Block 4A Block 4 A Gulshan-e-Iqbal"|||
+node|12273323389|24.9160774|66.9662824|Talha AWAN Children Hospital|hospital|hospital|||||"Sector A-3 Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12273349399|24.9162595|66.9666915|Karachi Childern Hospital|hospital|hospital|||||"Sector A-3 Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12273408315|24.8662974|67.0146806|"Al imran clinic Eye,Ent,Dental&Opticals"|hospital|hospital|||||"Babra Bushra Manzil first floor near Pakistani Masjid ranchoreline Karachi, Marwaari Lines,"|||
+node|12278107970|24.9197717|66.9707337|Noor Medical Centre|hospital|hospital|||||"Unnamed Road, Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278143604|24.9203761|66.9703679|RM Neuro Physiotherapy Centre|hospital|hospital|||||"Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278150192|24.9205824|66.9707609|Noor Medical Center ( Dr Basharat )|hospital|hospital|||||"Unnamed Road, Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278243112|24.9222645|66.9702582|Al Ahmed Medical Center|hospital|hospital|||||"ahangir Pirzada Rd, Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278336686|24.9185127|66.9662241|Patni Diganostic Center|hospital|hospital|||03063500042||"Sector A-3 Sector 3, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278445362|24.9161575|66.9660979|ibne sina hospital|hospital|hospital|||02134992706||"Sector A-3 Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278453976|24.9148250|66.9640222|ibraheem welfare|hospital|hospital|||||"8, 18 24 Market Rd, Sector 5-J Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278453977|24.9149417|66.9642347|Luqman Eye Clinic (LEC)|hospital|hospital|||03142791333||"Muhammad Ayub Khan Karlal Rd, Sector 5-J Sector 5 Saeedabad, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12278483829|24.8864546|67.1884034|TB Chest Hospital|hospital|hospital|||||"V5PQ+M7H, Malir,"|||
+node|12278516404|24.8823504|67.1912627|Veterinary Hospital Malir Karachi|hospital|hospital|||||"V5MR+2HX, Unnamed Road, Darakhshan Society Darakhshan Cooperative Housing Society Kala Board,"|||
+node|12278525945|24.8795455|67.1875708|Ibn-e-Hassan Hospital|hospital|hospital|||||"V5HQ+R36, Malir 15 Flyover, Darakhshan Society Darakhshan Cooperative Housing Society Ghazi Dawood Brohi Goth,"|||
+node|12279193284|24.9225788|67.0900609|Zaki Medical Centre|hospital|hospital|||||Block 5 Gulshan-e-Iqbal|||
+node|12281564007|24.8782682|67.1897971|Medilife 2 clinics malir branch|hospital|hospital|||||"V5HQ+9R7, Ghazi Dawood Brohi Goth,"|||
+node|12285004084|24.9166111|66.9592671|human shelter rescue welfare org|hospital|hospital|||03332163261||"Sector 5 Baldia, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12285052319|24.8787474|67.0596398|Afsar Memorial Hospital|hospital|hospital|||||"Khalid Bin Walid Rd, Block 3 PECHS"|||
+node|12285136296|25.0136668|67.3108546|Bahria International Hospital Karachi|hospital|hospital|||||Bahria Town Karac|||
+node|12285172647|25.0136570|67.3110960|Dr.M.Ayaz Khan's physiotherapist|hospital|hospital|||||"International hospital, Precint 19, Bahria Town Karachix"|||
+node|12285638248|24.9223121|67.0926312|Messiah dental care and aesthetics|hospital|hospital|||||"Nauman centre, Block 5 Gulshan-e-Iqbal"|||
+node|12287798427|24.9142766|66.9577417|Al Rehmat Hospital|hospital|hospital|||||"Gulshan-e-Habeeb Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12287866215|24.9141737|66.9579246|Al Sadat Hospital|hospital|hospital|||03111977932||"24 Market Rd, Sector 5-A, Saeedabad Sector 5 Baldia, Karachi City, Sindh 75760, Pakistan"|||
+node|12289862191|24.9128769|66.9571485|KAHALID MATERNITY CENTER|hospital|hospital|||03453080689||"Street 06, Sector 5-A/1 Gulshan_e_Habib Saeedabad Baldia Town, Sector 5 Gulshan e Habib, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12289882042|24.8758363|67.0581406|Family Care Hospital|hospital|hospital|||||"Khalid Bin Walid Rd, Block 2 P.E.C.H.S.,"|||
+node|12289931197|24.8984140|67.0378136|Raza Maternity Home|hospital|hospital|||||"House no.88, hassan colony, Nazimabad Number 2 Khamosh Colony, Ka"|||
+node|12293371610|24.9101019|66.9593804|Public Healthcare Center (Salman Brothers)|hospital|hospital|||||"Swat Colony Mohajir Camp Baldia, Karachi, Karachi City, Sindh, Pakistan"|||
+node|12293786477|24.8301244|67.0338174|Aziz Medicare Clifton Branch|hospital|hospital|||||"Block, Sassi Royal Residency, Plot 14/A, Opposite Sohny Sweets, 7, Zone C - Block 7"|||
+node|12293799230|24.8296839|67.0330368|Concept Fertility Centre Pakistan|hospital|hospital|||||"House No. F6/1, Block No. 8, Near 3 Talwar, Clifton"|||
+node|12294100017|24.8980201|67.0320208|Haleema Medicare|hospital|hospital|||||"K-28, Firdous Colony,"|||
+node|12298656161|24.9182744|67.0917134|CODE-M|hospital|hospital|||||"489 Sardar Ali Sabri Rd, Block 5 Gulshan-e-Iqbal"|||
+node|12301337784|24.9456805|67.1464197|Memon Medical Institute Hospital|hospital|hospital|||||Hyder Buksh، Safoora Chowrangi، Gabol Road|||
+node|12301393369|24.9460842|67.1462776|Memon Medical Institute Hospital EMERGENCY|hospital|hospital|||||"MMI Circulation Rd, Gulzar-e-Hijri Gulzar E Hijri Schem"|||
+node|12301503654|24.9470857|67.1449134|Kiran Hospital|hospital|hospital|||||"W4WV+RVP, Gulzar-e-Hijri Gulzar E Hijri Scheme 33,"|||
+node|13599717342|24.8373902|67.0779738|Naseem Maternity Hospital|hospital|hospital|maternity;gynaecology;hos|yes|||"TCF School Rd, Phase 1 Defence View Housing Society"||24/7|https://naseem-maternity-hospital.localo.site/
+node|13823328501|24.8916210|67.0717689|Aku|hospital|||||||||
+node|13996264083|24.9091803|67.1077233|Dow Lab|hospital|hospital||||||||
+node|14058270900|24.8925794|67.0721942|PZP|hospital|hospital||||||||
+node|14058296701|24.8923221|67.0730849|Khimji Building|hospital|hospital||||||||
+way|129457411|24.8879882|66.9530613|Medical School|hospital|||yes||||||
+way|151733317|24.8580615|67.1203247|Jinnah Medical College Hospital|hospital|||yes||||||
+way|152324960|24.9353346|67.0971505|Patel Hospital|hospital|||yes||||||
+way|364303445|24.8466365|67.0558431|National Medical Centre|hospital|||yes||+92 (21) 3538 0000|Korangi service road|||
+way|432347934|24.9467528|67.0523861|Hamdard University Dental Hospital|hospital||||||Shahrah Sher Shah Suri|||
+way|434728517|24.9187467|67.0636557|Tabba Heart Institute|hospital|hospital||||+92 (21) 111 844 844;+92 (21) 3681 1842 / 50||||https://TabbaHeart.org
+way|435137045|24.9146523|67.1201753|PIA Hospital Complex|hospital|||||||||
+way|450602223|24.8897903|67.1573441|CAA Medical Centre|hospital|||||||||
+way|524053786|24.9094099|67.0846969|dr tariq zahid khan|hospital|hospital|||||University Road|||
+way|537965358|24.9389825|67.0778715|Mamji Hospital|hospital|hospital|||||Service Road|||
+way|545678974|24.8609462|67.3423760|100 بیڈ ہسپتال|hospital|hospital||||||||
+way|551416859|24.8817066|67.0928444|PNS Rahat Hospital|hospital|hospital|general|yes|||Karsaz Road|||
+way|590740566|24.8502189|67.0782048|Urban KMC Dispensary|hospital|hospital||||||||
+way|593787096|24.9267745|66.9457191|مرشد ہسپتال|hospital|hospital||||||||
+way|641815046|24.8432809|67.0708098|Fatima Jinan Dental Hospital|hospital|||||||||
+way|681548018|24.8593154|67.0104014|Civil Hospital|hospital|hospital||yes||||||
+way|681766132|24.8602749|67.0115382|Dr Ruth Pfau Civil Hospital Karachi|hospital|hospital||||||||
+way|681766195|24.8608269|67.0122255|Sindh Institute of Medical Sciences (SIUT)|hospital|hospital|||||Hospital Road|||
+way|681771652|24.8632011|67.0027872|Spencer Eye Hospital|hospital|hospital||||||||
+way|682306646|24.8548454|66.9959827|Aga Khan Maternity Home|hospital|hospital||||||||
+way|682306648|24.8540289|66.9950535|Kharadar General Hospital|hospital|hospital||||||||
+way|682317055|24.8715006|66.9938364|لیاری جنرل ہسپتال|hospital|hospital||||||||
+way|687246886|24.8721567|67.0280358|Holy Family Hospital|hospital|hospital|||||Soldier Bazaar Road|||
+way|687467568|24.8724599|67.0027247|KMC Maternity Hospital|hospital|hospital||||||||
+way|687681647|24.8841489|67.1258474|SIUT Drig Road Dialysis Unit|hospital|hospital||||||||
+way|689008498|24.9454678|67.0094595|Qatar Hospital|hospital|hospital||||||||
+way|689008536|24.9439704|67.0126845|Qatar Hospital - Cardiology|hospital|hospital||||||||
+way|689239049|24.8376125|67.0498116|Navy Shifa Hospital|hospital|hospital||||||||
+way|689884533|24.8592378|67.0239878|Marie Adelaide Leprosy Centre|hospital|||||||||
+way|691899226|25.0652586|67.2717325|BHU|hospital|hospital||||||||
+way|712203644|24.9730950|67.0704576|Sindh Government Hospital New Karachi|hospital|hospital||||||||
+way|721099915|24.8677497|66.9825042|Benazir Shaheed ANF MATRC|hospital|hospital||||||||
+way|721305323|24.8581658|67.0126447|Sindh Services Hospital|hospital|hospital||||||||
+way|721520710|24.8605843|67.0152169|Eid Gah Maternity Home|hospital|hospital||||||||
+way|721520722|24.8666003|67.0238733|ISM Hospital|hospital|hospital||||||||
+way|721765588|24.8268275|66.9812321|Karachi Port Trust Hospital|hospital|hospital||||||||
+way|721765589|24.8271524|66.9825642|Karwan-e-Hayat Hospital|hospital|hospital||||||||
+way|721765590|24.8258552|66.9825840|Ziauddin Hospital - Keamari|hospital|hospital||||||||
+way|723892937|24.8528347|67.0400044|National Institute of Cardiovascular Diseases|hospital|hospital||||||||
+way|723893980|24.8610403|67.0410163|Cantonment General Hospital|hospital|hospital||||||||
+way|723897308|24.8661919|67.0276242|7th Day Adventist Hospital|hospital|hospital||||||||
+way|724176534|24.8635785|67.0285399|Parsi General Hospital|hospital|hospital||||||||
+way|732849330|24.8727351|67.0311031|Anklesaria Eye Hospital|hospital|hospital||||||||
+way|733437358|24.8399511|67.0321244|Zia Dental Care & Aesthetics|hospital|hospital|dental_oral_maxillo_facial_surgery;dentistry||||جزیرہ باتھ روڈ|||https://ziadentalcare.pk/
+way|734613339|24.8528270|67.0332212|Kamal Hospital|hospital|hospital||||||||
+way|734617514|24.8514601|67.0085715|Rafique Shaheed Hospital|hospital|hospital||||||||
+way|734623782|24.8611869|67.0247193|Skin Hospital|hospital|hospital||||||||
+way|734635651|24.8141119|67.0223864|South City Hospital|hospital|hospital||||||||
+way|740037015|24.8461152|67.0298322|Naval Central Surgery|hospital|hospital||||||||
+way|740039366|24.8669100|67.0189110|Karachi Police Hospital|hospital|hospital||||||||
+way|740128375|24.8677032|67.0263130|OMI Hospital|hospital|hospital||||||||
+way|758335388|24.8805724|67.0397272|Hope Hospital|hospital|hospital||||||||
+way|771280050|24.8491632|67.0633931|dr aijaz|hospital|hospital||||||||
+way|774899027|24.8437247|67.0731898|Bakht Bhari Hospital|hospital|hospital||||||||
+way|792355429|24.9049864|66.9676435|Gujrat Medical Centre|hospital|hospital||||||||
+way|792435384|24.9326835|67.0034994|Rashid Minhas Dispensery|hospital|hospital||||||||
+way|792435388|24.9379415|67.0049371|Al-Khidmat Hospital Orangi 5|hospital|hospital||||||||
+way|792435409|24.9207691|66.9961902|New Faiz Rehman Hospital|hospital|hospital||||||||
+way|797257211|24.8580111|67.0164070|Sobraj Maternity Hospital|hospital|hospital||||||||
+way|835694252|24.8834097|67.0351859|Aga Khan Maternity Center|hospital|hospital|gynaecology;general;paediatrics|no||||||
+way|844084994|24.8153023|67.0472941|KMC Gizri Hospital|hospital|hospital||||||||
+way|874930240|24.9477474|67.1438494|Karachi Institute of Radiotherapy and Nuclear Medicine|hospital|hospital|||||Kiran Hospital Road|||https://kpws.org/
+way|874930241|24.9456709|67.1464440|Memon Medical Institute|hospital|hospital||||||||
+way|880818361|24.8997417|67.0290966|Imam Zain-ul-Abedeen Hospital|hospital|hospital||||||||
+way|885333780|24.8512516|67.0619427|KMC Hospital|hospital|hospital||||||||
+way|895072671|24.9267568|67.0736804|Razia Omar Hospital|hospital|hospital||||||||
+way|895072672|24.9281466|67.0709103|Nazeer Hussain Medical Complex|hospital|hospital||||||||
+way|895072679|24.9208978|67.0718602|Trimax Hospital & Maternity Home|hospital|hospital||||||||
+way|895818327|24.9126728|67.0287726|Naimat Begum Hamdard University Hospital|hospital|hospital||||||||
+way|895818330|24.9204599|67.0298288|Abbasi Shaheed Hospital|hospital|hospital||||||||
+way|993569855|24.8175287|67.0074082|ضیاء الدین ہسپتال|hospital|hospital||yes|+92 21 35862937|||||https://www.ziauddinhospital.com/
+way|995214134|24.8386795|67.0810088|Defence Health Care Clinic DHC|hospital|hospital|||||Defence View Market Road|||
+way|995452167|24.9436581|67.0472874|Imam Clinic|hospital||||||Shahrah e Sher Shah Suri|||
+way|1144173764|24.8165872|67.1114598|Indus Hospital|hospital|hospital||||||||
+way|1179894849|24.9140881|67.1520012|Isolation Hospital Airport Karachi|hospital|hospital||||||||
+way|1278985319|24.8169654|67.2260176|Sindh Govt. hospital Rahi Goth|hospital|hospital||||||||
+way|1291911258|24.8575253|67.0822927|Umm-ul-Shifa Hospital|hospital|hospital|general||||"Zia Ahmed Road, KAECHS"|||
+way|1587229515|25.0304944|67.0905297|Baqai Hospital|hospital|hospital||||||||
+relation|17336275|24.8922795|67.0682447|Liaquat National Hospital|hospital|hospital||yes|||Stadium Road|||
+relation|17336276|24.8928040|67.0750982|Aga Khan University Hospital|hospital|hospital||yes|||Stadium Road|||

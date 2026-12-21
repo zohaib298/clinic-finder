@@ -1,0 +1,2 @@
+*.sqlite*
+!clinic-finder.sqlite

@@ -1,0 +1,147 @@
+@type|@id|@lat|@lon|name|amenity|healthcare|healthcare:speciality|emergency|phone|contact:phone|addr:street|addr:full|opening_hours|website
+node|240218764|33.7104738|73.0417644|Ali Medical Centre|hospital|hospital|||||Kohistan Road|||
+node|253018400|33.7211006|73.0828053|Poly Clinic Hospital|hospital|hospital||||||||
+node|255764767|33.5816409|73.0492626|CMH|hospital|hospital||yes||||||
+node|255954369|33.5952769|73.0575140|Healthways|hospital|||||||||
+node|297648462|33.7054375|73.0794388|Islamabad International َDental Hospital and College|hospital||||||Service Road East G-7|||
+node|312719028|33.7156183|73.0170436|PAF Hospital|hospital|||yes|||Rashid Minhas Boulevard|||
+node|1362714223|33.5732000|73.1063687|Safari Hospital|hospital|||||||||
+node|1668718996|33.6454153|73.1753981|Shakeela Shabir Hospital|hospital|||yes||||||
+node|1668719004|33.6453694|73.1744526|Begam Jan Hospital|hospital|hospital|general|yes|+923235380006||Lehtrar Road Alipur|||
+node|1707177004|33.7070214|73.0780754|International Islamic Medical Centre|hospital|||yes||||||
+node|2147104935|33.6924791|73.0301790|Bilquis Memorial Hospital|hospital|hospital||yes|||Local path|||
+node|2382402089|33.5635945|73.0811759|Nawaz Memorial|hospital|||||||||
+node|2441070147|33.6098102|73.0090668|Chinese|hospital|||||||||
+node|2445280289|33.6066048|73.0166268|Iqbal Clinic|hospital|||||||||
+node|2452453305|33.6059169|73.0188593|nisar hospital|hospital|||||||||
+node|2461171369|33.6065199|73.0168038|Nghat Altrsound|hospital|||||||||
+node|2604141784|33.6550843|73.2051385|Al Nafees Hospital & ISRA University|hospital|||yes||||||
+node|2606410068|33.6365733|73.0775160|Brain Surgery Hospital|hospital|hospital|general;neurosurgery;gynaecology;orthopaedics|yes|||Iran Road|||https://brainsurgeryhospital.com/
+node|2656259979|33.6490366|73.0174122|NESCOM Hospital|hospital|hospital||yes|||Plot 94|||
+node|2668896365|33.5998733|73.1283915|Unanimous Hospital and Laboratory|hospital|||||||||
+node|2685020450|33.6410642|72.8880100|Baba Yasin orthopedic|hospital|||||||||
+node|4082300074|33.6001519|73.0375314|Anwar Hospital|hospital|||||||||
+node|4082300079|33.6000488|73.0379027|Al Sadiq-Saad Shaheed Hospital|hospital|||||||||
+node|4146428757|33.6506950|73.0894975|Sohail Medical Clinic & Diagnostic Lab|hospital|||no|||"Latif Plaza near Taxi stand, Dhok Kala Khan"|||
+node|4252478793|33.6101818|73.0855021|Patient Care Centre|hospital||||||PAF Base Nur Khan ||24/7|
+node|4533827300|33.5665090|73.1375352|Dua Family Hospital|hospital|hospital|||03005818148||1278 A. St 15. O 9 Sector. Police Foundation. Near Tehzeeb Bakers. Islamabad||Mo-Fr 17:00-21:00|
+node|4581586890|33.6575297|73.0580065|Ali hospital|hospital|hospital||||||||
+node|4590878152|33.5980529|73.0237556|Farid Family Hospital|hospital|||yes||||||
+node|4603298715|33.6146108|72.9955142|family hospital|hospital||||03044684629|||||
+node|4666195507|33.6415427|73.0579331|Emergency Holy Family Hospital|hospital|||||||||
+node|4692624592|33.6021195|73.0317435|Abrar Surgery|hospital||||051-5565813|||||
+node|4715980289|33.6522249|73.0158687|PAEC General Hospital|hospital|hospital||yes|||||24/7|
+node|4720409791|33.6152537|73.0265796|سینٹ جوزف ہاسپیس|hospital|hospital||||||||
+node|4880197909|33.6677207|72.9981512|Maryam Hospital and Diagnostic Center|hospital||||||Shabir Sharif Road|||
+node|4889677808|33.6863031|73.0208068|Al Ain International Specialist Eye Hospital|hospital|hospital|||03005319353||Service Road East G-10|||
+node|4889677811|33.6776437|73.0318287|K R L General Hospital|hospital|hospital|||0519106270||Service Road South G9||Mo-Sa 11:00-14:00|
+node|4899052823|33.6960409|73.0412787|National Institute for Handicapped|hospital|hospital|||||Street 9|||
+node|4899052824|33.6963265|73.0419063|National Institute of Rehabilitation Medicine|hospital|hospital|||||Street 9|||
+node|4899252258|33.6418166|73.0782873|Urgent Medical Diagnostics Centre|hospital||||||6th Road|||
+node|4899417042|33.6353124|73.0765410|Gulf Medical Centre|hospital||||||Iran Road|||
+node|4899417047|33.6338782|73.0769578|Ahmad Medical Complex|hospital||||||Sadiqabad Road|||
+node|4942271323|33.6354707|73.0661308|Eidhi|hospital|||||||||
+node|4943934765|33.7350867|73.0937061|Federal Government Dispensary(FGD)- P Block|hospital||||||Secretariat Road|||
+node|4954380782|33.7263874|73.0882827|Islamabad Private Hospital|hospital|hospital|||||Jinnah Avenue|||
+node|4954775564|33.7180912|73.0727516|Kulsum International Hospital|hospital|hospital|||||Service Road West F-6|||
+node|4958569728|33.6768020|73.0153103|Life Care international Hospital|hospital||||||Sawan Road|||
+node|4961843228|33.6862496|73.0056544|IHS - Hospital for Children|hospital||||||Street 30|||
+node|4963936784|33.7129575|73.0375979|OGDCL Medical Centre|hospital||||||Park Road|||
+node|4963977785|33.7090707|73.0503778|Chohan Eye Hospital|hospital||||||Street 63|||
+node|4964168702|33.7198918|73.0343455|PNS Hafeez - Naval Hospital|hospital||||||Lalak Jan Road|||
+node|4964226920|33.7144555|73.0635591|MEDICSi|hospital||||||Jinnah Avenue|||
+node|4966256881|33.7100275|73.0582647|Beewell Hospital|hospital||||||AKM Fazul Haq Road|||
+node|5091739723|33.7221706|73.0639080|Amanat Eye hospital|hospital|hospital||||||||
+node|5152915622|33.6524304|72.9584212|Riphah International Dental Hospital University|hospital||||0512891835||Street 40||Mo-Sa 08:30-19:00; Su 00:00-24:00|
+node|5165252847|33.5503077|73.1256281|Reliance Hospital|hospital|hospital|||||Allama Iqbal Avenue|||
+node|5251807396|33.6245387|72.9726232|KKT Orthopedic Spine Center|hospital|hospital|||||Service Road|||
+node|5259747058|33.6191432|73.0340847|Railway Hospital|hospital|hospital|||||Railway Workshop Road|||
+node|5595279927|33.6685704|72.9971978|Islamabad Diagnostics Center|hospital|||||||||
+node|5617897022|33.5788323|73.0467102|OT Complex CMH|hospital|||||||||
+node|6178526685|33.7191069|73.0755159|Abid Hospital|hospital|hospital||||||||
+node|6186225788|33.6457560|72.9637335|Clinics and Diagnostics Hospital|hospital|||||||||
+node|6199004686|33.6794571|73.0333924|Ali Hospital|hospital|hospital|||0514444435|||||
+node|6208206588|33.6764623|73.0156937|Latif Health Centre|hospital|hospital||||||||
+node|6219159985|33.6731737|73.0040255|Capital Institute of Health Sciences (CIHS)|hospital|||||||||
+node|6265094288|33.6990693|73.0529620|نوری ہسپتال اسلام آباد|hospital|hospital|||||حنا روڈ|||
+node|6432256681|33.6456706|72.9638728|Clinic and Dignostic Centre|hospital|hospital||yes|||Street 110|||
+node|6432414579|33.6452961|72.9641192|Anwer Capital Hospital|hospital|hospital||||||||
+node|6521223343|33.7149444|73.0333152|Surgical Centre Islamabad|hospital|hospital|general;gynaecology;orthopaedics;dermatology;surgery;clinic|no|||Street 22|||
+node|6658591445|33.5418933|73.1553234|Zayneb Hospital|hospital|hospital||||||||
+node|6658591446|33.5414502|73.1495837|Aziz Hospital|hospital|hospital||||||||
+node|7015066185|33.5777397|73.0471312|Officers Family Ward CMH Rawalpindi|hospital|||||||||
+node|7230243994|33.6407550|73.0788445|Twin City Diagnostics|hospital|hospital|diagnostic_radiology;haematology;blood_check;blood_bank;cardiology||||Iran Road|||https://twincitylab.com/
+node|7284590738|33.5983726|73.0462166|Rahmat Noor Clinic|hospital|hospital|general|no|||Mahfooz Road|||
+node|7417878942|33.6448002|73.1726511|HBS General Hospital|hospital|hospital|general;surgery;gynaecology;ophthalmology;paediatrics|yes|+92512621044||"Alipur, Lethrar Road"|||
+node|8266905517|33.5596878|73.0875818|Asia kidney hospital|hospital|||||||||
+node|8841662156|33.6976835|73.0491988|Max Health Hospital|hospital|hospital||||||||
+node|9501618144|33.6917797|72.9443070|شفاء ہیلتھ کئیر ہسپتال|hospital|hospital|||+923023255553||||08:00-21:30|https://shifa-health-care-hospital.business.site/
+node|11068308487|33.7040908|73.0569170|Testing Hospital Ismail|hospital|hospital|internal|yes||||||
+node|11185339209|33.7111740|73.0417786|Islamabad Specialists Clinic F-8 Markaz|hospital||||||"13-A Kohistan Road, Kiran Plaza, F-8 Markaz, Islamabad"|||
+node|11217189672|33.6963846|73.0502887|Advanced International Hospital G-8 Markaz|hospital|hospital|||||G-8 Markaz|||
+node|11268713199|33.7075986|73.0148593|"PAF Hospital, Unit 2 Parking"|hospital||||||"Main Margalla Road, E-9/1, Islamabad"|||
+node|11655758860|33.5214526|73.0916469|AT Skin & Aesthetic Clinic|hospital|hospital|dermatology;dermatovenereology|yes|||Bahria Expy|||
+node|11669193623|33.6500194|73.0956311|Shifa College of Dentistry|hospital|hospital|dentistry;dental_oral_maxillo_facial_surgery;dentist|||||||
+node|11835524869|33.5783590|73.1470029|Hakim KAZMI|hospital|||||||||
+node|12056081581|33.5972995|73.0468936|Mega Medical Complex|hospital|hospital|||||"Mega Medical Complex, Saddar, Rawalpindi,"|||
+node|12143774524|33.6300435|73.1189166|Alam Hospital|hospital|hospital|diabetology||||Satti Arcade Lehtrar Road Khanna Pul|||
+node|12215025180|33.6520132|73.1954238|new gujjar khan medical store|hospital|hospital|dentist;pharmacy|yes|||Lehtrar Road|||
+node|12229985624|33.6621889|73.0215720|IIUI MEDICAL CENTRE|hospital|hospital||||||||
+node|12384969502|33.6643883|72.8610327|Ghulam mehdi memorial hospital GMMH|hospital|||||||||
+node|12754325901|33.6302840|73.1149925|Elaaj International Hospital Islamabad|hospital||||(051) 2619276||Service Road East||24/7|https://elaajinternationalhospital.com/
+node|12754336401|33.6327853|73.1130521|Health International Hospital|hospital||||(051) 2619271||Service Road East||24/7|
+node|12844548570|33.6689967|73.0004123|noor generar hospital|hospital|hospital||||||||
+node|13233399419|33.5504519|73.1256581|Standard Care Hospital|hospital|hospital|general;dentist;otolaryngology;radiology;physiotherapy;allergology||051-2744321||bahria town phase 4|||
+node|13240932685|33.5979608|73.0456500|IDC|hospital||||+923111000432||Peshawar Road||Mo-Sa 09:00-22:00|https://idc.net.pk/
+node|13539488601|33.5798719|73.0459138|AFIP Lboratory CMH Rawalpindi|hospital|||||||||
+node|13715619790|33.5417626|73.1085159|Bahria Town OPD Complex|hospital|hospital||||||||
+node|14274808554|33.6236278|73.1077051|Toothwise by Dr Osama Razzaq|hospital|hospital|dental_oral_maxillo_facial_surgery||||Dr Qadeer Khan Road|||
+node|14481656488|33.5494511|73.1240816|Maryam Memorial Hospital|hospital|hospital||yes|+92-51-5733858-9|||||https://maryammemorialhospital.com/
+way|22328601|33.7022057|73.0526383|Pakistan Institute for Medical Sciences (PIMS)|hospital|hospital||yes|||Ibn-e-Sina Road|||
+way|22999246|33.6994213|73.0535524|نوری ہسپتال|hospital|hospital|||||حنا روڈ|||
+way|23040333|33.6759211|73.0667951|Shifa International Hospital|hospital||||+92-51-846-3000||Pitras Bukhari Road|||https://www.shifa.com.pk/contact/
+way|23131106|33.6406495|73.0569393|Holy Family Hospital|hospital|hospital||||||||
+way|23526696|33.5989984|73.0611868|Al Ihsan Hospital|hospital|||||||||
+way|23615365|33.6126522|73.0529771|DHQ Hospital|hospital|hospital||||||||
+way|23615388|33.5971466|73.0448193|AFIC (Armed Forces Institute of Cardiology)|hospital|hospital|cardiology|yes|0302 5002553||MH Entrance||24/7|
+way|23628336|33.5970392|73.0469010|"Mega Medical Complex,"|hospital|hospital|||||"Mega Medical Complex, Saddar, Rawalpindi, Punjab 46000"|||
+way|23635809|33.7166307|73.0799988|CDA Hospital|hospital|hospital|||||Street 18|||
+way|26270386|33.5802205|73.0499032|Combined Military Hospital|hospital|hospital||yes||||||
+way|154535083|33.6338507|73.0788869|Bilal Hospital|hospital|hospital|general;emergency|yes|||Sadiqabad Road|||
+way|209859224|33.6441192|72.9978725|Nust Medical Center|hospital|||||||||
+way|229815093|33.6155931|73.0806386|Rawalpindi Institute of Cardiology|hospital|hospital|cardiology|||||||
+way|230098290|33.5812680|73.0460561|AFPGMI|hospital|hospital||||||||
+way|230405376|33.5542000|73.0806970|Attock Hospital (Ptv) Limited|hospital|||||||||
+way|230792274|33.6034495|73.0290527|Hassan Clinic|hospital|||||||||
+way|230792287|33.6040541|73.0242747|Valley Clinic|hospital|||||||||
+way|230792289|33.6039470|73.0245684|Maryam Mamorial Hospital|hospital|||||||||
+way|231202008|33.6038210|73.0246884|Nusrat Hospital|hospital|||||||||
+way|231202009|33.6040853|73.0240254|Azmat Rashid|hospital|||||||||
+way|231288591|33.5592305|73.0879948|Al Syed Hospital Kidney Center|hospital||||||Grand Trunk Road||Mo-Sa 12:00-16:00|
+way|231288593|33.5586435|73.0893861|Basharat Hospital|hospital|||||||||
+way|231296885|33.6145797|72.9958775|Amjad Medical Center|hospital|||||||||
+way|235084098|33.6250779|72.9730323|Quaid-e-Azam International Hospital|hospital|hospital|general;psychiatry;chiropractic;orthopaedics;emergency;gynaecology;radiology;surgery;oncology|yes|||سروس روڈ|||
+way|236166896|33.5895387|73.0594517|Hearts International|hospital|||||||||
+way|254608237|33.6549682|73.2053959|Nafees Hospital ISRA University|hospital|||yes||||||
+way|260274365|33.6868972|73.1386525|NIH|hospital|hospital||no||||||
+way|263457301|33.7252034|73.0727365|FM Dental Clinic|hospital|hospital||no||||||
+way|263829331|33.6324354|73.1223103|Rawal Hospital|hospital|||||||||
+way|263922691|33.6446906|73.1705940|Islamabad Medical Complex|hospital||||||Lehtrar Road|||
+way|263938546|33.6261548|73.0534519|TB Hospital|hospital|||||||||
+way|391947342|33.6640472|72.9959488|ویل میڈ ہسپتال|hospital|hospital||yes|||اسٹریٹ 8|||
+way|432916133|33.6208147|73.0017000|Social Security Hospital|hospital|hospital||||||||
+way|441173217|33.4921900|73.1000538|Bagum Akhtar Rukhsana memorial Hospital|hospital|||||||||
+way|476484646|33.5924667|73.0658643|Jinnah Memorial Hospital|hospital||||||Jhanda Chi Chi Road|||
+way|498929197|33.6885808|73.1497859|Isolation Hospital and Infectious Treatment Center (IHITC)|hospital|hospital||||||||
+way|560495163|33.6896972|72.9755680|Golra Hospital|hospital|hospital||||||||
+way|686205092|33.5986082|73.0503198|Cantonment Board Gen Hospital|hospital|||||||||
+way|833358961|33.6185713|73.0726405|Leprosy Hospital Rawalpindi|hospital|hospital||||||||
+way|995895934|33.5600107|73.0919349|Al-Shifa Eye Hospital|hospital|hospital|||||Grand Trunk Road|||
+way|996254508|33.5661997|73.1298696|شفیع انٹرنیشنل ہسپتال|hospital|hospital||||||||
+way|998136388|33.5523248|73.0954809|Fauji Foundation Hospital|hospital|hospital||yes||||||
+way|1472917062|33.7558999|73.2099061|Dr. Akbar Niazi Teaching Hospital|hospital|hospital|||||Phulgran Road|||
+way|1476955088|33.5369427|73.1559363|Vetnaria Pets Hospital|hospital|hospital|pet_clinic;animal_hospital|||||||
+way|1503459290|33.5262588|73.2045222|NovaCare Hospital|hospital|hospital||||||||
+way|1531420543|33.6857178|73.1545888|Isolation Hospital and Infectious Treatment Center (IHITC)|hospital|hospital||||||||
+way|1593441650|33.5515356|73.1242153|Medicsi Hospital|hospital|hospital|gynaecology|yes||||||
+relation|3094969|33.5956615|73.0441680|ملٹری ہسپتال|hospital|hospital||||||||
