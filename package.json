@@ -7,6 +7,9 @@
         "dev": "vite"
     },
     "devDependencies": {
+        "@fontsource-variable/overpass": "^5.3.1",
+        "@fontsource/noto-nastaliq-urdu": "^5.3.1",
+        "@tabler/icons": "^3.61.0",
         "@tailwindcss/vite": "^4.0.0",
         "concurrently": "^10.0.3",
         "laravel-vite-plugin": "^3.1",

@@ -22,4 +22,13 @@ class SpecialitiesTest extends TestCase
         $this->assertSame(['paediatrics'], Specialities::fromQuery('bachon ka hospital'));
         $this->assertSame([], Specialities::fromQuery('shifa'));
     }
+
+    public function test_does_not_read_a_department_out_of_the_middle_of_a_word(): void
+    {
+        $this->assertSame(['cardiology'], Specialities::detect('Tabba Heart Institute'));          // h-ear-t is not ENT
+        $this->assertSame(['neurology'], Specialities::detect('Rabia Moon Institute of Neurology')); // ne-uro is not kidneys
+        $this->assertSame([], Specialities::detect('Ghulab Devi Hospital'));                        // ghu-lab is not a lab
+        $this->assertSame(['dentistry'], Specialities::detect('City Orthodontics'));
+        $this->assertSame(['ent'], Specialities::detect('Rana Laser Ent Centre'));
+    }
 }

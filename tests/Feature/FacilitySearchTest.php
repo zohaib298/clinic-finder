@@ -11,11 +11,50 @@ class FacilitySearchTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_home_page_lists_facilities(): void
+    public function test_home_page_asks_where_and_what_for(): void
     {
-        Facility::factory()->create(['name' => 'Shifa Test Hospital']);
+        Facility::factory()->create(['name' => 'Shifa Test Hospital', 'city' => 'Lahore']);
 
-        $this->get('/')->assertOk()->assertSee('Shifa Test Hospital');
+        $this->get('/')->assertOk()
+            ->assertSeeInOrder(['Where are you?', 'What do you need a hospital for?', 'Emergency'])
+            ->assertDontSee('Shifa Test Hospital');
+        $this->get('/?city=Lahore')->assertOk()->assertSee('Shifa Test Hospital');
+    }
+
+    public function test_urgent_words_tell_the_visitor_to_call_first(): void
+    {
+        Facility::factory()->create(['name' => 'ER Hospital', 'emergency' => true]);
+        Facility::factory()->create(['name' => 'Day Hospital', 'emergency' => false]);
+
+        $this->get('/?need=accident')->assertSee('Call 1122')->assertSee('ER Hospital')->assertDontSee('Day Hospital');
+        $this->get('/?need=chest+pain')->assertSee('Call 1122');
+        $this->get('/?need=daant')->assertDontSee('This can be an emergency');
+    }
+
+    public function test_emergency_is_not_called_round_the_clock_without_proof(): void
+    {
+        $unknown = Facility::factory()->create(['emergency' => true, 'opening_hours' => null]);
+        $always = Facility::factory()->create(['emergency' => true, 'opening_hours' => '24/7']);
+
+        $this->get("/facilities/{$unknown->id}")->assertSee('call first')->assertDontSee('24 hours');
+        $this->get("/facilities/{$always->id}")->assertSee('open 24 hours');
+    }
+
+    public function test_visitor_outside_the_five_cities_is_told_so(): void
+    {
+        Facility::factory()->create(['lat' => 33.6938, 'lng' => 73.0652]);
+
+        $this->get('/?lat=30.19&lng=71.47&type=hospital')->assertSee('km from you. We only cover');
+        $this->get('/?lat=33.70&lng=73.06&type=hospital')->assertDontSee('We only cover');
+    }
+
+    public function test_direction_and_distance_from_the_visitor(): void
+    {
+        $f = Facility::factory()->make(['lat' => 33.70, 'lng' => 73.10]);
+
+        $this->assertSame('east', $f->compassFrom(33.70, 73.00));
+        $this->assertSame('south', $f->compassFrom(33.80, 73.10));
+        $this->assertSame('tel:0511234567', Facility::factory()->make(['phone' => '051 1234567; 051 7654321'])->telUrl());
     }
 
     public function test_roman_urdu_need_finds_the_right_department(): void
@@ -99,7 +138,7 @@ class FacilitySearchTest extends TestCase
             ->assertOk()
             ->assertSeeInOrder(['Near Heart Clinic', 'Far Heart Centre'])
             ->assertDontSee('Near Eye Hospital')
-            ->assertSee('Heart (Cardiology)');
+            ->assertSee('Heart hospitals near you');
     }
 
     public function test_unknown_illness_falls_back_to_nearest_hospitals(): void

@@ -1,48 +1,62 @@
 @extends('layouts.app', ['title' => $facility->name])
 
 @section('content')
-<a href="{{ url()->previous() !== url()->current() ? url()->previous() : route('home') }}" class="text-sm text-teal-700 hover:underline">← Back to results</a>
-<div class="mt-4 grid gap-6 lg:grid-cols-5">
-    <div class="lg:col-span-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-        <p class="text-sm uppercase tracking-wide text-slate-500">{{ ucfirst($facility->type) }} · {{ $facility->city }}</p>
-        <h1 class="mt-1 text-2xl md:text-3xl font-bold text-slate-900">{{ $facility->name }}</h1>
-        <div class="mt-3 flex flex-wrap gap-1.5 text-xs">
-            @if ($facility->emergency)<span class="rounded-full bg-red-50 px-2 py-0.5 font-medium text-red-700 ring-1 ring-red-200">24/7 emergency</span>@endif
-            @foreach ($facility->specialityLabels() as $label)<span class="rounded-full bg-teal-50 px-2 py-0.5 text-teal-800 ring-1 ring-teal-200">{{ $label }}</span>@endforeach
-        </div>
-        <dl class="mt-6 grid grid-cols-3 gap-y-3 text-sm">
-            <dt class="text-slate-500">Address</dt><dd class="col-span-2">{{ $facility->address ?: 'Not listed' }}</dd>
-            <dt class="text-slate-500">Phone</dt><dd class="col-span-2">@if($facility->phone)<a href="tel:{{ preg_replace('/[^0-9+]/', '', $facility->phone) }}" class="text-teal-700 underline">{{ $facility->phone }}</a>@else Not listed @endif</dd>
-            <dt class="text-slate-500">Hours</dt><dd class="col-span-2">{{ $facility->opening_hours ?: 'Not listed' }}</dd>
-            @if ($facility->website)<dt class="text-slate-500">Website</dt><dd class="col-span-2"><a href="{{ $facility->website }}" rel="nofollow noopener" target="_blank" class="text-teal-700 underline break-all">{{ $facility->website }}</a></dd>@endif
-        </dl>
-        <div class="mt-6 flex flex-wrap gap-3">
-            <a href="{{ $facility->directionsUrl() }}" target="_blank" rel="noopener" class="rounded-xl bg-teal-600 px-4 py-2.5 font-semibold text-white hover:bg-teal-700">Get directions</a>
-            @if ($facility->phone)<a href="tel:{{ preg_replace('/[^0-9+]/', '', $facility->phone) }}" class="rounded-xl border border-slate-300 px-4 py-2.5 font-semibold text-slate-700 hover:border-teal-600">Call</a>@endif
-            @if ($facility->osmUrl())<a href="{{ $facility->osmUrl() }}" target="_blank" rel="noopener" class="rounded-xl px-4 py-2.5 text-sm text-slate-500 hover:text-teal-700">Fix this place on OpenStreetMap ↗</a>@endif
-        </div>
-        <p class="mt-6 text-xs text-slate-500">Departments are worked out from the name and map tags, so a hospital may offer more than shown. Call ahead to confirm.</p>
-    </div>
-    <div class="lg:col-span-2 space-y-4">
-        <div id="map" class="h-72 rounded-xl border border-slate-200 shadow-sm"></div>
-        @if ($nearby->isNotEmpty())
-            <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
-                <h2 class="text-sm font-semibold text-slate-700">Nearby</h2>
-                <ul class="mt-2 divide-y divide-slate-100 text-sm">
-                    @foreach ($nearby as $n)
-                        <li class="flex justify-between gap-3 py-2"><a href="{{ route('facilities.show', $n) }}" class="text-teal-700 hover:underline">{{ $n->name }}</a><span class="shrink-0 text-slate-500">{{ $n->distanceKm($facility->lat, $facility->lng) }} km</span></li>
-                    @endforeach
-                </ul>
+@php($missing = array_keys(array_filter(['address' => ! $facility->address, 'phone number' => ! $facility->phone, 'opening hours' => ! $facility->opening_hours])))
+@php($q = $near ? '?'.http_build_query(['lat' => $near[0], 'lng' => $near[1]]) : '')
+<a href="{{ str_starts_with(url()->previous(), route('home').'?') || str_starts_with(url()->previous(), route('home').'/?') ? url()->previous() : route('home', $near ? ['lat' => $near[0], 'lng' => $near[1]] : ['city' => $facility->city]) }}" class="link">Back to the list</a>
+
+<div class="mt-4 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,34rem)]">
+    <div>
+        <div class="sign px-7 py-8 sm:px-9">
+            <div class="flex items-start justify-between gap-5">
+                <div class="min-w-0">
+                    <h1 class="text-3xl leading-tight font-extrabold tracking-tight sm:text-4xl">{{ $facility->name }}</h1>
+                    <p class="mt-2 text-lg">{{ $facility->address ? $facility->address.', ' : '' }}{{ $facility->city }}</p>
+                </div>
+                @if ($near)
+                    <div class="shrink-0 text-right">
+                        <span class="inline-block" style="transform: rotate({{ $facility->bearingFrom(...$near) }}deg)"><x-icon name="sign-arrow" class="h-12 w-12" /></span>
+                        <p class="text-3xl leading-none font-extrabold tabular-nums">{{ $facility->distanceKm(...$near) }} km</p>
+                        <p class="mt-1">{{ $facility->compassFrom(...$near) }}</p>
+                    </div>
+                @endif
             </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+                <a href="{{ $facility->directionsUrl() }}" target="_blank" rel="noopener" class="btn btn-lamp"><x-icon name="navigation" /> Directions</a>
+                @if ($facility->telUrl())<a href="{{ $facility->telUrl() }}" class="btn btn-on-sign"><x-icon name="phone" /> Call</a>@endif
+                @if ($facility->website && preg_match('#^https?://#i', $facility->website))<a href="{{ $facility->website }}" target="_blank" rel="nofollow noopener" class="btn btn-on-sign"><x-icon name="world" /> Website</a>@endif
+            </div>
+        </div>
+
+        <dl class="mt-6 divide-y divide-line border-y border-line text-lg">
+            <div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="text-mute">Type</dt><dd>{{ ucfirst($facility->type) }}</dd></div>
+            @if ($facility->emergency)<div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="text-mute">Emergency</dt><dd><span class="er">Has an emergency department</span>{{ $facility->isOpenAllHours() ? ', open 24 hours' : '. Hours aren’t confirmed, so call first.' }}</dd></div>@endif
+            @if ($facility->specialityKeys())<div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="text-mute">Departments</dt><dd>{{ implode(', ', array_map([\App\Support\Specialities::class, 'short'], $facility->specialityKeys())) }}<span class="block text-base text-mute">From the name and map tags. There may be more.</span></dd></div>@endif
+            @if ($facility->phone)<div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="text-mute">Phone</dt><dd class="tabular-nums">{{ $facility->phone }}</dd></div>@endif
+            @if ($facility->opening_hours)<div class="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]"><dt class="text-mute">Hours</dt><dd>{{ $facility->isOpenAllHours() ? 'Open 24 hours' : $facility->opening_hours }}</dd></div>@endif
+        </dl>
+        @if ($missing || $facility->osmUrl())
+            <p class="mt-4 text-mute">
+                @if ($missing)We don’t have the {{ Arr::join($missing, ', ', ' or ') }} for this place. @endif
+                @if ($facility->osmUrl())<a href="{{ $facility->osmUrl() }}" target="_blank" rel="noopener" class="link">Correct it on OpenStreetMap</a>@endif
+            </p>
         @endif
+
+        @if ($nearby->isNotEmpty())
+            <h2 class="mt-10 text-2xl font-extrabold">Close to this one</h2>
+            <ul class="mt-3 border-t border-line">
+                @foreach ($nearby as $n)
+                    <li class="row-hit relative flex items-baseline gap-4 border-b border-line px-2 py-3">
+                        <span class="w-16 shrink-0 font-extrabold tabular-nums">{{ $n->distanceKm($facility->lat, $facility->lng) }} km</span>
+                        <a href="{{ route('facilities.show', $n).$q }}" class="font-bold after:absolute after:inset-0">{{ $n->name }}</a>
+                        @if ($n->emergency)<span class="er ml-auto text-right text-sm">Emergency department</span>@endif
+                    </li>
+                @endforeach
+            </ul>
+        @endif
+    </div>
+    <div class="lg:sticky lg:top-4">
+        <div id="map" class="h-80 rounded-lg border border-line bg-sign-pale lg:h-[calc(100vh-2rem)]" data-zoom="15" data-points="{{ json_encode($points) }}" data-me="null"></div>
     </div>
 </div>
 @endsection
-
-@push('scripts')
-<script>
-    const map = L.map('map').setView([{{ $facility->lat }}, {{ $facility->lng }}], 15);
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
-    L.marker([{{ $facility->lat }}, {{ $facility->lng }}]).addTo(map);
-</script>
-@endpush

@@ -1,14 +1,14 @@
 @extends('layouts.app', ['title' => $facility->exists ? 'Edit facility' : 'Add facility'])
 
 @section('content')
-<a href="{{ route('admin.facilities.index') }}" class="text-sm text-teal-700 hover:underline">← All facilities</a>
-<h1 class="mt-3 text-2xl font-bold text-slate-900">{{ $facility->exists ? 'Edit '.$facility->name : 'Add a facility' }}</h1>
+<a href="{{ route('admin.facilities.index') }}" class="text-sm text-sign hover:underline">← All facilities</a>
+<h1 class="mt-3 text-2xl font-bold text-ink">{{ $facility->exists ? 'Edit '.$facility->name : 'Add a facility' }}</h1>
 
 <form method="POST" action="{{ $facility->exists ? route('admin.facilities.update', $facility) : route('admin.facilities.store') }}"
       class="mt-6 grid gap-6 lg:grid-cols-2">
     @csrf
     @if ($facility->exists) @method('PUT') @endif
-    <div class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+    <div class="space-y-4 rounded-lg border border-line bg-white p-6">
         @php($sel = old('specialities', $facility->specialityKeys()))
         <label class="block text-sm">Name<input name="name" value="{{ old('name', $facility->name) }}" required class="mt-1 w-full rounded-lg border-slate-300"></label>
         <div class="grid grid-cols-2 gap-4">
@@ -26,7 +26,7 @@
         </div>
         <label class="block text-sm">Opening hours<input name="opening_hours" value="{{ old('opening_hours', $facility->opening_hours) }}" placeholder="e.g. Mo-Sa 09:00-17:00 or 24/7" class="mt-1 w-full rounded-lg border-slate-300"></label>
         <input type="hidden" name="emergency" value="0">
-        <label class="flex items-center gap-2 text-sm"><input type="checkbox" name="emergency" value="1" @checked(old('emergency', $facility->emergency)) class="rounded"> 24/7 emergency department</label>
+        <label class="flex items-center gap-2 text-sm"><input type="checkbox" name="emergency" value="1" @checked(old('emergency', $facility->emergency)) class="rounded"> Has an emergency department</label>
         <fieldset>
             <legend class="text-sm">Departments</legend>
             <div class="mt-2 grid grid-cols-2 gap-2 text-sm">
@@ -38,11 +38,11 @@
         @if ($errors->any())
             <ul class="rounded-lg bg-red-50 p-3 text-sm text-red-700">@foreach ($errors->all() as $e)<li>{{ $e }}</li>@endforeach</ul>
         @endif
-        <button class="rounded-xl bg-teal-600 px-5 py-2.5 font-semibold text-white hover:bg-teal-700">{{ $facility->exists ? 'Save changes' : 'Add facility' }}</button>
+        <button class="rounded-md bg-sign px-5 py-2.5 font-semibold text-white hover:bg-sign-deep">{{ $facility->exists ? 'Save changes' : 'Add facility' }}</button>
     </div>
     <div class="space-y-3">
-        <div id="map" class="h-96 rounded-xl border border-slate-200 shadow-sm"></div>
-        <p class="text-sm text-slate-500">Click the map or drag the pin to set the location.</p>
+        <div id="map" class="h-96 rounded-md border border-line"></div>
+        <p class="text-sm text-mute">Click the map or drag the pin to set the location.</p>
         <div class="grid grid-cols-2 gap-4">
             <label class="block text-sm">Latitude<input name="lat" id="lat" value="{{ old('lat', $facility->lat) }}" required class="mt-1 w-full rounded-lg border-slate-300"></label>
             <label class="block text-sm">Longitude<input name="lng" id="lng" value="{{ old('lng', $facility->lng) }}" required class="mt-1 w-full rounded-lg border-slate-300"></label>

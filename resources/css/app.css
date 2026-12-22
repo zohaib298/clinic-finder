@@ -1,19 +1,98 @@
 @import 'tailwindcss';
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+/* Overpass is drawn from the lettering used on road signs. */
+@font-face {
+    font-family: 'Overpass';
+    src: url('../fonts/overpass.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+    /* Overpass sits high in its line box; this centres it in buttons and rows. */
+    ascent-override: 92%;
+    descent-override: 28%;
+}
+/* Cut down to the letters the interface uses: scripts/subset-urdu.sh */
+@font-face {
+    font-family: 'Nastaliq';
+    src: url('../fonts/nastaliq.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Overpass', ui-sans-serif, system-ui, sans-serif;
+    --font-urdu: 'Nastaliq', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+
+    --color-sign: #0b4ea2;
+    --color-sign-deep: #083a7a;
+    --color-sign-pale: #e8f0fa;
+    --color-lamp: #ffc72c;
+    --color-alert: #c8102e;
+    --color-ink: #14233b;
+    --color-mute: #51617a;
+    --color-line: #d5deea;
 }
 
 @layer base {
-    input:not([type='checkbox']):not([type='radio']):not([type='hidden']),
-    select {
-        border: 1px solid var(--color-slate-300);
+    body { color: var(--color-ink); }
+    :focus-visible { outline: 3px solid var(--color-lamp); outline-offset: 2px; }
+    button, summary, select, label:has(input[type='checkbox'], input[type='radio']) { cursor: pointer; }
+    input:not([type='checkbox']):not([type='radio']):not([type='hidden']), select {
+        border: 1px solid #9fb0c7;
+        border-radius: 6px;
         background-color: #fff;
-        padding: 0.55rem 0.75rem;
+        padding: 0.6rem 0.75rem;
     }
-    input[type='checkbox'], input[type='radio'] { accent-color: var(--color-teal-600); }
+    input[type='checkbox'], input[type='radio'] { accent-color: var(--color-sign); }
+    ::placeholder { color: #61718a; opacity: 1; }
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+}
+
+@layer components {
+    /* The hospital sign: blue plate with the painted white line inside its edge. */
+    .sign {
+        position: relative;
+        border-radius: 16px;
+        background: var(--color-sign);
+        color: #fff;
+    }
+    .sign::before {
+        content: '';
+        position: absolute;
+        inset: 7px;
+        border: 2px solid #fff;
+        border-radius: 10px;
+        pointer-events: none;
+    }
+    .sign :focus-visible { outline-color: var(--color-lamp); }
+
+    .urdu { font-family: var(--font-urdu); line-height: 2.1; direction: rtl; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; border-radius: 6px; padding: 0.5rem 1rem; font-weight: 700; }
+    .btn-lamp { background: var(--color-lamp); color: var(--color-ink); }
+    .btn-lamp:hover { background: #ffd65f; }
+    .btn-sign { background: var(--color-sign); color: #fff; }
+    .btn-sign:hover { background: var(--color-sign-deep); }
+    .btn-line { border: 1px solid #9fb0c7; background: #fff; color: var(--color-ink); }
+    .btn-line:hover { border-color: var(--color-sign); color: var(--color-sign); }
+    .btn-on-sign { border: 1px solid rgb(255 255 255 / 0.65); color: #fff; }
+    .btn-on-sign:hover { background: #fff; color: var(--color-sign); }
+
+    .link { color: var(--color-sign); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .link:hover { color: var(--color-sign-deep); }
+
+    .er { color: var(--color-alert); font-weight: 700; }
+
+    /* Map pins carry the same number as the list. */
+    .pin { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 6px; border: 2px solid #fff; background: var(--color-sign); color: #fff; font: 700 13px/1 var(--font-sans); box-shadow: 0 1px 3px rgb(20 35 59 / 0.45); }
+    .pin-er { background: var(--color-alert); }
+    .pin.is-active { background: var(--color-lamp); color: var(--color-ink); }
+    .pin-me { width: 18px; height: 18px; border-radius: 50%; border: 3px solid #fff; background: #14233b; box-shadow: 0 0 0 2px #14233b; }
+    .leaflet-tile-pane { filter: saturate(0.45) brightness(1.04); }
+    .leaflet-container { font-family: var(--font-sans); }
+
+    .row-hit:hover, .row-hit.is-active { background: var(--color-sign-pale); }
 }
